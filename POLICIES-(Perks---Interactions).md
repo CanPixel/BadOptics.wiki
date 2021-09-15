@@ -5,9 +5,13 @@ Give up the game.
 Most ideologies got this one, except centrists (they can't even stop the game haha)
 
 # Battle
+![](https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/spears.png)
+
 Weak Tribal War with spears. Used against a neighbouring country.
 
 # Siege
+![](https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/swords%20(2).png)
+
 Medium war with swords! Used against a neighbouring country.
 
 # Pyrrhic Skirmish
