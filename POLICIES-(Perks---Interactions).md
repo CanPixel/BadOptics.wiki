@@ -4,15 +4,21 @@
 Give up the game. 
 Most ideologies got this one, except centrists (they can't even stop the game haha)
 
+
+
 # Battle
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/spears.png' width='200px'>
 
 Weak Tribal War with spears. Used against a neighbouring country.
 
+
+
 # Siege
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/swords%20(2).png' width='200px'>
 
 Medium war with swords! Used against a neighbouring country.
+
+
 
 # Pyrrhic Skirmish
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/helmet.png' width='200px'>
@@ -20,23 +26,38 @@ Medium war with swords! Used against a neighbouring country.
 Take a heavy toll that negates any true sense of achievement or damages long-term progress, but also wins the war quickly!
 
 
+
 # Blitzkrieg
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/Tank.png' width='200px'>
+
 Tough ground war against a country... and maybe its allies
 
 
+
 # Bombing
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/war (1).png' width='200px'>
+
 Inaccurate quick attack. May make the opponent more furious.
 
 
+
 # Nuke
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/nuclear-weapon.png' width='200px'>
+
 Devastates everything except nothing
 
 
+
 # Surveillance
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/nuclear-weapon.png' width='200px'>
+
 Used against your population. Maximum control
 
 
+
 # Geo-Alliance
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/people.png' width='200px'>
+
 Strong diplomatic alliance with country
 
 
