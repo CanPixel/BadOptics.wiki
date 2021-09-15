@@ -1,14 +1,18 @@
 # Surrender
-## Give up the game
-### Most ideologies got this, except centrists (they can't even stop the game haha
+## Give up the game. 
+Most ideologies got this one, except centrists (they can't even stop the game haha)
 
 # Battle
+## Weak Tribal War with spears. Used against a neighbouring country.
 
 # Siege
+## 
 
 # Pyrrhic Skirmish
+## 
 
 # Blitzkrieg
+## 
 
 # Bombing
 
