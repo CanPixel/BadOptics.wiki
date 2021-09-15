@@ -62,7 +62,7 @@ Strong diplomatic alliance with country
 
 
 # World War
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/world-war.png' width='200px'>
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/world-war (1).png' width='200px'>
 
 Global frenzy!
 
@@ -104,7 +104,7 @@ Declare a formal dispute. Engage in hellish combat.
 
 
 # Cease for Peace
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/war.png' width='200px'>
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/freedom.png' width='200px'>
 
 Temporarily halts an ongoing war (efficacy probs based on Ideological distance)
 
@@ -146,14 +146,14 @@ Public opinion can't get to revolting ends for X questions. Why revolt if you go
 
 
 # Liberalisation
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/freedom.png' width='200px'>
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/earth.png' width='200px'>
 
 Relax! Add 1 new citizen to your populus.
 
 
 
 # Overton Shift
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/people.png' width='200px'>
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/bell-tower.png' width='200px'>
 
 Population sweep that deradicalizes your populus / less polarisation.
 
