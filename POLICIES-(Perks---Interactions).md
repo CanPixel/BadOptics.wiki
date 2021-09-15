@@ -1,51 +1,75 @@
 # Surrender
-## Give up the game. 
+Give up the game. 
 Most ideologies got this one, except centrists (they can't even stop the game haha)
 
 # Battle
-## Weak Tribal War with spears. Used against a neighbouring country.
+Weak Tribal War with spears. Used against a neighbouring country.
 
 # Siege
-## 
+Medium war with swords! Used against a neighbouring country.
 
 # Pyrrhic Skirmish
-## 
+Take a heavy toll that negates any true sense of achievement or damages long-term progress, but also wins the war quickly!
+
 
 # Blitzkrieg
-## 
+Tough ground war against a country... and maybe its allies
+
 
 # Bombing
+Inaccurate quick attack. May make the opponent more furious.
+
 
 # Nuke
+Devastates everything except nothing
+
 
 # Surveillance
+Used against your population. Maximum control
+
 
 # Geo-Alliance
+Strong diplomatic alliance with country
+
 
 # World War
+Global frenzy!
 
 # Censoring
+Used against your population. Newspaper becomes useless 
 
 # Diplomacy
+50% Chance Alliance with neighbouring country
 
 # Robot Takeover
+0s and 1s, execute me! ROBOT WAR!!
 
 # Death Flights
+Reshuffle your populus' ideologies! Resets the political orientations of your people.
 
 # War
+Declare a formal dispute. Engage in hellish combat.
 
 # Cease for Peace
+Temporarily halts an ongoing war (efficacy probs based on Ideological distance)
 
 # Redirective Institutional Facility (Not Concentration Camp)
+Forcibly relocate ideological positions of population
 
 # Big Brain Chip
+Gives you public opinion estimates per agree/disagree for X questions.
 
 # Scorched Ideology
+Military strategy that aims to destroy anything that might be ideologically useful to the enemy
 
 # Kamikaze
+Offer up one of your own, if it is for glory, it is all for victory!
 
 # Freedom of Disassociation
+Public opinion can't get to revolting ends for X questions. Why revolt if you got freedom?
 
 # Liberalisation
+Relax! Add 1 new citizen to your populus.
 
 # Overton Shift
+Population sweep that deradicalizes your populus / less polarisation.
