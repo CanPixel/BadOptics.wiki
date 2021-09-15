@@ -1,14 +1,13 @@
-# YOUR POPULUS
+# Your Populus
 
 
-# MORAL QUESTIONING & FINDING MIDDLEGROUND
+# Moral Trivia & Finding Middleground
 
 
-
-# THE IDEOLOGYDEX
-
-
-# POLITICAL COMPASS MAP 
+# The IdeologyDex
 
 
-# POLICIES (PERKS / INTERACTIONS)
+# Political Compass Map
+
+
+# Policies (PERKS / INTERACTIONS)
