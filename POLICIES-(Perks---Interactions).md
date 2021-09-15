@@ -1,5 +1,6 @@
 # Surrender
 ![](https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/surrender%20(3).png)
+
 Give up the game. 
 Most ideologies got this one, except centrists (they can't even stop the game haha)
 
