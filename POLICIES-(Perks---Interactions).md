@@ -1,5 +1,5 @@
 # Surrender
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/surrender%20(3).png' width='50px'>
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/surrender%20(3).png' width='100px'>
 
 Give up the game. 
 Most ideologies got this one, except centrists (they can't even stop the game haha)
