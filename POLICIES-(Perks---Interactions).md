@@ -15,6 +15,8 @@ Weak Tribal War with spears. Used against a neighbouring country.
 Medium war with swords! Used against a neighbouring country.
 
 # Pyrrhic Skirmish
+![](https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/helmet.png)
+
 Take a heavy toll that negates any true sense of achievement or damages long-term progress, but also wins the war quickly!
 
 
