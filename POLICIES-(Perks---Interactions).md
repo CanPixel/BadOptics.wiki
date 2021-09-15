@@ -1,21 +1,21 @@
 # Surrender
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/surrender%20(3).png' width='100px'>
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/surrender%20(3).png' width='200px'>
 
 Give up the game. 
 Most ideologies got this one, except centrists (they can't even stop the game haha)
 
 # Battle
-![](https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/spears.png)
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/spears.png' width='200px'>
 
 Weak Tribal War with spears. Used against a neighbouring country.
 
 # Siege
-![](https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/swords%20(2).png)
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/swords%20(2).png' width='200px'>
 
 Medium war with swords! Used against a neighbouring country.
 
 # Pyrrhic Skirmish
-![](https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/helmet.png)
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/helmet.png' width='200px'>
 
 Take a heavy toll that negates any true sense of achievement or damages long-term progress, but also wins the war quickly!
 
