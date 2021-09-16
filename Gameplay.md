@@ -1,4 +1,4 @@
-## == FEATURES over 200 worldly Ideologies to unlock and discover! 💭💡 ==
+# == FEATURES over 200 worldly Ideologies to unlock and discover! 💭💡 ==
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_game.jpg'>
 
@@ -17,6 +17,8 @@
 # Values / Propaganda
 As of yet the game features the following political values:
 
+<img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_idcard.jpg' align='right' width='25%'> 
+
 * Liberty
 * Authority
 * Ecological
@@ -33,16 +35,25 @@ As of yet the game features the following political values:
 * Nation
 * Militarism
 * Pacifism
-<img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_idcard.jpg'>
 
-- By playing around with values such as Liberty, Authority, Ecology, Individualism, Collective, Wealth, Equality, and more, you can tailor your populus, and thus increase your public opinion ⬆️💯
+<hr>
+
+
+- By playing around with these values, you can tailor your populus, and thus increase your public opinion ⬆️💯
+
+
+
 
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_cater (3).jpg'>
 
 
+
+<hr>
+
+
+
 ## Finding Middleground
-Fuck centrism tho
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_catering.jpg'>
 
 <hr>
@@ -57,7 +68,13 @@ Fuck centrism tho
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_compass.jpg'>
 <hr>
 
-<hr>
+
+
 # Policies (PERKS / INTERACTIONS)
-<img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_policy.jpg'>
-<img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_interaction.jpg'>
+
+
+<img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_policy.jpg' width='100%'>
+
+<img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_interaction.jpg' width='100%'>
+
+<hr>
