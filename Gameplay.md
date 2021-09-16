@@ -36,7 +36,9 @@ As of yet the game features the following political values:
 <hr>
 - By playing around with values such as Liberty, Authority, Ecology, Individualism, Collective, Wealth, Equality, and more, you can tailor your populus, and thus increase your public opinion ⬆️💯
 
+
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_cater (3).jpg'>
+
 
 ## Finding Middleground
 Fuck centrism tho
