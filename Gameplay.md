@@ -7,8 +7,8 @@
 <hr>
 
 # Moral Trivia
-<img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_game2.jpg' width='50%'>
-<img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_rating.jpg' width='50%'>
+<img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_game2.jpg'>
+<img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_rating.jpg'>
 <hr>
 
 # Values
