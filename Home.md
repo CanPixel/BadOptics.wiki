@@ -1,6 +1,20 @@
-Welcome to the BadOptics wiki!
+<p align='center'>
 
-![](https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/IMG_3149.PNG)
+# Welcome to the BadOptics wiki!
+
+</p>
+
+<p align='center'>
+<img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/IMG_3149.PNG' width='50%'>
+
+</p>
+
+<hr>
+
+
+<img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_game.jpg'>
+
+<img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_game2.jpg'>
 
 
 <video src="https://drive.google.com/file/d/1CHgiDE1Ip8xilfWeUEi4lX-jr3umPxud/view?usp=sharing" width="320" height="200" controls preload></video>
