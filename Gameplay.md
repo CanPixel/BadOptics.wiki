@@ -13,10 +13,13 @@
 
 # Values
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_idcard.jpg'>
+
 ## Propaganda
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_cater (3).jpg'>
+
 ## Finding Middleground
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_catering.jpg'>
+
 <hr>
 
 # The IdeologyDex
