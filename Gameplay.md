@@ -1,8 +1,8 @@
 # Your Populus
 
+# Moral Trivia
 
-# Moral Trivia & Finding Middleground
-
+# Values, Propaganda & Finding Middleground
 
 # The IdeologyDex
 
