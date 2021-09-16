@@ -1,7 +1,16 @@
-<img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_game.jpg' width='400'>
+<style>
+
+.gamePic {
+   width: 800px;
+}
+
+</style>
+
+
+<img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_game.jpg' class='gamePic'>
 
 # Your Populus
-<img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_populus.jpg' width='400'>
+<img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_populus.jpg' class='gamePic'>
 
 # Moral Trivia
 
