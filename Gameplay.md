@@ -2,7 +2,9 @@
 
 # Moral Trivia
 
-# Values, Propaganda & Finding Middleground
+# Values
+## Propaganda
+## Finding Middleground
 
 # The IdeologyDex
 
