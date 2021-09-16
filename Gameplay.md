@@ -15,6 +15,23 @@
 <hr>
 
 # Values
+As of yet the game features the following political values:
+* Liberty
+* Authority
+* Ecology
+* Industrial
+* Wealth
+* Equality
+* Collective
+* Individual
+* Futurist
+* Historic
+* Progress
+* Tradition
+* Universal
+* Nation
+* Militarism
+* Pacifism
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_idcard.jpg'>
 
 ## Propaganda
