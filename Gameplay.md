@@ -1,11 +1,4 @@
-## == FEATURES ==
-- 200+ worldly Ideologies to unlock and discover! 💭💡
-
-- IdeologyDex™ grants you information about each one of your world beliefs (based on the polcompball wiki, a very objective source of course) ℹ️📖
-
-- The Compass Map © is where you can plan our your ideological journey, all for public appeal! 🗺🧭
-
-- By playing around with values such as Liberty, Authority, Ecology, Individualism, Collective, Wealth, Equality, and more, you can tailor your populus, and thus increase your public opinion ⬆️💯
+## == FEATURES over 200 worldly Ideologies to unlock and discover! 💭💡 ==
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_game.jpg'>
 
@@ -25,18 +18,22 @@
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_idcard.jpg'>
 
 ## Propaganda
+- By playing around with values such as Liberty, Authority, Ecology, Individualism, Collective, Wealth, Equality, and more, you can tailor your populus, and thus increase your public opinion ⬆️💯
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_cater (3).jpg'>
 
 ## Finding Middleground
+Fuck centrism tho
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_catering.jpg'>
 
 <hr>
 
 # The IdeologyDex
+- IdeologyDex™ grants you information about each one of your world beliefs (based on the polcompball wiki, a very objective source of course) ℹ️📖
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_dex.jpg'>
 <hr>
 
 # Political Compass Map
+- The Compass Map © is where you can plan our your ideological journey, all for public appeal! 🗺🧭
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_compass.jpg'>
 <hr>
 
