@@ -1,5 +1,16 @@
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_game.jpg'>
 
+== FEATURES ==
+- 200+ worldly Ideologies to unlock and discover! 💭💡
+
+- IdeologyDex™ grants you information about each one of your world beliefs (based on the polcompball wiki, a very objective source of course) ℹ️📖
+
+- The Compass Map © is where you can plan our your ideological journey, all for public appeal! 🗺🧭
+
+- Your country ball has a population of 5 inconveniently-different opinions. Good luck pleasing all o’ them! 🤧🥇
+
+- By playing around with values such as Liberty, Authority, Ecology, Individualism, Collective, Wealth, Equality, and more, you can tailor your populus, and thus increase your public opinion ⬆️💯
+
 <hr>
 
 # Your Populus
