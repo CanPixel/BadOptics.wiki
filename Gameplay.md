@@ -16,7 +16,7 @@
 
 # Values / Propaganda
 As of yet the game features the following political values:
-<div>
+
 * Liberty
 * Authority
 * Ecological
@@ -33,7 +33,7 @@ As of yet the game features the following political values:
 * Nation
 * Militarism
 * Pacifism
-</div> <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_idcard.jpg'>
+<img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_idcard.jpg'>
 
 - By playing around with values such as Liberty, Authority, Ecology, Individualism, Collective, Wealth, Equality, and more, you can tailor your populus, and thus increase your public opinion ⬆️💯
 
