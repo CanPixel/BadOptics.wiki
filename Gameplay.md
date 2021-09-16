@@ -5,7 +5,7 @@
 
 - The Compass Map © is where you can plan our your ideological journey, all for public appeal! 🗺🧭
 
-- Your country ball has a population of 5 inconveniently-different opinions. Good luck pleasing all o’ them! 🤧🥇
+- Your country ball has a population of 3-5 inconveniently-different opinions. Good luck pleasing all o’ them! 🤧🥇
 
 - By playing around with values such as Liberty, Authority, Ecology, Individualism, Collective, Wealth, Equality, and more, you can tailor your populus, and thus increase your public opinion ⬆️💯
 
