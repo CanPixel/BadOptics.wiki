@@ -18,7 +18,7 @@
 As of yet the game features the following political values:
 * Liberty
 * Authority
-* Ecology
+* Ecological
 * Industrial
 * Wealth
 * Equality
