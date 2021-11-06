@@ -2,6 +2,34 @@
 - Some policies you can impose on your own populus, but most of them are used to interact with other countries.
 
 
+# Effects of policies
+## IDEOLOGICAL POLICIES
+- Get rid of right wing population	[Gulag]
+- Get rid of left wing population	[Death Flights]
+- Population Count +1 / -1	[Liberalisation, Kamikaze]
+
+- Centrification / Moderate / Radicalize entire population	[Censoring, Overton Shift]
+- Completely reshuffle / reset ideologies	[The Purge, Surveillance]
+
+- Tinker with other countries’ ideologies / influence	[Economic Brainwash, Scorched Ideology]
+
+## AGRESSIVE POLICIES
+- Combative  [Imperial March, Blitzkrieg, Battle, Siege, Kamikaze, Nuke, Robot Takeover]
+
+## DIPLOMATIC POLICIES
+- Alliances & diplomacy	 [Diplomatic Agreement, Geo-Alliance]
+- Halting war	[Cease for Peace]
+- Economic Brainwash
+
+## PERKS ON SELF
+- Temporarily disable revolts		[Freedom of Disassociation]
+- See public opinion outcome estimates before applying them 	[Big Brain Chip]
+- CENSORING
+- SURVEILLANCE
+
+
+
+
 # Used on self
 
 ## Surrender
