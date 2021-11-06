@@ -18,8 +18,6 @@
 ## PERKS ON SELF
 - Temporarily disable revolts.		[(Freedom of Disassociation)](#freedom-of-disassociation)
 - See public opinion outcome estimates before applying them. 	[(Big Brain Chip)](#big-brain-chip)
-- [(CENSORING)](#censoring)
-- [(SURVEILLANCE)](#surveillance)
 
 
 <hr>
@@ -45,7 +43,7 @@ Surrendering is still choosing a side - Not for fencesitters!
 ### Censoring
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/approved (1).png' width='200px'>
 
-Limit the free ideological expression of your populus. Newspapers become useless.
+Limit the free ideological expression of your populus. Reshuffle your populus' ideologies. Newspapers become useless.
 
 
 
