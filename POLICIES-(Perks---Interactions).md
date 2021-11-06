@@ -1,37 +1,50 @@
 # Surrender
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/surrender%20(3).png' width='200px'>
 
-Give up the game. 
-Most ideologies got this one, except centrists (they can't even stop the game)
+Ends the game manually.
+Surrendering is still choosing a side - Not for fencesitters!
 
 
 
-# Battle
+# Tribalwar
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/spears.png' width='200px'>
 
-Weak Tribal War with spears. Used against a neighbouring country.
+Weak melee dispute against a neighbouring ideologyball
 
 
 
 # Siege
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/swords%20(2).png' width='200px'>
 
-Medium war with swords! Used against a neighbouring country.
+Medium war with swords! Used against a neighbouring ideologyball.
 
 
 
-# Pyrrhic Skirmish
+# The Purge
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/helmet.png' width='200px'>
 
-Take a heavy toll that negates any true sense of achievement or damages long-term progress, but also wins the war quickly!
+Completely reshuffle the ideologies of your populus.
+
+
+
+# Economic Brainwash
+<img src=''>
+
+Sell your ideas to another ideologyball, market influence! International propaganda, brainwash another ideologyball into your ideology.
 
 
 
 # Blitzkrieg
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/tank.png' width='200px'>
 
-Tough ground war against a country... and maybe its allies
+Offensive warfare designed to strike as a swift, focused blow at an ideologyball.
 
+
+
+# McNuke
+<img src=''>
+
+Absolutely obliterates everything except nothing
 
 
 # Bombing
@@ -51,17 +64,18 @@ Devastates everything except nothing
 # Surveillance
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/security-camera.png' width='200px'>
 
-Used against your population. Maximum control
+Population sweep that forces populus to deradicalize. Maximum control.
 
 
 
 # Geo-Alliance
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/people.png' width='200px'>
 
-Strong diplomatic alliance with country
+Strong diplomatic alliance with ideologyball
 
 
-# World War
+
+# Imperial March
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/world-war (1).png' width='200px'>
 
 Global frenzy!
@@ -71,14 +85,14 @@ Global frenzy!
 # Censoring
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/approved (1).png' width='200px'>
 
-Used against your population. Newspaper becomes useless 
+Limit the free ideological expression of your populus. Newspapers become useless.
 
 
 
-# Diplomacy
+# Diplomatic Agreement
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/agreement.png' width='200px'>
 
-50% Chance Alliance with neighbouring country
+50% Chance Alliance with neighbouring ideologyball
 
 
 
@@ -92,7 +106,7 @@ Used against your population. Newspaper becomes useless
 # Death Flights
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/army (1).png' width='200px'>
 
-Reshuffle your populus' ideologies! Resets the political orientations of your people.
+Rid your populus of Left-Wing political orientations.
 
 
 
@@ -106,14 +120,14 @@ Declare a formal dispute. Engage in hellish combat.
 # Cease for Peace
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/freedom.png' width='200px'>
 
-Temporarily halts an ongoing war (efficacy probs based on Ideological distance)
+Temporarily halts an ongoing war.
 
 
 
-# Redirective Institutional Facility (Not Concentration Camp)
+# Redirective Institutional Facility (Not Gulag)
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/military-base.png' width='200px'>
 
-Forcibly relocate ideological positions of population
+Rid your populus of Right-Wing political orientations by forceful relocation.
 
 
 
@@ -148,13 +162,13 @@ Public opinion can't get to revolting ends for X questions. Why revolt if you go
 # Liberalisation
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/earth.png' width='200px'>
 
-Relax! Add 1 new citizen to your populus.
+Import 1 new citizen into your populus.
 
 
 
 # Overton Shift
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/bell-tower.png' width='200px'>
 
-Population sweep that deradicalizes your populus / less polarisation.
+Population sweep that generally radicalizes your populus. (Less polarisation)
 
 
