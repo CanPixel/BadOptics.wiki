@@ -1,4 +1,4 @@
-# Effects of policies
+# POLICY EFFECTS
 
 - Get rid of right wing population.	- [(Gulag)](#redirective-institutional-facility-not-gulag)
 - Get rid of left wing population.	- [(Death Flights)](#death-flights)
