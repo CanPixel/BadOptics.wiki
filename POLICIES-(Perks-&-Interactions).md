@@ -1,7 +1,9 @@
 # POLICY EFFECTS
 
-- Get rid of right wing population.	[(Gulag)](#redirective-institutional-facility-not-gulag)
-- Get rid of left wing population.	[(Death Flights)](#death-flights)
+- Get rid of right wing population.	
+[(Gulag)](#redirective-institutional-facility-not-gulag)
+- Get rid of left wing population.	
+[(Death Flights)](#death-flights)
 - Population Count +1 / -1	[(Liberalisation)](#liberalisation), [(Kamikaze)](#kamikaze)
 
 - Deradicalize / Radicalize entire population.	[(Censoring)](#censoring), [(Overton Shift)](#overton-shift)
