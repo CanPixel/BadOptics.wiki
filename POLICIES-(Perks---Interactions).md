@@ -1,7 +1,3 @@
-2 types of policies
-- Some policies you can impose on your own populus, but most of them are used to interact with other countries.
-
-
 # Effects of policies
 ## IDEOLOGICAL POLICIES
 - Get rid of right wing population	- [(Gulag)](#redirective-institutional-facility-not-gulag)
@@ -27,6 +23,11 @@
 - [(CENSORING)](#censoring)
 - [(SURVEILLANCE)](#surveillance)
 
+
+
+
+# 2 types of interactions within policies
+- Some policies you can impose on your own populus, but most of them are used to interact with other countries.
 
 
 
