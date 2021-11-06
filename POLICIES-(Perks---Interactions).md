@@ -17,15 +17,15 @@
 - [(Imperial March)](#imperial-march), [(Blitzkrieg)](#blitzkrieg), [(Tribalwar)](#tribalwar), [(Siege)](#siege), [(Kamikaze)](#kamikaze), [(Nuke)](#nuke), [(Robot Takeover)](#robot-takeover)
 
 ## DIPLOMATIC POLICIES
-- Alliances & diplomacy	 [Diplomatic Agreement, Geo-Alliance]
-- Halting war	[Cease for Peace]
-- Economic Brainwash
+- Alliances [(Diplomatic Agreement)](#diplomatic-agreement), [(Geo-Alliance)](#geo-alliance)
+- Halting war	[(Cease for Peace)](#cease-for-peace)
+- Trade [(Economic Brainwash)](#economic-brainwash)
 
 ## PERKS ON SELF
-- Temporarily disable revolts		[Freedom of Disassociation]
-- See public opinion outcome estimates before applying them 	[Big Brain Chip]
-- CENSORING
-- SURVEILLANCE
+- Temporarily disable revolts		[(Freedom of Disassociation)](#freedom-of-disassociation)
+- See public opinion outcome estimates before applying them 	[(Big Brain Chip)](#big-brain-chip)
+- [(CENSORING)](#censoring)
+- [(SURVEILLANCE)](#surveillance)
 
 
 
