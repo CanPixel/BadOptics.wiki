@@ -11,7 +11,7 @@
 - Centrification / Moderate / Radicalize entire population	[(Censoring)](#censoring), [(Overton Shift)](#overton-shift)
 - Completely reshuffle / reset ideologies	[(The Purge)](#the-purge), [(Surveillance)](#surveillance)
 
-- Tinker with other countries’ ideologies / influence	[(Economic Brainwash)(#economic-brainwash), [(Scorched Ideology)](#scorched-ideology)
+- Tinker with other countries’ ideologies / influence	[(Economic Brainwash)](#economic-brainwash), [(Scorched Ideology)](#scorched-ideology)
 
 ## AGRESSIVE POLICIES
 - Combative  [Imperial March, Blitzkrieg, Battle, Siege, Kamikaze, Nuke, Robot Takeover]
