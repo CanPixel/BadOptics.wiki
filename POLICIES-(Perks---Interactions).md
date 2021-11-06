@@ -14,7 +14,7 @@
 - Tinker with other countries’ ideologies / influence	[(Economic Brainwash)](#economic-brainwash), [(Scorched Ideology)](#scorched-ideology)
 
 ## AGRESSIVE POLICIES
-- Combative  [Imperial March, Blitzkrieg, Battle, Siege, Kamikaze, Nuke, Robot Takeover]
+- [(Imperial March)](#imperial-march), [(Blitzkrieg)](#blitzkrieg), [(Tribalwar)](#tribalwar), [(Siege)](#siege), [(Kamikaze)](#kamikaze), [(Nuke)](#nuke), [(Robot Takeover)](#robot-takeover)
 
 ## DIPLOMATIC POLICIES
 - Alliances & diplomacy	 [Diplomatic Agreement, Geo-Alliance]
