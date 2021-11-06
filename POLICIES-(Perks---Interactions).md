@@ -152,8 +152,6 @@ Sell your ideas to another ideologyball. International propaganda through market
 
 <hr>
 
-## Egalitarian Policies  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/equality.png' width='90px'>
-
 ## Nationalistic Policies  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/nation.png' width='90px'>
 
 ### Blitzkrieg
