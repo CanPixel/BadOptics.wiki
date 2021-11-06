@@ -130,7 +130,9 @@ Gives you public opinion estimates per agree/disagree for X questions.
 
 ## Full Authority  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/authority.png' width='50px'>
 
-### Nuke [Authority + Equality]
+### Nuke
+Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/authority.png' width='40px'> + <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/equality.png' width='40px'>
+
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/nuclear-weapon.png' width='200px'>
 
 Absolutely obliterates everything except nothing.
@@ -146,7 +148,9 @@ Military strategy that aims to destroy anything that might be ideologically usef
 
 ## Full Liberty  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/liberty.png' width='50px'>
 
-### McNuke [Liberty + Wealth]
+### McNuke
+Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/liberty.png' width='40px'> + <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/wealth.png' width='40px'> 
+
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/nuclear-weapon.png' width='200px'>
 
 Absolutely obliterates everything except nothing.
