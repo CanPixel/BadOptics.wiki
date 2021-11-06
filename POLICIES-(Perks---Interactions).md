@@ -34,7 +34,7 @@ Completely reshuffle the ideologies of your populus.
 # Economic Brainwash
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/agreement.png' width='200px'>
 
-Sell your ideas to another ideologyball, market influence! International propaganda, brainwash another ideologyball into your ideology.
+Sell your ideas to another ideologyball. International propaganda through market influence! Brainwashes the other ideology into your ideological direction.
 
 
 
