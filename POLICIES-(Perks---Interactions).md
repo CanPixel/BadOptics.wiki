@@ -4,7 +4,7 @@
 
 # Effects of policies
 ## IDEOLOGICAL POLICIES
-- Get rid of right wing population	[(Gulag)](#gulag)
+- Get rid of right wing population	[(Gulag)](#redirective institutional facility (not gulag) )
 - Get rid of left wing population	[Death Flights]
 - Population Count +1 / -1	[Liberalisation, Kamikaze]
 
@@ -62,8 +62,10 @@ Population sweep that forces populus to deradicalize. Maximum control.
 Rid your populus of Left-Wing political orientations by forceful relocation.
 
 
-### Gulag
-### Redirective Institutional Facility (Not Gulag) [Authority + Equality]
+### Redirective Institutional Facility (Not Gulag)
+
+[Authority + Equality]
+
 <img id='gulag' src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/military-base.png' width='200px'>
 
 Rid your populus of Right-Wing political orientations by forceful relocation.
