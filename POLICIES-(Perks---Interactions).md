@@ -3,6 +3,8 @@ Some policies you can impose on your own populus, but most of them are used to i
 
 # Used On Populus
 
+# Used against other ideologyballs
+
 ## CENTRIST
 
 ### Surrender
