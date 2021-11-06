@@ -70,8 +70,8 @@ As of yet the game features the following political values:
 
 
 
-# Policies (PERKS / INTERACTIONS)
-
+# Policies (PERKS & INTERACTIONS)
+[Go to Policies page](https://github.com/CanPixel/BadOptics/wiki/POLICIES-(Perks-&-Interactions))
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_policy.jpg' width='100%'>
 
