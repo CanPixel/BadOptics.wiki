@@ -125,7 +125,7 @@ Gives you public opinion estimates per agree/disagree for X questions.
 ### Nuke
 Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/authority.png' width='40px'> + <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/equality.png' width='40px'>
 
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/nuclear-weapon.png' width='200px'>
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/nuclear.png' width='200px'>
 
 Absolutely obliterates everything except nothing.
 
