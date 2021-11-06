@@ -4,7 +4,7 @@
 - Get rid of left wing population.	- [(Death Flights)](#death-flights)
 - Population Count +1 / -1	- [(Liberalisation)](#liberalisation), [(Kamikaze)](#kamikaze)
 
-- Centrification / Moderate / Radicalize entire population.	[(Censoring)](#censoring), [(Overton Shift)](#overton-shift)
+- Deradicalize / Radicalize entire population.	[(Censoring)](#censoring), [(Overton Shift)](#overton-shift)
 - Completely reshuffle / reset ideologies.	[(The Purge)](#the-purge), [(Surveillance)](#surveillance)
 
 - Tinker with other countries’ ideologies / influence.	[(Economic Brainwash)](#economic-brainwash), [(Scorched Ideology)](#scorched-ideology)
