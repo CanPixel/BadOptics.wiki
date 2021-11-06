@@ -37,6 +37,7 @@ Ends the game manually.
 Surrendering is still choosing a side - Not for fencesitters!
 
 <hr>
+<hr>
 
 ## - Authoritarian Policies <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/authority.png' width='90px'>
 
@@ -45,14 +46,14 @@ Surrendering is still choosing a side - Not for fencesitters!
 
 Limit the free ideological expression of your populus. Reshuffle your populus' ideologies. Newspapers become useless.
 
-
+<hr>
 
 ### Surveillance
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/security-camera.png' width='200px'>
 
 Population sweep that forces populus to deradicalize. Maximum control.
 
-
+<hr>
 
 ### Death Flights
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/army (1).png' width='200px'>
@@ -61,7 +62,7 @@ Rid your populus of Left-Wing political orientations by forceful relocation.
 
 Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/authority.png' width='40px'> + <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/wealth.png' width='40px'>
 
-
+<hr>
 
 ### Redirective Institutional Facility (Not Gulag)
 <img id='gulag' src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/military-base.png' width='200px'>
@@ -70,8 +71,9 @@ Rid your populus of Right-Wing political orientations by forceful relocation.
 Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/authority.png' width='40px'> + <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/equality.png' width='40px'>
 
 
-
 <hr>
+<hr>
+
 
 ## - Libertarian Policies  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/liberty.png' width='90px'>
 
@@ -80,28 +82,31 @@ Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icon
 
 Completely reshuffle the ideologies of your populus.
 
-
+<hr>
 
 ### Freedom of Disassociation
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/statue-of-liberty (1).png' width='200px'>
 
 Public opinion can't get to revolting ends for X questions. Why revolt if you got freedom?
 
-
+<hr>
 
 ### Liberalisation
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/earth.png' width='200px'>
 
 Import 1 new citizen into your populus.
 
-
+<hr>
 
 ### Overton Shift
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/bell-tower.png' width='200px'>
 
 General population sweep that radicalizes your populus. Less polarisation
 
+
 <hr>
+<hr>
+
 
 ## - Progressive Policies  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/progress.png' width='90px'>
 
@@ -112,8 +117,10 @@ Gives you public opinion estimates per agree/disagree for X questions.
 
 
 
+
 <hr>
 <hr>
+
 
 
 
@@ -127,14 +134,17 @@ Gives you public opinion estimates per agree/disagree for X questions.
 Absolutely obliterates everything except nothing.
 Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/authority.png' width='40px'> + <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/equality.png' width='40px'>
 
-
+<hr>
 
 ### Scorched Ideology
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/war (1).png' width='200px'>
 
 Military strategy that aims to destroy anything that might be ideologically useful to the enemy.
 
+
 <hr>
+<hr>
+
 
 ## - Libertarian Policies  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/liberty.png' width='90px'>
 
@@ -147,6 +157,9 @@ Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icon
 
 
 <hr>
+<hr>
+
+
 
 ## - Economic Policies  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/wealth.png' width='90px'>
 
@@ -155,7 +168,9 @@ Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icon
 
 Sell your ideas to another ideologyball. International propaganda through market influence! Brainwashes the other ideology into your ideological direction.
 
+
 <hr>
+
 
 ## - Nationalistic Policies  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/nation.png' width='90px'>
 
@@ -164,21 +179,26 @@ Sell your ideas to another ideologyball. International propaganda through market
 
 Offensive warfare designed to strike as a swift, focused blow at an ideologyball.
 
-
+<hr>
 
 ### Imperial March
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/world-war (1).png' width='200px'>
 
 Global frenzy! Declare an informal dispute.
 
-
+<hr>
 
 ### Kamikaze
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/aircraft (1).png' width='200px'>
 
 Offer up one of your own, if it is for glory, all for victory! Engage in hellish combat.
 
+
+
 <hr>
+<hr>
+
+
 
 ## - Diplomatic Policies  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/world.png' width='90px'>
 
@@ -187,21 +207,26 @@ Offer up one of your own, if it is for glory, all for victory! Engage in hellish
 
 Strong diplomatic alliance with ideologyball.
 
-
+<hr>
 
 ### Diplomatic Agreement
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/agreement.png' width='200px'>
 
 50% Chance Alliance with neighbouring ideologyball.
 
-
+<hr>
 
 ### Cease for Peace
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/freedom.png' width='200px'>
 
 Temporarily halts an ongoing war.
 
+
+
 <hr>
+<hr>
+
+
 
 ## - Traditionalistic Policies  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/tradition.png' width='90px'>
 
@@ -210,14 +235,19 @@ Temporarily halts an ongoing war.
 
 Engage in a weak melee dispute against a neighbouring ideologyball.
 
-
+<hr>
 
 ### Siege
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/swords%20(2).png' width='200px'>
 
 Medium war with swords! Used against a neighbouring ideologyball.
 
+
+
 <hr>
+<hr>
+
+
 
 ## - Progressive Policies  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/progress.png' width='90px'>
 
