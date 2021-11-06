@@ -1,13 +1,13 @@
 # Effects of policies
 ## IDEOLOGICAL POLICIES
-- Get rid of right wing population	- [(Gulag)](#redirective-institutional-facility-not-gulag)
-- Get rid of left wing population	- [(Death Flights)](#death-flights)
+- Get rid of right wing population.	- [(Gulag)](#redirective-institutional-facility-not-gulag)
+- Get rid of left wing population.	- [(Death Flights)](#death-flights)
 - Population Count +1 / -1	- [(Liberalisation)](#liberalisation), [(Kamikaze)](#kamikaze)
 
-- Centrification / Moderate / Radicalize entire population	[(Censoring)](#censoring), [(Overton Shift)](#overton-shift)
-- Completely reshuffle / reset ideologies	[(The Purge)](#the-purge), [(Surveillance)](#surveillance)
+- Centrification / Moderate / Radicalize entire population.	[(Censoring)](#censoring), [(Overton Shift)](#overton-shift)
+- Completely reshuffle / reset ideologies.	[(The Purge)](#the-purge), [(Surveillance)](#surveillance)
 
-- Tinker with other countries’ ideologies / influence	[(Economic Brainwash)](#economic-brainwash), [(Scorched Ideology)](#scorched-ideology)
+- Tinker with other countries’ ideologies / influence.	[(Economic Brainwash)](#economic-brainwash), [(Scorched Ideology)](#scorched-ideology)
 
 ## AGRESSIVE POLICIES
 - [(Imperial March)](#imperial-march), [(Blitzkrieg)](#blitzkrieg), [(Tribalwar)](#tribalwar), [(Siege)](#siege), [(Kamikaze)](#kamikaze), [(Nuke)](#nuke), [(Robot Takeover)](#robot-takeover)
@@ -18,8 +18,8 @@
 - Trade [(Economic Brainwash)](#economic-brainwash)
 
 ## PERKS ON SELF
-- Temporarily disable revolts		[(Freedom of Disassociation)](#freedom-of-disassociation)
-- See public opinion outcome estimates before applying them 	[(Big Brain Chip)](#big-brain-chip)
+- Temporarily disable revolts.		[(Freedom of Disassociation)](#freedom-of-disassociation)
+- See public opinion outcome estimates before applying them. 	[(Big Brain Chip)](#big-brain-chip)
 - [(CENSORING)](#censoring)
 - [(SURVEILLANCE)](#surveillance)
 
