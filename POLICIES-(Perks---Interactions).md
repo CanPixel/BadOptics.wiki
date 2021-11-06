@@ -12,8 +12,8 @@
 - Agressive policies [(Imperial March)](#imperial-march), [(Blitzkrieg)](#blitzkrieg), [(Tribalwar)](#tribalwar), [(Siege)](#siege), [(Kamikaze)](#kamikaze), [(Nuke)](#nuke), [(Robot Takeover)](#robot-takeover)
 
 - Alliances [(Diplomatic Agreement)](#diplomatic-agreement), [(Geo-Alliance)](#geo-alliance)
-- Halting war	[(Cease for Peace)](#cease-for-peace)
-- Trade [(Economic Brainwash)](#economic-brainwash)
+- Halting wars	[(Cease for Peace)](#cease-for-peace)
+- Trade & Influencing other ideologies [(Economic Brainwash)](#economic-brainwash)
 
 ## PERKS ON SELF
 - Temporarily disable revolts.		[(Freedom of Disassociation)](#freedom-of-disassociation)
