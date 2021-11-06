@@ -16,8 +16,8 @@
 - Trade & Influencing other ideologies [(Economic Brainwash)](#economic-brainwash)
 
 ## PERKS ON SELF
-- Temporarily disable revolts.		[(Freedom of Disassociation)](#freedom-of-disassociation)
-- See public opinion outcome estimates before applying them. 	[(Big Brain Chip)](#big-brain-chip)
+- Temporarily disable revolts		[(Freedom of Disassociation)](#freedom-of-disassociation)
+- See public opinion outcome estimates before applying them 	[(Big Brain Chip)](#big-brain-chip)
 
 
 <hr> <hr>
