@@ -1,5 +1,5 @@
 # Effects of policies
-## IDEOLOGICAL
+
 - Get rid of right wing population.	- [(Gulag)](#redirective-institutional-facility-not-gulag)
 - Get rid of left wing population.	- [(Death Flights)](#death-flights)
 - Population Count +1 / -1	- [(Liberalisation)](#liberalisation), [(Kamikaze)](#kamikaze)
@@ -11,7 +11,6 @@
 
 - Agressive policies [(Imperial March)](#imperial-march), [(Blitzkrieg)](#blitzkrieg), [(Tribalwar)](#tribalwar), [(Siege)](#siege), [(Kamikaze)](#kamikaze), [(Nuke)](#nuke), [(Robot Takeover)](#robot-takeover)
 
-## DIPLOMATIC
 - Alliances [(Diplomatic Agreement)](#diplomatic-agreement), [(Geo-Alliance)](#geo-alliance)
 - Halting war	[(Cease for Peace)](#cease-for-peace)
 - Trade [(Economic Brainwash)](#economic-brainwash)
