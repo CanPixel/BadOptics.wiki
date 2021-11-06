@@ -14,7 +14,35 @@ Surrendering is still choosing a side - Not for fencesitters!
 
 ## Full Authority
 
+### Censoring
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/approved (1).png' width='200px'>
+
+Limit the free ideological expression of your populus. Newspapers become useless.
+
+
+
+### Surveillance
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/security-camera.png' width='200px'>
+
+Population sweep that forces populus to deradicalize. Maximum control.
+
+
+
+### Death Flights
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/army (1).png' width='200px'>
+
+Rid your populus of Left-Wing political orientations.
+
+
+
 ## Full Liberty
+
+### The Purge
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/weakness.png' width='200px'>
+
+Completely reshuffle the ideologies of your populus.
+
+
 
 ## Full Wealth
 
@@ -38,6 +66,13 @@ Surrendering is still choosing a side - Not for fencesitters!
 
 ## Full Wealth
 
+### Economic Brainwash
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/agreement.png' width='200px'>
+
+Sell your ideas to another ideologyball. International propaganda through market influence! Brainwashes the other ideology into your ideological direction.
+
+
+
 ## Full Equality
 
 ## Full Nation
@@ -60,6 +95,10 @@ Medium war with swords! Used against a neighbouring ideologyball.
 
 ## Full Progress
 
+### Robot Takeover
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/robot.png' width='200px'>
+
+0s and 1s, execute me! ROBOT WAR!!
 
 
 
@@ -69,17 +108,11 @@ Medium war with swords! Used against a neighbouring ideologyball.
 
 
 
-# The Purge
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/weakness.png' width='200px'>
-
-Completely reshuffle the ideologies of your populus.
 
 
 
-# Economic Brainwash
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/agreement.png' width='200px'>
 
-Sell your ideas to another ideologyball. International propaganda through market influence! Brainwashes the other ideology into your ideological direction.
+
 
 
 
@@ -97,13 +130,6 @@ Absolutely obliterates everything except nothing.
 
 
 
-# Surveillance
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/security-camera.png' width='200px'>
-
-Population sweep that forces populus to deradicalize. Maximum control.
-
-
-
 # Geo-Alliance
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/people.png' width='200px'>
 
@@ -118,31 +144,11 @@ Global frenzy! Declare an informal dispute.
 
 
 
-# Censoring
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/approved (1).png' width='200px'>
-
-Limit the free ideological expression of your populus. Newspapers become useless.
-
-
-
 # Diplomatic Agreement
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/agreement.png' width='200px'>
 
 50% Chance Alliance with neighbouring ideologyball.
 
-
-
-# Robot Takeover
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/robot.png' width='200px'>
-
-0s and 1s, execute me! ROBOT WAR!!
-
-
-
-# Death Flights
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/army (1).png' width='200px'>
-
-Rid your populus of Left-Wing political orientations.
 
 
 
