@@ -38,7 +38,7 @@ Surrendering is still choosing a side - Not for fencesitters!
 
 <hr>
 
-## Authoritarian Policies - <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/authority.png' width='90px'>
+## - Authoritarian Policies <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/authority.png' width='90px'>
 
 ### Censoring
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/approved (1).png' width='200px'>
@@ -71,7 +71,7 @@ Rid your populus of Right-Wing political orientations by forceful relocation.
 
 <hr>
 
-## Libertarian Policies  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/liberty.png' width='90px'>
+## - Libertarian Policies  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/liberty.png' width='90px'>
 
 ### The Purge
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/weakness.png' width='200px'>
@@ -101,7 +101,7 @@ General population sweep that radicalizes your populus. Less polarisation
 
 <hr>
 
-## Progressive Policies  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/progress.png' width='90px'>
+## - Progressive Policies  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/progress.png' width='90px'>
 
 ### Big Brain Chip
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/chip.png' width='200px'>
@@ -114,7 +114,7 @@ Gives you public opinion estimates per agree/disagree for X questions.
 
 # Used on other ideologyballs
 
-## Authoritarian Policies  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/authority.png' width='90px'>
+## - Authoritarian Policies  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/authority.png' width='90px'>
 
 ### Nuke
 Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/authority.png' width='40px'> + <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/equality.png' width='40px'>
@@ -132,7 +132,7 @@ Military strategy that aims to destroy anything that might be ideologically usef
 
 <hr>
 
-## Libertarian Policies  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/liberty.png' width='90px'>
+## - Libertarian Policies  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/liberty.png' width='90px'>
 
 ### McNuke
 Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/liberty.png' width='40px'> + <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/wealth.png' width='40px'> 
@@ -143,7 +143,7 @@ Absolutely obliterates everything except nothing.
 
 <hr>
 
-## Economic Policies  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/wealth.png' width='90px'>
+## - Economic Policies  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/wealth.png' width='90px'>
 
 ### Economic Brainwash
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/agreement.png' width='200px'>
@@ -152,7 +152,7 @@ Sell your ideas to another ideologyball. International propaganda through market
 
 <hr>
 
-## Nationalistic Policies  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/nation.png' width='90px'>
+## - Nationalistic Policies  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/nation.png' width='90px'>
 
 ### Blitzkrieg
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/tank.png' width='200px'>
@@ -175,7 +175,7 @@ Offer up one of your own, if it is for glory, all for victory! Engage in hellish
 
 <hr>
 
-## Diplomatic Policies  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/world.png' width='90px'>
+## - Diplomatic Policies  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/world.png' width='90px'>
 
 ### Geo-Alliance
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/people.png' width='200px'>
@@ -198,7 +198,7 @@ Temporarily halts an ongoing war.
 
 <hr>
 
-## Traditionalistic Policies  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/tradition.png' width='90px'>
+## - Traditionalistic Policies  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/tradition.png' width='90px'>
 
 ### Tribalwar
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/spears.png' width='200px'>
@@ -214,7 +214,7 @@ Medium war with swords! Used against a neighbouring ideologyball.
 
 <hr>
 
-## Progressive Policies  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/progress.png' width='90px'>
+## - Progressive Policies  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/progress.png' width='90px'>
 
 ### Robot Takeover
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/robot.png' width='200px'>
