@@ -63,7 +63,7 @@ Rid your populus of Left-Wing political orientations by forceful relocation.
 
 
 ### Redirective Institutional Facility (Not Gulag)
-+ With <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/equality.png' width='40px'>
+Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/authority.png' width='40px'> + <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/equality.png' width='40px'>
 
 <img id='gulag' src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/military-base.png' width='200px'>
 
@@ -123,7 +123,7 @@ Gives you public opinion estimates per agree/disagree for X questions.
 ## Authoritarian Policies  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/authority.png' width='90px'>
 
 ### Nuke
-+ With <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/equality.png' width='40px'>
+Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/authority.png' width='40px'> + <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/equality.png' width='40px'>
 
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/nuclear.png' width='200px'>
 
@@ -141,7 +141,7 @@ Military strategy that aims to destroy anything that might be ideologically usef
 ## Libertarian Policies  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/liberty.png' width='90px'>
 
 ### McNuke
-+ With <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/wealth.png' width='40px'> 
+Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/liberty.png' width='40px'> + <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/wealth.png' width='40px'> 
 
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/nuclear-weapon.png' width='200px'>
 
