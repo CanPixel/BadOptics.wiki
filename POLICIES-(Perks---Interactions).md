@@ -41,12 +41,6 @@ Offensive warfare designed to strike as a swift, focused blow at an ideologyball
 
 
 
-# McNuke
-<img src=''>
-
-Absolutely obliterates everything except nothing
-
-
 # Bombing
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/war (1).png' width='200px'>
 
@@ -54,10 +48,10 @@ Inaccurate quick attack. May make the opponent more furious.
 
 
 
-# Nuke
+# McNuke
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/nuclear-weapon.png' width='200px'>
 
-Devastates everything except nothing
+Absolutely obliterates everything except nothing
 
 
 
