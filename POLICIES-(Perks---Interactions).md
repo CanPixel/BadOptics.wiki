@@ -1,3 +1,7 @@
+2 types of policies
+Some policies you can impose on your own populus, but most of them are used to interact with other countries.
+
+
 # Surrender
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/surrender%20(3).png' width='200px'>
 
@@ -21,14 +25,14 @@ Medium war with swords! Used against a neighbouring ideologyball.
 
 
 # The Purge
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/helmet.png' width='200px'>
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/weakness.png' width='200px'>
 
 Completely reshuffle the ideologies of your populus.
 
 
 
 # Economic Brainwash
-<img src=''>
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/agreement.png' width='200px'>
 
 Sell your ideas to another ideologyball, market influence! International propaganda, brainwash another ideologyball into your ideology.
 
@@ -38,13 +42,6 @@ Sell your ideas to another ideologyball, market influence! International propaga
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/tank.png' width='200px'>
 
 Offensive warfare designed to strike as a swift, focused blow at an ideologyball.
-
-
-
-# Bombing
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/war (1).png' width='200px'>
-
-Inaccurate quick attack. May make the opponent more furious.
 
 
 
@@ -72,7 +69,7 @@ Strong diplomatic alliance with ideologyball
 # Imperial March
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/world-war (1).png' width='200px'>
 
-Global frenzy!
+Global frenzy! Declare an informal dispute.
 
 
 
@@ -101,13 +98,6 @@ Limit the free ideological expression of your populus. Newspapers become useless
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/army (1).png' width='200px'>
 
 Rid your populus of Left-Wing political orientations.
-
-
-
-# War
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/helmet (1).png' width='200px'>
-
-Declare a formal dispute. Engage in hellish combat.
 
 
 
@@ -142,7 +132,7 @@ Military strategy that aims to destroy anything that might be ideologically usef
 # Kamikaze
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/aircraft (1).png' width='200px'>
 
-Offer up one of your own, if it is for glory, it is all for victory!
+Offer up one of your own, if it is for glory, all for victory! Engage in hellish combat.
 
 
 
