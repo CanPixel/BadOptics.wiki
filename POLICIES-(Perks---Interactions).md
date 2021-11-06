@@ -101,12 +101,6 @@ General population sweep that radicalizes your populus. Less polarisation
 
 <hr>
 
-## Full Wealth  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/wealth.png' width='50px'>
-## Full Equality  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/equality.png' width='50px'>
-## Full Nation  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/nation.png' width='50px'>
-## Full World  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/world.png' width='50px'>
-## Full Tradition  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/tradition.png' width='50px'>
-
 ## Progressive Policies  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/progress.png' width='90px'>
 
 ### Big Brain Chip
