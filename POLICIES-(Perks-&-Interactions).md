@@ -102,7 +102,7 @@ Import 1 new citizen into your populus.
 ### Overton Shift
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/bell-tower.png' width='200px'>
 
-General population sweep that radicalizes your populus. Less polarisation
+General population sweep that radicalizes your populus. More polarisation.
 
 
 <hr>
