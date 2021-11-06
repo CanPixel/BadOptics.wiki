@@ -36,7 +36,7 @@
 Ends the game manually.
 Surrendering is still choosing a side - Not for fencesitters!
 
-
+<hr>
 
 ## Authoritarian Policies - <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/authority.png' width='90px'>
 
@@ -69,7 +69,7 @@ Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icon
 
 Rid your populus of Right-Wing political orientations by forceful relocation.
 
-
+<hr>
 
 ## Libertarian Policies  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/liberty.png' width='90px'>
 
@@ -99,7 +99,7 @@ Import 1 new citizen into your populus.
 
 General population sweep that radicalizes your populus. Less polarisation
 
-
+<hr>
 
 ## Full Wealth  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/wealth.png' width='50px'>
 ## Full Equality  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/equality.png' width='50px'>
@@ -114,7 +114,7 @@ General population sweep that radicalizes your populus. Less polarisation
 
 Gives you public opinion estimates per agree/disagree for X questions.
 
-
+<hr>
 
 
 
@@ -136,7 +136,7 @@ Absolutely obliterates everything except nothing.
 
 Military strategy that aims to destroy anything that might be ideologically useful to the enemy.
 
-
+<hr>
 
 ## Libertarian Policies  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/liberty.png' width='90px'>
 
@@ -147,7 +147,7 @@ Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icon
 
 Absolutely obliterates everything except nothing.
 
-
+<hr>
 
 ## Economic Policies  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/wealth.png' width='90px'>
 
@@ -156,7 +156,7 @@ Absolutely obliterates everything except nothing.
 
 Sell your ideas to another ideologyball. International propaganda through market influence! Brainwashes the other ideology into your ideological direction.
 
-
+<hr>
 
 ## Egalitarian Policies  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/equality.png' width='90px'>
 
@@ -181,7 +181,7 @@ Global frenzy! Declare an informal dispute.
 
 Offer up one of your own, if it is for glory, all for victory! Engage in hellish combat.
 
-
+<hr>
 
 ## Diplomatic Policies  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/world.png' width='90px'>
 
@@ -204,7 +204,7 @@ Strong diplomatic alliance with ideologyball.
 
 Temporarily halts an ongoing war.
 
-
+<hr>
 
 ## Traditionalistic Policies  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/tradition.png' width='90px'>
 
@@ -220,7 +220,7 @@ Engage in a weak melee dispute against a neighbouring ideologyball.
 
 Medium war with swords! Used against a neighbouring ideologyball.
 
-
+<hr>
 
 ## Progressive Policies  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/progress.png' width='90px'>
 
