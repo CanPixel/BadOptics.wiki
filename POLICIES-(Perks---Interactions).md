@@ -55,11 +55,11 @@ Population sweep that forces populus to deradicalize. Maximum control.
 
 
 ### Death Flights
-Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/authority.png' width='40px'> + <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/wealth.png' width='40px'>
-
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/army (1).png' width='200px'>
 
 Rid your populus of Left-Wing political orientations by forceful relocation.
+Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/authority.png' width='40px'> + <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/wealth.png' width='40px'>
+
 
 
 ### Redirective Institutional Facility (Not Gulag)
