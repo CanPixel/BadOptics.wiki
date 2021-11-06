@@ -20,7 +20,7 @@
 - See public opinion outcome estimates before applying them. 	[(Big Brain Chip)](#big-brain-chip)
 
 
-<hr>
+<hr> <hr>
 
 
 # 2 types of interactions within policies
