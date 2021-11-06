@@ -28,10 +28,17 @@ Population sweep that forces populus to deradicalize. Maximum control.
 
 
 
-### Death Flights
+### Death Flights [Authority + Wealth]
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/army (1).png' width='200px'>
 
-Rid your populus of Left-Wing political orientations.
+Rid your populus of Left-Wing political orientations by forceful relocation.
+
+
+
+### Redirective Institutional Facility (Not Gulag) [Authority + Equality]
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/military-base.png' width='200px'>
+
+Rid your populus of Right-Wing political orientations by forceful relocation.
 
 
 
@@ -41,6 +48,27 @@ Rid your populus of Left-Wing political orientations.
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/weakness.png' width='200px'>
 
 Completely reshuffle the ideologies of your populus.
+
+
+
+### Freedom of Disassociation
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/statue-of-liberty (1).png' width='200px'>
+
+Public opinion can't get to revolting ends for X questions. Why revolt if you got freedom?
+
+
+
+### Liberalisation
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/earth.png' width='200px'>
+
+Import 1 new citizen into your populus.
+
+
+
+### Overton Shift
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/bell-tower.png' width='200px'>
+
+General population sweep that radicalizes your populus. Less polarisation
 
 
 
@@ -56,13 +84,41 @@ Completely reshuffle the ideologies of your populus.
 
 ## Full Progress
 
+### Big Brain Chip
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/chip.png' width='200px'>
+
+Gives you public opinion estimates per agree/disagree for X questions.
+
+
+
 
 
 # Used on other ideologyballs
 
 ## Full Authority
 
+### Nuke [Authority + Equality]
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/nuclear-weapon.png' width='200px'>
+
+Absolutely obliterates everything except nothing.
+
+
+
+### Scorched Ideology
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/war (1).png' width='200px'>
+
+Military strategy that aims to destroy anything that might be ideologically useful to the enemy.
+
+
+
 ## Full Liberty
+
+### McNuke [Liberty + Wealth]
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/nuclear-weapon.png' width='200px'>
+
+Absolutely obliterates everything except nothing.
+
+
 
 ## Full Wealth
 
@@ -77,7 +133,49 @@ Sell your ideas to another ideologyball. International propaganda through market
 
 ## Full Nation
 
+### Blitzkrieg
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/tank.png' width='200px'>
+
+Offensive warfare designed to strike as a swift, focused blow at an ideologyball.
+
+
+
+### Imperial March
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/world-war (1).png' width='200px'>
+
+Global frenzy! Declare an informal dispute.
+
+
+
+### Kamikaze
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/aircraft (1).png' width='200px'>
+
+Offer up one of your own, if it is for glory, all for victory! Engage in hellish combat.
+
+
+
 ## Full Universal (World)
+
+### Geo-Alliance
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/people.png' width='200px'>
+
+Strong diplomatic alliance with ideologyball.
+
+
+
+### Diplomatic Agreement
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/agreement.png' width='200px'>
+
+50% Chance Alliance with neighbouring ideologyball.
+
+
+
+### Cease for Peace
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/freedom.png' width='200px'>
+
+Temporarily halts an ongoing war.
+
+
 
 ## Full Tradition
 
@@ -107,103 +205,5 @@ Medium war with swords! Used against a neighbouring ideologyball.
 
 
 
-
-
-
-
-
-
-
-
-
-# Blitzkrieg
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/tank.png' width='200px'>
-
-Offensive warfare designed to strike as a swift, focused blow at an ideologyball.
-
-
-
-# McNuke
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/nuclear-weapon.png' width='200px'>
-
-Absolutely obliterates everything except nothing.
-
-
-
-# Geo-Alliance
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/people.png' width='200px'>
-
-Strong diplomatic alliance with ideologyball.
-
-
-
-# Imperial March
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/world-war (1).png' width='200px'>
-
-Global frenzy! Declare an informal dispute.
-
-
-
-# Diplomatic Agreement
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/agreement.png' width='200px'>
-
-50% Chance Alliance with neighbouring ideologyball.
-
-
-
-
-# Cease for Peace
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/freedom.png' width='200px'>
-
-Temporarily halts an ongoing war.
-
-
-
-# Redirective Institutional Facility (Not Gulag)
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/military-base.png' width='200px'>
-
-Rid your populus of Right-Wing political orientations by forceful relocation.
-
-
-
-# Big Brain Chip
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/chip.png' width='200px'>
-
-Gives you public opinion estimates per agree/disagree for X questions.
-
-
-
-# Scorched Ideology
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/war (1).png' width='200px'>
-
-Military strategy that aims to destroy anything that might be ideologically useful to the enemy.
-
-
-
-# Kamikaze
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/aircraft (1).png' width='200px'>
-
-Offer up one of your own, if it is for glory, all for victory! Engage in hellish combat.
-
-
-
-# Freedom of Disassociation
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/statue-of-liberty (1).png' width='200px'>
-
-Public opinion can't get to revolting ends for X questions. Why revolt if you got freedom?
-
-
-
-# Liberalisation
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/earth.png' width='200px'>
-
-Import 1 new citizen into your populus.
-
-
-
-# Overton Shift
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/bell-tower.png' width='200px'>
-
-General population sweep that radicalizes your populus. Less polarisation
 
 
