@@ -13,7 +13,7 @@ Surrendering is still choosing a side - Not for fencesitters!
 # Tribalwar
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/spears.png' width='200px'>
 
-Weak melee dispute against a neighbouring ideologyball
+Weak melee dispute against a neighbouring ideologyball.
 
 
 
@@ -48,7 +48,7 @@ Offensive warfare designed to strike as a swift, focused blow at an ideologyball
 # McNuke
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/nuclear-weapon.png' width='200px'>
 
-Absolutely obliterates everything except nothing
+Absolutely obliterates everything except nothing.
 
 
 
@@ -62,7 +62,7 @@ Population sweep that forces populus to deradicalize. Maximum control.
 # Geo-Alliance
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/people.png' width='200px'>
 
-Strong diplomatic alliance with ideologyball
+Strong diplomatic alliance with ideologyball.
 
 
 
@@ -83,7 +83,7 @@ Limit the free ideological expression of your populus. Newspapers become useless
 # Diplomatic Agreement
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/agreement.png' width='200px'>
 
-50% Chance Alliance with neighbouring ideologyball
+50% Chance Alliance with neighbouring ideologyball.
 
 
 
@@ -125,7 +125,7 @@ Gives you public opinion estimates per agree/disagree for X questions.
 # Scorched Ideology
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/bombing.png' width='200px'>
 
-Military strategy that aims to destroy anything that might be ideologically useful to the enemy
+Military strategy that aims to destroy anything that might be ideologically useful to the enemy.
 
 
 
