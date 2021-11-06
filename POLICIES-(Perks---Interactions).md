@@ -13,7 +13,7 @@ Surrendering is still choosing a side - Not for fencesitters!
 # Tribalwar
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/spears.png' width='200px'>
 
-Weak melee dispute against a neighbouring ideologyball.
+Engage in a weak melee dispute against a neighbouring ideologyball.
 
 
 
