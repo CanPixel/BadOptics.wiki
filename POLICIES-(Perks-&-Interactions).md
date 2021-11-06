@@ -130,7 +130,7 @@ Gives you public opinion estimates per agree/disagree for X questions.
 ## - Authoritarian Policies  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/authority.png' width='90px'>
 
 ### Nuke
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/nuclear-bomb.png' width='200px'>
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/nuclear-weapon.png' width='200px'>
 
 Absolutely obliterates everything except nothing.
 
@@ -151,7 +151,7 @@ Military strategy that aims to destroy anything that might be ideologically usef
 ## - Libertarian Policies  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/liberty.png' width='90px'>
 
 ### McNuke
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/nuclear-weapon.png' width='200px'>
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/nuclear-bomb.png' width='200px'>
 
 Absolutely obliterates everything except nothing.
 
