@@ -123,7 +123,7 @@ Gives you public opinion estimates per agree/disagree for X questions.
 
 
 # Scorched Ideology
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/bombing.png' width='200px'>
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/war (1).png' width='200px'>
 
 Military strategy that aims to destroy anything that might be ideologically useful to the enemy.
 
