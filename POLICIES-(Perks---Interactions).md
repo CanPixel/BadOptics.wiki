@@ -4,7 +4,7 @@
 
 # Effects of policies
 ## IDEOLOGICAL POLICIES
-- Get rid of right wing population	[(Gulag)](#redirective-institutional-facility-(not-gulag))
+- Get rid of right wing population	[(Gulag)](#redirective-institutional-facility-not-gulag)
 - Get rid of left wing population	[Death Flights]
 - Population Count +1 / -1	[Liberalisation, Kamikaze]
 
