@@ -1,19 +1,50 @@
 2 types of policies
-Some policies you can impose on your own populus, but most of them are used to interact with other countries.
+- Some policies you can impose on your own populus, but most of them are used to interact with other countries.
 
-# Used On Populus
 
-# Used against other ideologyballs
+# Used on self
 
-## CENTRIST
-
-### Surrender
+## Surrender
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/surrender%20(3).png' width='200px'>
 
 Ends the game manually.
 Surrendering is still choosing a side - Not for fencesitters!
 
 
+
+## Full Authority
+
+## Full Liberty
+
+## Full Wealth
+
+## Full Equality
+
+## Full Nation
+
+## Full Universal (World)
+
+## Full Tradition
+
+## Full Progress
+
+
+
+# Used on other ideologyballs
+
+## Full Authority
+
+## Full Liberty
+
+## Full Wealth
+
+## Full Equality
+
+## Full Nation
+
+## Full Universal (World)
+
+## Full Tradition
 
 ### Tribalwar
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/spears.png' width='200px'>
@@ -22,10 +53,19 @@ Engage in a weak melee dispute against a neighbouring ideologyball.
 
 
 
-# Siege
+### Siege
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/swords%20(2).png' width='200px'>
 
 Medium war with swords! Used against a neighbouring ideologyball.
+
+## Full Progress
+
+
+
+
+
+
+
 
 
 
