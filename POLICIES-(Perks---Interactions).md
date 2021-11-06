@@ -75,7 +75,7 @@ Rid your populus of Right-Wing political orientations by forceful relocation.
 
 
 
-## Full Liberty
+## Full Liberty  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/liberty.png' width='50px'>
 
 ### The Purge
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/weakness.png' width='200px'>
@@ -105,17 +105,17 @@ General population sweep that radicalizes your populus. Less polarisation
 
 
 
-## Full Wealth
+## Full Wealth  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/wealth.png' width='50px'>
 
-## Full Equality
+## Full Equality  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/equality.png' width='50px'>
 
-## Full Nation
+## Full Nation  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/nation.png' width='50px'>
 
-## Full Universal (World)
+## Full World  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/world.png' width='50px'>
 
-## Full Tradition
+## Full Tradition  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/tradition.png' width='50px'>
 
-## Full Progress
+## Full Progress  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/progress.png' width='50px'>
 
 ### Big Brain Chip
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/chip.png' width='200px'>
@@ -128,7 +128,7 @@ Gives you public opinion estimates per agree/disagree for X questions.
 
 # Used on other ideologyballs
 
-## Full Authority
+## Full Authority  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/authority.png' width='50px'>
 
 ### Nuke [Authority + Equality]
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/nuclear-weapon.png' width='200px'>
@@ -144,7 +144,7 @@ Military strategy that aims to destroy anything that might be ideologically usef
 
 
 
-## Full Liberty
+## Full Liberty  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/liberty.png' width='50px'>
 
 ### McNuke [Liberty + Wealth]
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/nuclear-weapon.png' width='200px'>
@@ -153,7 +153,7 @@ Absolutely obliterates everything except nothing.
 
 
 
-## Full Wealth
+## Full Wealth  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/wealth.png' width='50px'>
 
 ### Economic Brainwash
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/agreement.png' width='200px'>
@@ -162,9 +162,9 @@ Sell your ideas to another ideologyball. International propaganda through market
 
 
 
-## Full Equality
+## Full Equality  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/equality.png' width='50px'>
 
-## Full Nation
+## Full Nation  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/nation.png' width='50px'>
 
 ### Blitzkrieg
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/tank.png' width='200px'>
@@ -187,7 +187,7 @@ Offer up one of your own, if it is for glory, all for victory! Engage in hellish
 
 
 
-## Full Universal (World)
+## Full World  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/world.png' width='50px'>
 
 ### Geo-Alliance
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/people.png' width='200px'>
@@ -210,7 +210,7 @@ Temporarily halts an ongoing war.
 
 
 
-## Full Tradition
+## Full Tradition  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/tradition.png' width='50px'>
 
 ### Tribalwar
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/spears.png' width='200px'>
@@ -224,7 +224,9 @@ Engage in a weak melee dispute against a neighbouring ideologyball.
 
 Medium war with swords! Used against a neighbouring ideologyball.
 
-## Full Progress
+
+
+## Full Progress  -  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/progress.png' width='50px'>
 
 ### Robot Takeover
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/robot.png' width='200px'>
