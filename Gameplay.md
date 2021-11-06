@@ -56,6 +56,10 @@ As of yet the game features the following political values:
 ## Finding Middleground
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_catering.jpg'>
 
+- Citizens will instantly like you (100% public opinion) if you have the exact same ideology as them.
+- The rest is based on your ideological distance to their ideology.
+- Citizen count is dynamic, you can increase/reduce your citizen count with certain policies. This of course, has effect on the total public opinion.
+
 <hr>
 
 # The IdeologyDex
