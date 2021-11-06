@@ -1,9 +1,11 @@
 2 types of policies
 Some policies you can impose on your own populus, but most of them are used to interact with other countries.
 
-# CENTRIST
+# Used On Populus
 
-## Surrender
+## CENTRIST
+
+### Surrender
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/surrender%20(3).png' width='200px'>
 
 Ends the game manually.
@@ -11,7 +13,7 @@ Surrendering is still choosing a side - Not for fencesitters!
 
 
 
-## Tribalwar
+### Tribalwar
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/spears.png' width='200px'>
 
 Engage in a weak melee dispute against a neighbouring ideologyball.
