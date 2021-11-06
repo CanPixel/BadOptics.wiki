@@ -65,7 +65,7 @@ Rid your populus of Left-Wing political orientations by forceful relocation.
 
 ### Redirective Institutional Facility (Not Gulag) [Authority + Equality]
 [gulag](#gulag)
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/military-base.png' width='200px'>
+<img id='gulag' src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/military-base.png' width='200px'>
 
 Rid your populus of Right-Wing political orientations by forceful relocation.
 
