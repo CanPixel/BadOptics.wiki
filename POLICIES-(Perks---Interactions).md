@@ -5,7 +5,7 @@
 # Effects of policies
 ## IDEOLOGICAL POLICIES
 - Get rid of right wing population	[(Gulag)](#redirective-institutional-facility-not-gulag)
-- Get rid of left wing population	[Death Flights]
+- Get rid of left wing population	[(Death Flights)(#death-flights)]
 - Population Count +1 / -1	[Liberalisation, Kamikaze]
 
 - Centrification / Moderate / Radicalize entire population	[Censoring, Overton Shift]
@@ -56,7 +56,9 @@ Population sweep that forces populus to deradicalize. Maximum control.
 
 
 
-### Death Flights [Authority + Wealth]
+### Death Flights
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/authority.png' width='50px'> + <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/wealth.png' width='50px'>
+
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/army (1).png' width='200px'>
 
 Rid your populus of Left-Wing political orientations by forceful relocation.
