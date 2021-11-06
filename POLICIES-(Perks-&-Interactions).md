@@ -169,7 +169,7 @@ Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icon
 ### Economic Brainwash
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/agreement.png' width='200px'>
 
-Sell your ideas to another ideologyball. International propaganda through market influence! Brainwashes the other ideology into your ideological direction.
+Sell your ideas to another ideologyball. International propaganda through market influence! Brainwashes the other ideology into your direction.
 
 
 <hr>
