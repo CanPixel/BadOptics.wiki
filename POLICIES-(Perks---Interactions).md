@@ -38,7 +38,7 @@ Surrendering is still choosing a side - Not for fencesitters!
 
 
 
-## Authoritarian Policies - <img style='margin:150px 0 0 0;' src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/authority.png' width='90px'>
+## Authoritarian Policies - <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/authority.png' width='90px'>
 
 ### Censoring
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/approved (1).png' width='200px'>
