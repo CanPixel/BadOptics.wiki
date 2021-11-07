@@ -20,7 +20,7 @@
 ## PERKS ON SELF
 - Temporarily disable revolts		[(Freedom of Disassociation)](#freedom-of-disassociation)
 - See public opinion outcome estimates before applying them, for X turns 	[(Big Brain Chip)](#big-brain-chip)
-- More answer weight/impact for X turns       [Populism]
+- More answer weight/impact for X turns       [(Populism)](#populism)
 
 
 <hr> <hr>
@@ -31,7 +31,7 @@
 
 
 
-# Used on self
+# Used on self / populus
 
 ## Surrender
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/surrender%20(3).png' width='200px'>
@@ -41,6 +41,18 @@ Surrendering is still choosing a side - Not for fencesitters!
 
 <hr>
 <hr>
+
+
+
+### Populism
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/loudspeaker (1).png' width='200px'>
+
+Radically increases your answer weight for X turns. All answers have more impact.
+
+
+<hr>
+<hr>
+
 
 ## - Authoritarian Policies <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/authority.png' width='90px'>
 
