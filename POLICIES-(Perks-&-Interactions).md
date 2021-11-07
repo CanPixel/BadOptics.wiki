@@ -1,5 +1,6 @@
 # POLICY EFFECTS
 
+## PERKS ON POPULUS
 - Get rid of right wing population	[(Gulag)](#redirective-institutional-facility-not-gulag)
 - Get rid of left wing population	[(Death Flights)](#death-flights)
 - Population Count +1 / -1	[(Liberalisation)](#liberalisation), [(Kamikaze)](#kamikaze)
@@ -7,6 +8,7 @@
 - Deradicalize / Radicalize entire population	[(Surveillance)](#surveillance), [(The Purge)](#the-purge)
 - Completely reshuffle / reset ideologies	[(Overton Shift)](#overton-shift), [(Censoring)](#censoring)
 
+## PERKS ON OTHER 'COUNTRIES'
 - Tinker with other countries’ ideologies / influence	[(Economic Brainwash)](#economic-brainwash), [(Scorched Ideology)](#scorched-ideology)
 
 - Agressive policies [(Imperial March)](#imperial-march), [(Blitzkrieg)](#blitzkrieg), [(Tribalwar)](#tribalwar), [(Siege)](#siege), [(Kamikaze)](#kamikaze), [(Nuke)](#nuke), [(Robot Takeover)](#robot-takeover)
