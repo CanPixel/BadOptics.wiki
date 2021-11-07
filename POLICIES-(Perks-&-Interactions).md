@@ -20,6 +20,7 @@
 ## PERKS ON SELF
 - Temporarily disable revolts		[(Freedom of Disassociation)](#freedom-of-disassociation)
 - See public opinion outcome estimates before applying them 	[(Big Brain Chip)](#big-brain-chip)
+- More answer weight/impact for X turns       [Populism]
 
 
 <hr> <hr>
