@@ -40,8 +40,6 @@ Ends the game manually.
 Surrendering is still choosing a side - Not for fencesitters!
 
 <hr>
-<hr>
-
 
 
 ### Populism
