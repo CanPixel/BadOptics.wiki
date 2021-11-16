@@ -11,8 +11,9 @@
 ## PERKS ON OTHER 'COUNTRIES'
 - Tinker with other countries’ ideologies / influence / trade	[(Economic Brainwash)](#economic-brainwash), [(Scorched Ideology)](#scorched-ideology)
 
-- Starting wars [(Imperial March)](#imperial-march), [(Blitzkrieg)](#blitzkrieg), [(Tribalwar)](#tribalwar), [(Saintless Siege)](#saintless-siege), [(Kamikaze)](#kamikaze), [(Nuke)](#nuke), [(Robot Takeover)](#robot-takeover), [(Roman Conquest)](#roman-conquest)
+- Starting wars [(Imperial March)](#imperial-march), [(Blitzkrieg)](#blitzkrieg), [(Tribalwar)](#tribalwar), [(Saintless Siege)](#saintless-siege), [(Kamikaze)](#kamikaze), [(Robot Takeover)](#robot-takeover), [(Roman Conquest)](#roman-conquest)
 - Halting wars	[(Cease for Peace)](#cease-for-peace)
+- Nukes [(Nuke)](#nuke), [(McNuke)](#mcnuke)
 
 - Alliances lock the ability to declare war on the player for X turns [(Geo-Alliance)](#geo-alliance)
 - 'Manually' pleases a selected country which temporarily increases their positivity towards you [(Diplomatic Agreement)](#diplomatic-agreement)
