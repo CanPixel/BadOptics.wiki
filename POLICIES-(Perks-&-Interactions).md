@@ -243,7 +243,7 @@ Strong diplomatic ties with a country for X turns. Locks the ability of the othe
 <hr>
 
 ### Diplomatic Agreement
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/agreement.png' width='200px'>
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/diplomacy (1).png' width='200px'>
 
 'Manually' pleases a selected country which temporarily increases their positivity towards you.
 
