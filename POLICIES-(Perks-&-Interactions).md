@@ -9,7 +9,7 @@
 - Completely reshuffle / reset ideologies	[(Overton Shift)](#overton-shift), [(Censoring)](#censoring)
 
 ## PERKS ON OTHER 'COUNTRIES'
-- Tinker with other countries’ ideologies / influence / trade [(Economic Brainwash)](#economic-brainwash)
+- Tinker with other countries’ ideologies / influence / trade [(Economic Subversion)](#economic-subversion)
 - Resetting the ideology of an attacked country [(Scorched Ideology)](#scorched-ideology)
 
 - Starting wars [(Imperial March)](#imperial-march), [(Blitzkrieg)](#blitzkrieg), [(Tribalwar)](#tribalwar), [(Saintless Siege)](#saintless-siege), [(Kamikaze)](#kamikaze), [(Robot Takeover)](#robot-takeover), [(Roman Conquest)](#roman-conquest)
