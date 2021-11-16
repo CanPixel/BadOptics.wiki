@@ -11,13 +11,13 @@
 ## PERKS ON OTHER 'COUNTRIES'
 - Tinker with other countries’ ideologies / influence	[(Economic Brainwash)](#economic-brainwash), [(Scorched Ideology)](#scorched-ideology)
 
-- Agressive policies [(Imperial March)](#imperial-march), [(Blitzkrieg)](#blitzkrieg), [(Tribalwar)](#tribalwar), [(Holy Siege)](#holy-siege), [(Kamikaze)](#kamikaze), [(Nuke)](#nuke), [(Robot Takeover)](#robot-takeover), [(Roman Conquest)](#roman-conquest)
+- Agressive policies [(Imperial March)](#imperial-march), [(Blitzkrieg)](#blitzkrieg), [(Tribalwar)](#tribalwar), [(Saintless Siege)](#saintless-siege), [(Kamikaze)](#kamikaze), [(Nuke)](#nuke), [(Robot Takeover)](#robot-takeover), [(Roman Conquest)](#roman-conquest)
 
 - Alliances [(Diplomatic Agreement)](#diplomatic-agreement), [(Geo-Alliance)](#geo-alliance)
 - Halting wars	[(Cease for Peace)](#cease-for-peace)
 - Trade & Influencing other ideologies [(Economic Brainwash)](#economic-brainwash)
 
-- Persuade other balls into starting (religious) wars against their neighbouring (more secular) countries. [(Holy Siege)](#holy-siege)
+- Persuade other balls into starting (religious) wars against their neighbouring (more secular) countries. [(Holy Crusade)](#holy-crusade)
 - Encourage other balls into starting wars against neighbouring countries of opposite values. [(Dutiful Warmonger)](#dutiful-warmonger)
 
 ## PERKS ON SELF
@@ -268,12 +268,17 @@ Engage in a melee dispute against a neighbouring ideologyball.
 
 <hr>
 
-### Holy Siege
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/swords%20(2).png' width='200px'>
+### Holy Crusade
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/swords%20(1).png' width='200px'>
 
 Divine war with swords! Encourage a neighbouring ideologyball into aggression towards a secular neighbour. 
 
+<hr>
 
+### Saintless Siege
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/swords%20(2).png' width='200px'>
+
+Violent skirmish with swords! Onwards onto the battlefield!
 
 <hr>
 <hr>
