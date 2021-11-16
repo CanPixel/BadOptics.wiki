@@ -9,14 +9,13 @@
 - Completely reshuffle / reset ideologies	[(Overton Shift)](#overton-shift), [(Censoring)](#censoring)
 
 ## PERKS ON OTHER 'COUNTRIES'
-- Tinker with other countries’ ideologies / influence	[(Economic Brainwash)](#economic-brainwash), [(Scorched Ideology)](#scorched-ideology)
+- Tinker with other countries’ ideologies / influence / trade	[(Economic Brainwash)](#economic-brainwash), [(Scorched Ideology)](#scorched-ideology)
 
-- Agressive policies [(Imperial March)](#imperial-march), [(Blitzkrieg)](#blitzkrieg), [(Tribalwar)](#tribalwar), [(Saintless Siege)](#saintless-siege), [(Kamikaze)](#kamikaze), [(Nuke)](#nuke), [(Robot Takeover)](#robot-takeover), [(Roman Conquest)](#roman-conquest)
+- Starting wars [(Imperial March)](#imperial-march), [(Blitzkrieg)](#blitzkrieg), [(Tribalwar)](#tribalwar), [(Saintless Siege)](#saintless-siege), [(Kamikaze)](#kamikaze), [(Nuke)](#nuke), [(Robot Takeover)](#robot-takeover), [(Roman Conquest)](#roman-conquest)
+- Halting wars	[(Cease for Peace)](#cease-for-peace)
 
 - Alliances lock the ability to declare war on the player for X turns [(Geo-Alliance)](#geo-alliance)
 - 'Manually' pleases a selected country which temporarily increases their positivity towards you [(Diplomatic Agreement)](#diplomatic-agreement)
-- Halting wars	[(Cease for Peace)](#cease-for-peace)
-- Trade & Influencing other ideologies [(Economic Brainwash)](#economic-brainwash)
 
 - Persuade other balls into starting (religious) wars against their neighbouring (more secular) countries. [(Holy Crusade)](#holy-crusade)
 - Encourage other balls into starting wars against neighbouring countries of opposite values. [(Dutiful Warmonger)](#dutiful-warmonger)
