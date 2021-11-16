@@ -252,8 +252,7 @@ Strong diplomatic ties with a country for X turns. Locks the ability of the othe
 ### Cease for Peace
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/freedom.png' width='200px'>
 
-Temporarily halts an ongoing war.
-
+Halts an ongoing war once.
 
 
 <hr>
