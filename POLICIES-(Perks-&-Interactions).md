@@ -269,14 +269,14 @@ Engage in a melee dispute against a neighbouring ideologyball.
 <hr>
 
 ### Holy Crusade
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/swords%20(1).png' width='200px'>
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/swords (1).png' width='200px'>
 
 Divine war with swords! Encourage a neighbouring ideologyball into aggression towards a secular neighbour. 
 
 <hr>
 
 ### Saintless Siege
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/swords%20(2).png' width='200px'>
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/swords (2).png' width='200px'>
 
 Violent skirmish with swords! Onwards onto the battlefield!
 
