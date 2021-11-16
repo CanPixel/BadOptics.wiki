@@ -45,7 +45,7 @@ Surrendering is still choosing a side - Not for fencesitters!
 ### Populism
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/loudspeaker (1).png' width='200px'>
 
-Radically increases your answer weight for X turns. All answers have more impact.
+Radically increases your answer weight for X turns. All answers have more impact. Could be used as a last effort to save you from low public opinion.
 
 
 <hr>
