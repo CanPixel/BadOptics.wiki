@@ -13,7 +13,8 @@
 
 - Agressive policies [(Imperial March)](#imperial-march), [(Blitzkrieg)](#blitzkrieg), [(Tribalwar)](#tribalwar), [(Saintless Siege)](#saintless-siege), [(Kamikaze)](#kamikaze), [(Nuke)](#nuke), [(Robot Takeover)](#robot-takeover), [(Roman Conquest)](#roman-conquest)
 
-- Alliances [(Diplomatic Agreement)](#diplomatic-agreement), [(Geo-Alliance)](#geo-alliance)
+- Alliances lock the ability to declare war on the player for X turns [(Geo-Alliance)](#geo-alliance)
+- 'Manually' pleases a selected country which temporarily increases their positivity towards you [(Diplomatic Agreement)](#diplomatic-agreement)
 - Halting wars	[(Cease for Peace)](#cease-for-peace)
 - Trade & Influencing other ideologies [(Economic Brainwash)](#economic-brainwash)
 
@@ -243,7 +244,7 @@ Strong diplomatic ties with a country for X turns. Locks the ability of the othe
 ### Diplomatic Agreement
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/agreement.png' width='200px'>
 
-50% Chance Alliance with neighbouring ideologyball.
+'Manually' pleases a selected country which temporarily increases their positivity towards you.
 
 <hr>
 
