@@ -11,13 +11,14 @@
 ## PERKS ON OTHER 'COUNTRIES'
 - Tinker with other countries’ ideologies / influence	[(Economic Brainwash)](#economic-brainwash), [(Scorched Ideology)](#scorched-ideology)
 
-- Agressive policies [(Imperial March)](#imperial-march), [(Blitzkrieg)](#blitzkrieg), [(Tribalwar)](#tribalwar), [(Holy Siege)](#holy-siege), [(Kamikaze)](#kamikaze), [(Nuke)](#nuke), [(Robot Takeover)](#robot-takeover)
+- Agressive policies [(Imperial March)](#imperial-march), [(Blitzkrieg)](#blitzkrieg), [(Tribalwar)](#tribalwar), [(Holy Siege)](#holy-siege), [(Kamikaze)](#kamikaze), [(Nuke)](#nuke), [(Robot Takeover)](#robot-takeover), [(Roman Conquest)](#roman-conquest)
 
 - Alliances [(Diplomatic Agreement)](#diplomatic-agreement), [(Geo-Alliance)](#geo-alliance)
 - Halting wars	[(Cease for Peace)](#cease-for-peace)
 - Trade & Influencing other ideologies [(Economic Brainwash)](#economic-brainwash)
 
-- Persuade other balls into starting (religious) wars against their neighbouring (more secular) countries. [Holy Siege](#holy-siege)
+- Persuade other balls into starting (religious) wars against their neighbouring (more secular) countries. [(Holy Siege)](#holy-siege)
+- Encourage other balls into starting wars against neighbouring countries of opposite values. [(Dutiful Warmonger)](#dutiful-warmonger)
 
 ## PERKS ON SELF
 - Temporarily disable revolts		[(Freedom of Disassociation)](#freedom-of-disassociation)
@@ -211,7 +212,19 @@ Global frenzy! Declare an informal dispute.
 
 Offer up one of your own, if it is for glory, all for victory! Engage in hellish combat.
 
+<hr>
 
+### Dutiful Warmonger
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/radar.png' width='200px'>
+
+Encouragement or advocacy of aggression towards another country of opposing values.
+
+<hr>
+
+### Roman Conquest
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/helmet.png' width='200px'>
+
+Go on a victorious conquest by subjugation of a people by military force. Your populus will automatically be loyal to this policy, no public opinion threshold needed.
 
 <hr>
 <hr>
