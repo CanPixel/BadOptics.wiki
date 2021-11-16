@@ -256,7 +256,7 @@ Engage in a melee dispute against a neighbouring ideologyball.
 ### Holy Siege
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/swords%20(2).png' width='200px'>
 
-Divine war with swords! Used against a neighbouring ideologyball.
+Divine war with swords! Encourage a neighbouring ideologyball into aggression towards a secular neighbour. 
 
 
 
