@@ -9,7 +9,8 @@
 - Completely reshuffle / reset ideologies	[(Overton Shift)](#overton-shift), [(Censoring)](#censoring)
 
 ## PERKS ON OTHER 'COUNTRIES'
-- Tinker with other countries’ ideologies / influence / trade	[(Economic Brainwash)](#economic-brainwash), [(Scorched Ideology)](#scorched-ideology)
+- Tinker with other countries’ ideologies / influence / trade [(Economic Brainwash)](#economic-brainwash)
+- Resetting the ideology of an attacked country [(Scorched Ideology)](#scorched-ideology)
 
 - Starting wars [(Imperial March)](#imperial-march), [(Blitzkrieg)](#blitzkrieg), [(Tribalwar)](#tribalwar), [(Saintless Siege)](#saintless-siege), [(Kamikaze)](#kamikaze), [(Robot Takeover)](#robot-takeover), [(Roman Conquest)](#roman-conquest)
 - Halting wars	[(Cease for Peace)](#cease-for-peace)
@@ -158,7 +159,7 @@ Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icon
 ### Scorched Ideology
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/war (1).png' width='200px'>
 
-Military strategy that aims to destroy anything that might be ideologically useful to the enemy.
+Military strategy that aims to destroy anything that might be ideologically useful to the enemy. Resets the ideology of the attacked country.
 
 
 <hr>
@@ -183,10 +184,10 @@ Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icon
 
 ## - Economic Policies  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/wealth.png' width='90px'>
 
-### Economic Brainwash
+### Economic Subversion
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/agreement.png' width='200px'>
 
-Sell your ideas to another ideologyball. International propaganda through market influence! Brainwashes the other ideology into your direction.
+Sell your ideas to another ideologyball. International propaganda through market influence! Brainwashes the other ideology towards your direction.
 
 
 <hr>
