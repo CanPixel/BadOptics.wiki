@@ -221,7 +221,7 @@ Offer up one of your own, if it is for glory, all for victory! Engage in hellish
 ### Geo-Alliance
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/people.png' width='200px'>
 
-Strong diplomatic alliance with ideologyball.
+Strong diplomatic ties with a country for X turns. Locks the ability of the other ideology to declare war.
 
 <hr>
 
