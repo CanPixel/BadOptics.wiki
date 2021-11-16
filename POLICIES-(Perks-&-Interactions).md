@@ -11,7 +11,7 @@
 ## PERKS ON OTHER 'COUNTRIES'
 - Tinker with other countries’ ideologies / influence	[(Economic Brainwash)](#economic-brainwash), [(Scorched Ideology)](#scorched-ideology)
 
-- Agressive policies [(Imperial March)](#imperial-march), [(Blitzkrieg)](#blitzkrieg), [(Tribalwar)](#tribalwar), [(Siege)](#siege), [(Kamikaze)](#kamikaze), [(Nuke)](#nuke), [(Robot Takeover)](#robot-takeover)
+- Agressive policies [(Imperial March)](#imperial-march), [(Blitzkrieg)](#blitzkrieg), [(Tribalwar)](#tribalwar), [(Holy Siege)](#holysiege), [(Kamikaze)](#kamikaze), [(Nuke)](#nuke), [(Robot Takeover)](#robot-takeover)
 
 - Alliances [(Diplomatic Agreement)](#diplomatic-agreement), [(Geo-Alliance)](#geo-alliance)
 - Halting wars	[(Cease for Peace)](#cease-for-peace)
@@ -249,14 +249,14 @@ Temporarily halts an ongoing war.
 ### Tribalwar
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/spears.png' width='200px'>
 
-Engage in a weak melee dispute against a neighbouring ideologyball.
+Engage in a melee dispute against a neighbouring ideologyball.
 
 <hr>
 
-### Siege
+### Holy Siege
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/swords%20(2).png' width='200px'>
 
-Medium war with swords! Used against a neighbouring ideologyball.
+Divine war with swords! Used against a neighbouring ideologyball.
 
 
 
