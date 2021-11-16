@@ -271,7 +271,7 @@ Engage in a melee dispute against a neighbouring ideologyball.
 ### Holy Crusade
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/swords (1).png' width='200px'>
 
-Divine war with swords! Encourage a neighbouring ideologyball into aggression towards a secular neighbour. 
+Create a divine schism by hand and sword! Encourages another ideology into aggression towards a secular neighbour. 
 
 <hr>
 
