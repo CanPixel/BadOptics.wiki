@@ -17,6 +17,8 @@
 - Halting wars	[(Cease for Peace)](#cease-for-peace)
 - Trade & Influencing other ideologies [(Economic Brainwash)](#economic-brainwash)
 
+- Persuade other balls into starting (religious) wars against their neighbouring (more secular) countries. [Holy Siege](#holy-siege)
+
 ## PERKS ON SELF
 - Temporarily disable revolts		[(Freedom of Disassociation)](#freedom-of-disassociation)
 - See public opinion outcome estimates before applying them, for X turns 	[(Big Brain Chip)](#big-brain-chip)
