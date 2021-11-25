@@ -41,7 +41,7 @@
 ## Surrender
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/surrender%20(3).png' width='200px'>
 
-Ends the game manually.
+Give up the game.
 Surrendering is still choosing a side - Not for fencesitters!
 
 <hr>
@@ -50,7 +50,7 @@ Surrendering is still choosing a side - Not for fencesitters!
 ### Populism
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/loudspeaker (1).png' width='200px'>
 
-Radically increases your answer weight for X turns. All answers have more impact. Could be used as a last effort to save you from low public opinion.
+Impactfully increases your answer weight for 5 turns. Could be used as an effort to save you from low public opinions.
 
 
 <hr>
@@ -62,14 +62,14 @@ Radically increases your answer weight for X turns. All answers have more impact
 ### Censoring
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/approved (1).png' width='200px'>
 
-Limit the free ideological expression of your populus. Reshuffle your populus' ideologies. Newspapers become useless.
+Bleep out all current ideas! Reshuffles the populus' ideologies. Newspapers become useless.
 
 <hr>
 
 ### Surveillance
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/security-camera.png' width='200px'>
 
-Population sweep that forces populus to deradicalize. Maximum control.
+Maximum control. Limit the ideological expression of your populus and force deradicalization.
 
 <hr>
 
@@ -99,21 +99,21 @@ Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icon
 ### The Purge
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/weakness.png' width='200px'>
 
-General population sweep that radicalizes your populus. More polarisation.
+General population sweep that radicalizes your populus.
 
 <hr>
 
 ### Freedom of Disassociation
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/statue-of-liberty (1).png' width='200px'>
 
-Public opinion can't get to revolting ends for X questions. Why revolt if you got freedom?
+Your populus can't start a revolt for 5 turns. Why revolt if you got freedom?
 
 <hr>
 
 ### Liberalisation
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/earth.png' width='200px'>
 
-Import 1 new citizen into your populus.
+Import a new citizen into your populus.
 
 <hr>
 
@@ -132,7 +132,7 @@ Completely reshuffle the ideologies of your populus.
 ### Big Brain Chip
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/chip.png' width='200px'>
 
-Gives you public opinion estimates per agree/disagree for X questions.
+See public opinion estimates before agreeing/disagreeing for 5 turns.
 
 
 
@@ -150,7 +150,7 @@ Gives you public opinion estimates per agree/disagree for X questions.
 ### Nuke
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/nuclear-weapon.png' width='200px'>
 
-Absolutely obliterates everything except nothing.
+Devastates everything except nothing.
 
 Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/authority.png' width='40px'> + <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/equality.png' width='40px'>
 
@@ -159,7 +159,7 @@ Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icon
 ### Scorched Ideology
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/war (1).png' width='200px'>
 
-Military strategy that aims to destroy anything that might be ideologically useful to the enemy. Resets the ideology of the attacked country.
+Military strategy that resets the ideology of the attacked country.
 
 
 <hr>
@@ -171,7 +171,7 @@ Military strategy that aims to destroy anything that might be ideologically usef
 ### McNuke
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/nuclear-bomb.png' width='200px'>
 
-Absolutely obliterates everything except nothing.
+Recreationally devastates everything except nothing, and also with a discount
 
 Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/liberty.png' width='40px'> + <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/wealth.png' width='40px'> 
 
@@ -187,7 +187,7 @@ Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icon
 ### Economic Subversion
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/agreement.png' width='200px'>
 
-Sell your ideas to another ideologyball. International propaganda through market influence! Brainwashes the other ideology towards your direction.
+Sell your ideas through international market influence! Active for 5 turns.
 
 
 <hr>
@@ -198,35 +198,35 @@ Sell your ideas to another ideologyball. International propaganda through market
 ### Blitzkrieg
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/tank.png' width='200px'>
 
-Offensive warfare designed to strike as a swift, focused blow at an ideologyball.
+Offensive warfare designed to strike swiftly (3 War Turns)
 
 <hr>
 
 ### Imperial March
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/world-war (1).png' width='200px'>
 
-Global frenzy! Declare an informal dispute.
+Global frenzy! Go on a worldwide rampage (10 War Turns)
 
 <hr>
 
 ### Kamikaze
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/aircraft (1).png' width='200px'>
 
-Offer up one of your own, if it is for glory, all for victory! Engage in hellish combat.
+Offer up one of your own, for victory! Automatically conquer a country by sacrifice.
 
 <hr>
 
 ### Dutiful Warmonger
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/radar.png' width='200px'>
 
-Encouragement or advocacy of aggression towards another country of opposing values.
+Encourage another country to start wars based on opposing values.
 
 <hr>
 
 ### Roman Conquest
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/helmet.png' width='200px'>
 
-Go on a victorious conquest by subjugation of a people by military force. Your populus will automatically be loyal to this policy, no public opinion threshold needed.
+Go on a victorious conquest by military force. Your populus will automatically be loyal to this policy, no public opinion threshold needed. (8 War Turns)
 
 <hr>
 <hr>
@@ -238,14 +238,14 @@ Go on a victorious conquest by subjugation of a people by military force. Your p
 ### Geo-Alliance
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/people.png' width='200px'>
 
-Strong diplomatic ties with a country for X turns. Locks the ability of the other ideology to declare war.
+Strong diplomatic ties with a country for 12 turns. Stunlocks the ability to declare wars.
 
 <hr>
 
 ### Diplomatic Agreement
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/diplomacy%20(1).png' width='200px'>
 
-'Manually' pleases a selected country which temporarily increases their positivity towards you.
+Temporarily pleases a selected country which increases their positivity towards you
 
 <hr>
 
@@ -265,21 +265,21 @@ Halts an ongoing war once.
 ### Tribalwar
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/spears.png' width='200px'>
 
-Engage in a melee dispute against a neighbouring ideologyball.
+You gotta stick to your roots after engaging with sticks! (8 War Turns)
 
 <hr>
 
 ### Holy Crusade
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/swords (1).png' width='200px'>
 
-Create a divine schism by hand and sword! Encourages another ideology into aggression towards a secular neighbour. 
+Create a divine schism by sword! Encourages another ideology into aggression towards a secular neighbour. (5 War Turns)
 
 <hr>
 
 ### Saintless Siege
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/swords (2).png' width='200px'>
 
-Violent skirmish with swords! Onwards onto the battlefield!
+Violent skirmish with swords. Onwards onto the battlefield! (7 War Turns)
 
 <hr>
 <hr>
@@ -291,7 +291,7 @@ Violent skirmish with swords! Onwards onto the battlefield!
 ### Robot Takeover
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/robot.png' width='200px'>
 
-0s and 1s, execute me! ROBOT WAR!!
+0s and 1s, execute me! ROBOT WAR!! (5 War Turns)
 
 
 
