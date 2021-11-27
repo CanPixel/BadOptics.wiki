@@ -31,7 +31,7 @@
 <hr> <hr>
 
 
-# Used on self / populus
+# Used on self 
 
 ## Surrender
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/surrender%20(3).png' width='200px'>
