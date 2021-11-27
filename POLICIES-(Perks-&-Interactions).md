@@ -221,7 +221,7 @@ Encourage another country to start wars based on opposing values.
 ### Roman Conquest
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/helmet.png' width='200px'>
 
-Go on a victorious conquest by military force. Your populus will automatically be loyal to this policy, no public opinion threshold needed. (8 War Turns)
+Glorious conquest by military force. Your populus will be loyal, no public approval needed. (8 War Turns)
 
 <hr>
 <hr>
