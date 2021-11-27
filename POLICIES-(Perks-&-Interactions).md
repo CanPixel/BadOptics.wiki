@@ -31,11 +31,6 @@
 <hr> <hr>
 
 
-# 2 types of interactions within policies
-- Some policies you can impose on your own populus, but most of them are used to interact with other countries.
-
-
-
 # Used on self / populus
 
 ## Surrender
@@ -50,7 +45,7 @@ Surrendering is still choosing a side - Not for fencesitters!
 ### Populism
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/loudspeaker (1).png' width='200px'>
 
-Impactfully increases your answer weight for 5 turns. Could be used as an effort to save you from low public opinions.
+Impactfully increases your answer weight for 6 turns. Could be used as an effort to save you from low public opinions.
 
 
 <hr>
@@ -205,7 +200,7 @@ Offensive warfare designed to strike swiftly (3 War Turns)
 ### Imperial March
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/world-war (1).png' width='200px'>
 
-Global frenzy! Go on a worldwide rampage (10 War Turns)
+Global frenzy! Go on a worldwide rampage (9 War Turns)
 
 <hr>
 
@@ -238,7 +233,7 @@ Go on a victorious conquest by military force. Your populus will automatically b
 ### Geo-Alliance
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/people.png' width='200px'>
 
-Strong diplomatic ties with a country for 12 turns. Stunlocks the ability to declare wars.
+Strong diplomatic ties with a country for 10 turns. Stunlocks the ability to declare wars.
 
 <hr>
 
