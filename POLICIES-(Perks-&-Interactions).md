@@ -180,7 +180,7 @@ Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icon
 ## - Economic Policies  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/wealth.png' width='90px'>
 
 ### Economic Subversion
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/agreement.png' width='200px'>
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/donation.png' width='200px'>
 
 Sell your ideas through international market influence! Active for 5 turns.
 
@@ -238,7 +238,7 @@ Strong diplomatic ties with a country for 10 turns. Stunlocks the ability to dec
 <hr>
 
 ### Diplomatic Agreement
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/diplomacy%20(1).png' width='200px'>
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/agreement.png' width='200px'>
 
 Temporarily pleases a selected country which increases their positivity towards you
 
