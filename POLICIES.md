@@ -1,5 +1,4 @@
-# POLICIES 
-are functionally a mix of perks and interactions you can use in the game
+## Policies are functionally a mix of perks and interactions you can use in the game
 
 ## Surrender
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/surrender%20(3).png' width='200px'>
