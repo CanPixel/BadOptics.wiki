@@ -1,3 +1,3 @@
 # Save games & Personal Ideology Assessment
 
-Based on all unlocks and/or playtime along multiple playthroughs, averaging out to 1 total ideology for person. [Calculation]
+Based on all unlocks and your playtime along multiple playthroughs, your average ideology is calculated per person. Who are you really?
