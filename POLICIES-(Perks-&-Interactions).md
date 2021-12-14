@@ -157,10 +157,6 @@ Shift the overton window and completely reshuffe your populus
 <hr>
 
 
-<hr>
-<hr>
-
-
 
 ## - Economic Policies  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/wealth.png' width='90px'>
 
