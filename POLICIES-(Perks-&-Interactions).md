@@ -33,7 +33,6 @@
 <hr> <hr>
 
 
-# Used on self 
 
 ## Surrender
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/surrender%20(3).png' width='200px'>
@@ -54,7 +53,25 @@ Increases the impact of your answers for 8 turns. Could be used as a last effort
 <hr>
 
 
-## - Authoritarian Policies <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/authority.png' width='90px'>
+
+
+## - Authoritarian Policies  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/authority.png' width='90px'>
+
+### Nuke
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/nuclear-weapon.png' width='200px'>
+
+Absolutely devastates an entire country + 1 random neighbour
+
+Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/authority.png' width='40px'> + <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/equality.png' width='40px'>
+
+<hr>
+
+### Scorched Ideology
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/no-bomb.png' width='200px'>
+
+Military strategy that wipes a country of its ideology, reverting it back to centrism
+
+<hr>
 
 ### Censoring
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/approved (1).png' width='200px'>
@@ -93,6 +110,15 @@ Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icon
 
 ## - Libertarian Policies  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/liberty.png' width='90px'>
 
+### McNuke
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/nuclear-bomb.png' width='200px'>
+
+Recreationally obliterates an entire country + 1 random neighbour, comes also at a discount
+
+Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/liberty.png' width='40px'> + <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/wealth.png' width='40px'> 
+
+<hr>
+
 ### The Purge
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/weakness.png' width='200px'>
 
@@ -129,41 +155,6 @@ Shift the overton window and completely reshuffe your populus
 
 <hr>
 <hr>
-
-
-
-# Used on other ideologyballs
-
-## - Authoritarian Policies  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/authority.png' width='90px'>
-
-### Nuke
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/nuclear-weapon.png' width='200px'>
-
-Absolutely devastates an entire country + 1 random neighbour
-
-Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/authority.png' width='40px'> + <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/equality.png' width='40px'>
-
-<hr>
-
-### Scorched Ideology
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/no-bomb.png' width='200px'>
-
-Military strategy that wipes a country of its ideology, reverting it back to centrism
-
-
-<hr>
-<hr>
-
-
-## - Libertarian Policies  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/liberty.png' width='90px'>
-
-### McNuke
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/nuclear-bomb.png' width='200px'>
-
-Recreationally obliterates an entire country + 1 random neighbour, comes also at a discount
-
-Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/liberty.png' width='40px'> + <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/wealth.png' width='40px'> 
-
 
 
 <hr>
