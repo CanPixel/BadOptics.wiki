@@ -1,38 +1,4 @@
-# POLICY EFFECTS
-
-## PERKS ON POPULUS
-- Get rid of right wing population	[(Gulag)](#redirective-institutional-facility-not-gulag)
-- Get rid of left wing population	[(Death Flights)](#death-flights)
-- Population Count +1 / -1	[(Liberalisation)](#liberalisation), [(Kamikaze)](#kamikaze)
-
-- Deradicalize / Radicalize entire population	[(Surveillance)](#surveillance), [(The Purge)](#the-purge)
-- Completely reshuffle / reset ideologies	[(Overton Shift)](#overton-shift), [(Censoring)](#censoring)
-
-## PERKS ON OTHER COUNTRYBALLS
-- Tinker with other countries’ ideologies / influence / trade [(Economic Subversion)](#economic-subversion)
-- Resetting the ideology of an attacked country [(Scorched Ideology)](#scorched-ideology)
-
-- Starting wars [(Imperial March)](#imperial-march), [(Blitzkrieg)](#blitzkrieg), [(Tribalwar)](#tribalwar), [(Saintless Siege)](#saintless-siege), [(Kamikaze)](#kamikaze), [(Robot Takeover)](#robot-takeover), [(Roman Conquest)](#roman-conquest), [(Great Pacific Garbage Match)](#great-pacific-garbage-match)
-- Halting wars	[(Cease for Peace)](#cease-for-peace)
-- Nukes [(Nuke)](#nuke), [(McNuke)](#mcnuke)
-
-- Swapping positions, movement without war [(Territorial Swap)](#territorial-swap)
-
-- Alliances lock the ability to declare war on the player for X turns [(Geo-Alliance)](#geo-alliance)
-- 'Manually' pleases a selected country which temporarily increases their positivity towards you [(Diplomatic Agreement)](#diplomatic-agreement)
-
-- Persuade other balls into starting (religious) wars against their neighbouring (more secular) countries. [(Holy Crusade)](#holy-crusade)
-- Encourage other balls into starting wars against neighbouring countries of opposite values. [(Dutiful Warmonger)](#dutiful-warmonger)
-
-## PERKS ON SELF
-- Temporarily disable revolts		[(Freedom of Disassociation)](#freedom-of-disassociation)
-- See public opinion outcome estimates before applying them, for X turns 	[(Big Brain Chip)](#big-brain-chip)
-- More answer weight/impact for X turns       [(Populism)](#populism)
-
-
-<hr> <hr>
-
-
+# POLICIES
 
 ## Surrender
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/surrender%20(3).png' width='200px'>
@@ -283,6 +249,40 @@ Violent skirmish with swords. Onwards onto the battlefield! (6 War Turns)
 
 See public opinion estimates before answering for 5 turns
 
+
+
+<hr>
+
+# POLICY EFFECTS
+
+## PERKS ON POPULUS
+- Get rid of right wing population	[(Gulag)](#redirective-institutional-facility-not-gulag)
+- Get rid of left wing population	[(Death Flights)](#death-flights)
+- Population Count +1 / -1	[(Liberalisation)](#liberalisation), [(Kamikaze)](#kamikaze)
+
+- Deradicalize / Radicalize entire population	[(Surveillance)](#surveillance), [(The Purge)](#the-purge)
+- Completely reshuffle / reset ideologies	[(Overton Shift)](#overton-shift), [(Censoring)](#censoring)
+
+## PERKS ON OTHER COUNTRYBALLS
+- Tinker with other countries’ ideologies / influence / trade [(Economic Subversion)](#economic-subversion)
+- Resetting the ideology of an attacked country [(Scorched Ideology)](#scorched-ideology)
+
+- Starting wars [(Imperial March)](#imperial-march), [(Blitzkrieg)](#blitzkrieg), [(Tribalwar)](#tribalwar), [(Saintless Siege)](#saintless-siege), [(Kamikaze)](#kamikaze), [(Robot Takeover)](#robot-takeover), [(Roman Conquest)](#roman-conquest), [(Great Pacific Garbage Match)](#great-pacific-garbage-match)
+- Halting wars	[(Cease for Peace)](#cease-for-peace)
+- Nukes [(Nuke)](#nuke), [(McNuke)](#mcnuke)
+
+- Swapping positions, movement without war [(Territorial Swap)](#territorial-swap)
+
+- Alliances lock the ability to declare war on the player for X turns [(Geo-Alliance)](#geo-alliance)
+- 'Manually' pleases a selected country which temporarily increases their positivity towards you [(Diplomatic Agreement)](#diplomatic-agreement)
+
+- Persuade other balls into starting (religious) wars against their neighbouring (more secular) countries. [(Holy Crusade)](#holy-crusade)
+- Encourage other balls into starting wars against neighbouring countries of opposite values. [(Dutiful Warmonger)](#dutiful-warmonger)
+
+## PERKS ON SELF
+- Temporarily disable revolts		[(Freedom of Disassociation)](#freedom-of-disassociation)
+- See public opinion outcome estimates before applying them, for X turns 	[(Big Brain Chip)](#big-brain-chip)
+- More answer weight/impact for X turns       [(Populism)](#populism)
 
 
 
