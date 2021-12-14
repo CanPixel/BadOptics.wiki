@@ -131,21 +131,6 @@ Shift the overton window and completely reshuffe your populus
 <hr>
 
 
-## - Progressive Policies  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/progress.png' width='90px'>
-
-### Big Brain Chip
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/chip.png' width='200px'>
-
-See public opinion estimates before answering for 5 turns
-
-
-
-
-<hr>
-<hr>
-
-
-
 
 # Used on other ideologyballs
 
@@ -304,10 +289,12 @@ Violent skirmish with swords. Onwards onto the battlefield! (6 War Turns)
 
 0s and 1s, execute me. TECHNOLOGICAL WAR! for 6 War Turns
 
+<hr>
 
+### Big Brain Chip
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/chip.png' width='200px'>
 
-
-
+See public opinion estimates before answering for 5 turns
 
 
 
