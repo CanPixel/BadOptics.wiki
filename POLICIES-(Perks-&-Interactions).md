@@ -276,8 +276,7 @@ See public opinion estimates before answering for 5 turns
 - Alliances lock the ability to declare war on the player for X turns [(Geo-Alliance)](#geo-alliance)
 - 'Manually' pleases a selected country which temporarily increases their positivity towards you [(Diplomatic Agreement)](#diplomatic-agreement)
 
-- Persuade other balls into starting (religious) wars against their neighbouring (more secular) countries. [(Holy Crusade)](#holy-crusade)
-- Encourage other balls into starting wars against neighbouring countries of opposite values. [(Dutiful Warmonger)](#dutiful-warmonger)
+- Encourage other balls into starting wars against neighbouring countries. [(Dutiful Warmonger)](#dutiful-warmonger)
 
 ## PERKS ON SELF
 - Temporarily disable revolts		[(Freedom of Disassociation)](#freedom-of-disassociation)
