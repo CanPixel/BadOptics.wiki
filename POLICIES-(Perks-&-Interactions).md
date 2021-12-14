@@ -152,7 +152,7 @@ Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icon
 <hr>
 
 ### Scorched Ideology
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/war (1).png' width='200px'>
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/no-bomb.png' width='200px'>
 
 Military strategy that resets the ideology of the attacked country.
 
@@ -180,7 +180,7 @@ Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icon
 ## - Economic Policies  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/wealth.png' width='90px'>
 
 ### Economic Subversion
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/donation.png' width='200px'>
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/market.png' width='200px'>
 
 Sell your ideas through international market influence! Active for 5 turns.
 
@@ -272,7 +272,7 @@ Create a divine schism by sword! Encourages another ideology into aggression tow
 <hr>
 
 ### Saintless Siege
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/swords (2).png' width='200px'>
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/swords.png' width='200px'>
 
 Violent skirmish with swords. Onwards onto the battlefield! (7 War Turns)
 
