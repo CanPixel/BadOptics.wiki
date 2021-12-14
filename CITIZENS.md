@@ -16,4 +16,4 @@ Despises everything. Its opinion always is stuck at 0%
 The most incoherent of the bunch. Has different values each turn
 
 ## Anti-Centrism
-Basically prioritizes extremism over centrism. Begone with your regular politics! Only how radical your ideology affects the opinion of this citizen
+Basically prioritizes extremism over centrism. Begone with your regular politics! Only by being radical you can please this citizen
