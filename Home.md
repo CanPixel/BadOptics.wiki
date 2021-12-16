@@ -1,6 +1,6 @@
 <p align='center'>
 
-# Welcome to the BadOptics wiki!
+# Welcome to the BadOptics wiki! - A wiki for the Gamified Political Compass
 
 </p>
 
