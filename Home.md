@@ -15,8 +15,8 @@
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_game.jpg'>
 
-<img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/game (1).jpg' width='45%'>
-<img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/game (2).jpg' width='54%'>
+<img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/game (1).jpg'>
+<img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/game (2).jpg'>
 
 
 <video src="https://drive.google.com/file/d/1CHgiDE1Ip8xilfWeUEi4lX-jr3umPxud/view?usp=sharing" width="320" height="200" controls preload></video>
