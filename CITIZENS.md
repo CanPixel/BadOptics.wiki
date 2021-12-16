@@ -12,7 +12,7 @@ Always stays at 50% public opinion
 ## Radical Apoliticism
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/radape.jpg'>
 
-Despises everything. Its opinion always is stuck at 0%
+Despises everything. Its opinion is always stuck at 0%
 
 
 ## Radical Centrism
