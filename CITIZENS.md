@@ -8,13 +8,12 @@ Besides that, the public opinion is based on its ideological distance to the pla
 
 Always stays at 50% public opinion
 
-## Centrist
-???
 
 ## Radical Apoliticism
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/radape.jpg'>
 
 Despises everything. Its opinion always is stuck at 0%
+
 
 ## Radical Centrism
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/radcent.jpg'>
