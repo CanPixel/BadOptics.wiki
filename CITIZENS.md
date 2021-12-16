@@ -3,7 +3,7 @@ All citizens have a certain value they value the most.
 Besides that, the public opinion is based on its ideological distance to the player's ideology 
 
 
-## Apolitical
+## Apoliticism
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/apolit.jpg'>
 
 Always stays at 50% public opinion
@@ -11,12 +11,12 @@ Always stays at 50% public opinion
 ## Centrist
 ???
 
-## Radical Apolitical
+## Radical Apoliticism
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/radape.jpg'>
 
 Despises everything. Its opinion always is stuck at 0%
 
-## Radical Centrist
+## Radical Centrism
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/radcent.jpg'>
 
 The most incoherent of the bunch. Has different values each turn
