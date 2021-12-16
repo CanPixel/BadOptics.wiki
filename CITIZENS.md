@@ -6,19 +6,19 @@ Besides that, the public opinion is based on its ideological distance to the pla
 ## Apoliticism
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/apolit.jpg'>
 
-Always stays at 50% public opinion
+Always stays at 50% public opinion.
 
 
 ## Radical Apoliticism
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/radape.jpg'>
 
-Despises everything. Its opinion is always stuck at 0%
+Despises everything. Its opinion is always stuck at 0%.
 
 
 ## Radical Centrism
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/radcent.jpg'>
 
-The most incoherent of the bunch. Has different values each turn
+The most incoherent of the bunch. Has different values each turn.
 
 ## [SECRET]
 Basically prioritizes extremism over centrism. Begone with your regular politics! Only by being radical you can please this citizen
