@@ -15,7 +15,7 @@
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_game.jpg'>
 
-<img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/game (1).jpg' width='50%'>
+<img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/game (1).jpg' width='40%'>
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/game (2).jpg' width='50%'>
 
 
