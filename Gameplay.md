@@ -5,7 +5,7 @@
 <hr>
 
 # Your Populus
-- Your ideologyball has a population of 3 inconveniently random citizens, all with a different ideology and thus opinions. Good luck pleasing all o’ them! 🤧🥇
+- At the start of the game, your ideologyball has a population of 3 inconveniently random citizens, all with different ideologies and thus opinions. As a representative, it is your duty to cater to them, and keeping them satisfied. Good luck pleasing all o’ them! 🤧🥇
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_populus.jpg'>
 <hr>
 
