@@ -15,5 +15,5 @@ Despises everything. Its opinion always is stuck at 0%
 ## Radical Centrist
 The most incoherent of the bunch. Has different values each turn
 
-## Anti-Centrism
+## [SECRET]
 Basically prioritizes extremism over centrism. Begone with your regular politics! Only by being radical you can please this citizen
