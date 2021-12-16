@@ -11,3 +11,5 @@ The screen shows you:
 - Your war stats (Win/Lose)
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/assess.jpg' width='100%'>
+
+<img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/mainmenu.jpg' width='100%'>
