@@ -2,6 +2,8 @@
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_game.jpg'>
 
+<hr>
+
 # 4 scales to govern all
 - Economic Axis (Equality vs Wealth)
 - Statist Axis (Liberty vs Authority)
