@@ -13,7 +13,7 @@
 <hr>
 
 
-<img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_game.jpg'>
+<img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_game.jpg' width='20%'>
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/game (1).jpg'>
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/game (2).jpg'>
