@@ -1,9 +1,9 @@
 # Saved progress & Ideological Assessment
 
-Based on all unlocks and your playtime along multiple playthroughs, your average ideology is calculated based on your gameplay data. 
-What is your **true** ideology? Stop fencesitting!
-
+As the ideologies accumulate within your IdeologyDex, along multiple playthroughs, your average ideology is calculated based on your gameplay data. 
 This option can be accessed in the main menu, after having played at least one playthrough.
+
+What is your **true** ideology? Stop fencesitting!
 
 The screen shows you:
 - Your averaged ideology 
