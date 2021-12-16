@@ -1,0 +1,1 @@
+<img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/censoring.jpg' width='100%'>
