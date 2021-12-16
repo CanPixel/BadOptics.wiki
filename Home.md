@@ -3,13 +3,13 @@
 # Welcome to the BadOptics wiki! - A wiki for the Gamified Political Compass
 
 </p>
-<img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/sscompass.jpg'>
 
 <p align='center'>
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/IMG_3149.PNG' width='50%'>
 
 </p>
 
+<img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/sscompass.jpg'>
 <hr>
 
 
