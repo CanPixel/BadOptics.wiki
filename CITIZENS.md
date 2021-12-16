@@ -21,4 +21,5 @@ Despises everything. Its opinion is always stuck at 0%.
 The most incoherent of the bunch. Has different values each turn.
 
 ## [SECRET]
-Basically prioritizes extremism over centrism. Begone with your regular politics! Only by being radical you can please this citizen
+Basically prioritizes extremism over centrism. Begone with your regular politics! 
+Only by being extreme, you can be on its team.
