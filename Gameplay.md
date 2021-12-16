@@ -15,7 +15,7 @@
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_rating.jpg'>
 <hr>
 
-# Catering with Values & Propaganda
+# Catering through Values by Propaganda
 As of yet the game features the following political values:
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_idcard.jpg' align='right' width='25%'> 
@@ -40,7 +40,7 @@ As of yet the game features the following political values:
 <hr>
 
 
-- By playing around with these values, you can tailor your populus, and thus increase your public opinion ⬆️💯
+- These values will shuffle as you answer the questions in your propaganda window. By locking certain values (right mouse button on the value), you can specifically tailor your public score, and thus ensure the increase of the public opinion of your populus. ⬆️💯
 
 
 
