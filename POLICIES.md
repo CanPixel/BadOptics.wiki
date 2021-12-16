@@ -1,4 +1,5 @@
 ## Policies are functionally a mix of perks and interactions you can use in the game
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/timeline.jpg'>
 
 ## Surrender
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/surrender%20(3).png' width='200px'>
