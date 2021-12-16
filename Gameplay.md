@@ -5,7 +5,7 @@
 <hr>
 
 # Your Populus
-- Your country ball has a population of 3-5 inconveniently random, different opinions. Good luck pleasing all o’ them! 🤧🥇
+- Your ideologyball has a population of 3 inconveniently random citizens, all with a different ideology and thus opinions. Good luck pleasing all o’ them! 🤧🥇
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_populus.jpg'>
 <hr>
 
@@ -14,7 +14,7 @@
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_rating.jpg'>
 <hr>
 
-# Values / Propaganda
+# Catering with Values & Propaganda
 As of yet the game features the following political values:
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_idcard.jpg' align='right' width='25%'> 
