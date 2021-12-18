@@ -1,6 +1,6 @@
 <p align='center'>
 
-# Welcome to the **The Gamified Political Compass Wiki!**
+# Welcome to the the **Gamified Political Compass Wiki!**
 
 </p>
 
