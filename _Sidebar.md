@@ -1,3 +1,5 @@
+[PLAY IN BROWSER](https://canpixel.github.io/BadOptics/)
+
 * WIKI
   * [Home](https://github.com/CanPixel/BadOptics/wiki)
   * [Gameplay](https://github.com/CanPixel/BadOptics/wiki)
@@ -6,7 +8,6 @@
   * [HISTORICAL TIMELINE](https://github.com/CanPixel/BadOptics/wiki)
   * [IDEOLOGICAL ASSESSMENT](https://github.com/CanPixel/BadOptics/wiki)
 
-* [PLAY IN BROWSER](https://canpixel.github.io/BadOptics/)
 
 * External Links
   * [Polcompball wiki](https://polcompball.miraheze.org/wiki/Polcompball_Wiki)
