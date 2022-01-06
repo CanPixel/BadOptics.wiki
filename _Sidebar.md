@@ -1,13 +1,6 @@
-[PLAY IN BROWSER](https://canpixel.github.io/BadOptics/)
-[Polcompball wiki](https://polcompball.miraheze.org/wiki/Polcompball_Wiki)
-
-
-
-
-
-  * [Home](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
-  * [Installation](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
-  * [Links]
+  * [PLAY IN BROWSER](https://canpixel.github.io/BadOptics/)
+  * [Polcompball wiki](https://polcompball.miraheze.org/wiki/Polcompball_Wiki)
+  * External Links
     * [8values test](https://8values.github.io/)
     * [9axes test](https://9axes.github.io/)
     * [InfValues test](https://infvalues.github.io/)
