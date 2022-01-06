@@ -3,7 +3,7 @@ Combining 8values, altvalues, infvalues, 9axes, Jreg's 100 dimensional political
 Made by Can Ur
 2020-2021
 
-Co-Designed & Tailored with Greg (JREG) Guevara
+Co-Designed with [JREG Guevara](https://www.youtube.com/channel/UCGSGPehp0RWfca-kENgBJ9Q)
 
 
 
@@ -42,4 +42,4 @@ SOFTWARE.
 Community content <https://polcompball.fandom.com/> is available under CC-BY-SA unless otherwise noted.
 https://creativecommons.org/licenses/by-sa/2.0/
 
-Combining 8values, 9axes, InfValues, JREG's 100 dimensional political model, and the polcompball wiki all into one ideological game experience
+Combining 8values, 9axes, JREG's 100 dimensional political model, and the polcompball wiki all into one ideological game experience
