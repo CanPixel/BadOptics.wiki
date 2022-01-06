@@ -1,5 +1,7 @@
-  * [PLAY IN BROWSER](https://canpixel.github.io/BadOptics/)
   * [Home](https://polcompball.miraheze.org/wiki/Polcompball_Wiki)
+
+  * [PLAY IN BROWSER](https://canpixel.github.io/BadOptics/)
+
   * External Links
     * [8values test](https://8values.github.io/)
     * [9axes test](https://9axes.github.io/)
