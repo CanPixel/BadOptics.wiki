@@ -5,7 +5,7 @@
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/surrender%20(3).png' width='200px'>
 
 Give up the game.
-Surrendering is still choosing a side - Not for fence sitters!
+Ends the game. Centrists are too moderate to give up
 
 <hr>
 
@@ -13,7 +13,7 @@ Surrendering is still choosing a side - Not for fence sitters!
 ### Populism
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/loudspeaker (1).png' width='200px'>
 
-Increases the impact of your answers for 8 turns. Could be used as a last effort to influence the public
+Massively increase the impact of your answers for 8 turns
 
 
 <hr>
@@ -27,7 +27,7 @@ Increases the impact of your answers for 8 turns. Could be used as a last effort
 ### Nuke
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/nuclear-weapon.png' width='200px'>
 
-Absolutely devastates an entire country + 1 random neighbour
+Devastates a country and one of its neighbours
 
 Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/authority.png' width='40px'> + <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/equality.png' width='40px'>
 
@@ -36,14 +36,14 @@ Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icon
 ### Scorched Ideology
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/no-bomb.png' width='200px'>
 
-Military strategy that wipes a country of its ideology, reverting it back to centrism
+Bomb the ideology out of a country, reverting it to centrism
 
 <hr>
 
 ### Censoring
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/approved (1).png' width='200px'>
 
-Reshuffle the populus & bleep out ideas. Newspapers become kinda useless
+Reshuffle the populace & bleep out ideas. Newspapers become useless
 
 <hr>
 
@@ -57,7 +57,7 @@ Limit the expression of your people and force deradicalization
 ### Death Flights
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/army (1).png' width='200px'>
 
-Rid your populus of Left-Wing political orientations by forceful relocation
+Throw all economically Left-Wing ideologies out of a helicopter
 
 Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/authority.png' width='40px'> + <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/wealth.png' width='40px'>
 
@@ -66,7 +66,7 @@ Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icon
 ### Redirective Institutional Facility (Not Gulag)
 <img id='gulag' src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/military-base.png' width='200px'>
 
-Rid your populus of Right-Wing political orientations by forceful relocation
+"Educate" all economically Right-Wing ideologies
 
 Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/authority.png' width='40px'> + <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/equality.png' width='40px'>
 
@@ -80,7 +80,7 @@ Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icon
 ### McNuke
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/nuclear-bomb.png' width='200px'>
 
-Recreationally obliterates an entire country + 1 random neighbour, comes also at a discount
+Recreationally obliterates a country and one of its neighbours, at a slight discount
 
 Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/liberty.png' width='40px'> + <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/wealth.png' width='40px'> 
 
@@ -89,35 +89,35 @@ Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icon
 ### The Purge
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/weakness.png' width='200px'>
 
-General population sweep that radicalizes your populus
+General population sweep that radicalizes
 
 <hr>
 
 ### Great Pacific Garbage Match
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/trash (1).png' width='200px'>
 
-Recklessly start throwing random shit towards a country for 4 War Turns
+Recklessly start throwing random garbage towards a country for 4 War Turns
 
 <hr>
 
 ### Freedom of Disassociation
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/statue-of-liberty (1).png' width='200px'>
 
-Your populus can't start a revolt for 8 turns. Why revolt if you got freedom?
+Your populace can't start a revolt for 8 turns. Why revolt if you got freedom?
 
 <hr>
 
-### Liberalisation
+### Supply & Depend
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/earth.png' width='200px'>
 
-Import a new citizen into your populus
+Import a new citizen into your populace
 
 <hr>
 
 ### Overton Shift
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/bell-tower.png' width='200px'>
 
-Shift the overton window and completely reshuffe your populus
+Shift the overton window and completely reshuffe your populace
 
 
 <hr>
@@ -127,10 +127,10 @@ Shift the overton window and completely reshuffe your populus
 
 ## - Economic Policies  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/wealth.png' width='90px'>
 
-### Economic Subversion
+### The Marketplace Of Ideas
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/market.png' width='200px'>
 
-Sell your ideas through international market influence! Active for 10 turns
+International trade incentivizes a country to gradually become your ideology. Active for 10 turns
 
 
 <hr>
@@ -188,7 +188,7 @@ Strong diplomatic ties with a country for 10 turns. Stunlocks the ability to dec
 ### Diplomatic Agreement
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/agreement.png' width='200px'>
 
-Temporarily pleases a selected country which increases their positivity towards you
+Temporarily increases a country's opinion about you
 
 <hr>
 
@@ -202,7 +202,7 @@ Move your country without wars! Swaps territories with a selected country
 ### Cease for Peace
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/freedom.png' width='200px'>
 
-Halts an ongoing war once
+Halts an ongoing war
 
 
 <hr>
@@ -215,21 +215,21 @@ Halts an ongoing war once
 ### Tribalwar
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/spears.png' width='200px'>
 
-You gotta stick to your roots after engaging with sticks! (8 War Turns)
+You gotta stick to your roots after engaging with sticks! 8 War Turns
 
 <hr>
 
 ### Holy Crusade
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/swords (1).png' width='200px'>
 
-Create a divine schism by sword! Violent skirmish for 8 War Turns
+Create a divine schism by sword for 8 War Turns
 
 <hr>
 
 ### Saintless Siege
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/swords.png' width='200px'>
 
-Violent skirmish with swords. Onwards onto the battlefield! (6 War Turns)
+Violent skirmish without some prophet guy telling you to do so. 6 War Turns
 
 <hr>
 <hr>
@@ -259,13 +259,13 @@ See public opinion estimates before answering for 5 turns
 ## PERKS ON POPULUS
 - Get rid of right wing population	[(Gulag)](#redirective-institutional-facility-not-gulag)
 - Get rid of left wing population	[(Death Flights)](#death-flights)
-- Population Count +1 / -1	[(Liberalisation)](#liberalisation), [(Kamikaze)](#kamikaze)
+- Population Count +1 / -1	[(Supply & Depend)](#supply-&-depend), [(Kamikaze)](#kamikaze)
 
 - Deradicalize / Radicalize entire population	[(Surveillance)](#surveillance), [(The Purge)](#the-purge)
 - Completely reshuffle / reset ideologies	[(Overton Shift)](#overton-shift), [(Censoring)](#censoring)
 
 ## PERKS ON OTHER COUNTRYBALLS
-- Tinker with other countries’ ideologies / influence / trade [(Economic Subversion)](#economic-subversion)
+- Tinker with other countries’ ideologies / influence / trade [(The Marketplace Of Ideas)](#the-marketplace-of-ideas)
 - Resetting the ideology of an attacked country [(Scorched Ideology)](#scorched-ideology)
 
 - Starting wars [(Imperial March)](#imperial-march), [(Blitzkrieg)](#blitzkrieg), [(Tribalwar)](#tribalwar), [(Saintless Siege)](#saintless-siege), [(Kamikaze)](#kamikaze), [(Robot Takeover)](#robot-takeover), [(Roman Conquest)](#roman-conquest), [(Great Pacific Garbage Match)](#great-pacific-garbage-match)
