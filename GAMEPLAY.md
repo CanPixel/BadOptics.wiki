@@ -24,7 +24,7 @@
 
 # Your Populace
 Your ideologyball starts out with a population of 3 inconveniently random ideologies, all with different opinions about matters. 
-As a representative, it is your duty to cater to them, and keep them satisfied. Good luck pleasing all o’ them! 🤧🥇 <br> 
+As a representative, it is your duty to cater to them, and keep them satisfied. Good luck pleasing all o’ them! 🤧🥇 <br> <br>
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_populus.jpg'>
 <hr><br>
 
