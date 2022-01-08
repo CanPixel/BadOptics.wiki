@@ -1,6 +1,6 @@
 ## Policies are functionally a mix of perks and interactions you can use in the game
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/timeline.jpg'>
-
+<br>
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_policy.jpg' width='100%'>
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_interaction.jpg' width='100%'>
