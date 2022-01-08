@@ -28,3 +28,6 @@ The most incoherent of the bunch. Has different values each turn.
 ## [SECRET]
 Begone with your regular politics! 
 Only by being extreme, you can be on its team. 
+
+<hr>
+<hr>
