@@ -2,10 +2,10 @@
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/timeline.jpg'>
 <br><br>
 
-## Some of them you can impose on yourself, and some of them are used as interactions with other country balls
-
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_policy.jpg' width='100%'>
 <br><br>
+
+## Some of them you can impose on yourself, and some of them are used as interactions with other country balls
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_interaction.jpg' width='100%'>
 
 ## Surrender
