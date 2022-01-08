@@ -8,7 +8,7 @@
 ## Some of them you can impose on yourself, and some of them are used as interactions with other country balls
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_interaction.jpg' width='100%'>
 
-<hr>
+<hr><br>
 ## List of perks
 
 ## Surrender
