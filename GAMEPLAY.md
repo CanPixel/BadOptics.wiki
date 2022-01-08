@@ -5,10 +5,10 @@
 <hr>
 
 # 4 scales that govern all
-> - Economic Axis (Equality vs Markets)
-> - Statist Axis (Liberty vs Authority)
-> - Cultural Axis (Tradition vs Progress)
-> - Diplomatic Axis (Nation vs World)
+- Economic Axis (Equality vs Markets)
+- Statist Axis (Liberty vs Authority)
+- Cultural Axis (Tradition vs Progress)
+- Diplomatic Axis (Nation vs World)
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/scales.jpg'>
 
