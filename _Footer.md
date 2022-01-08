@@ -1,7 +1,8 @@
 Combining 8values, altvalues, infvalues, 9axes, Jreg's 100 dimensional political compass, and the polcompball wiki into one ideologically exciting, anti-centrist game experience!
 
 Made by Can "Cannemen" Ur (CanPixel)
-2020-2021
+Year of release: 2020-2021
+www.canpixel.com
 
 Co-Designed with [JREG Guevara](https://www.youtube.com/channel/UCGSGPehp0RWfca-kENgBJ9Q)
 
