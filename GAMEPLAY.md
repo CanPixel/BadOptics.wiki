@@ -1,4 +1,7 @@
-[Your Populace](#your-populace) [Moral Trivia](#moral-trivia) [Finding Middle Ground](#finding-middle-ground) [The IdeologyDex](#the-ideologydex)
+1. [Your Populace](#your-populace) 
+2. [Moral Trivia](#moral-trivia) 
+3. [Finding Middle Ground](#finding-middle-ground) 
+4. [The IdeologyDex](#the-ideologydex)
 
 ## == Features over 200 worldly Ideologies to unlock and discover! 💭💡 ==
 
