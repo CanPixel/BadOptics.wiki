@@ -9,7 +9,7 @@ The screen shows you:
 - Your averaged ideology 
 - Your antagonist ideology (the polar opposite)
 - Your top 10 of the policies you've used the most
-- Your war stats (Win/Lose)
+- Your war stats (how many wins/losses)
 - Some tweakable controls to fine-tune the results for yourself. (Due to the algorithm being WIP)
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/assess.jpg' width='100%'>
