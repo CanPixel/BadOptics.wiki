@@ -5,8 +5,6 @@
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_interaction.jpg' width='100%'>
 
-<img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/timeline1.jpg' width='100%'>
-
 ## Surrender
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/surrender%20(3).png' width='200px'>
 
