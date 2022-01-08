@@ -7,6 +7,7 @@ What is your **true** ideology? Stop fencesitting!
 
 The screen shows you:
 - Your averaged ideology 
+- Your antagonist ideology (the polar opposite)
 - Your top 10 of the policies you've used the most
 - Your war stats (Win/Lose)
 
