@@ -1,7 +1,10 @@
+# Quick links
 1. [Your Populace](#your-populace) 
 2. [Moral Trivia](#moral-trivia) 
 3. [Finding Middle Ground](#finding-middle-ground) 
 4. [The IdeologyDex](#the-ideologydex)
+5. [Political Compass Map](#political-compass-map)
+6. [Policies](#policies)
 
 ## == Features over 200 worldly Ideologies to unlock and discover! 💭💡 ==
 
