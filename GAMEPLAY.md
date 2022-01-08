@@ -18,14 +18,14 @@
 # Your Populus
 - At the start of the game, your ideologyball has a population of 3 inconveniently random citizens, all with different ideologies and thus opinions. As a representative, it is your duty to cater to them, and keep them satisfied. Good luck pleasing all o’ them! 🤧🥇
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_populus.jpg'>
-<hr>
+<hr><br>
 
 # Moral Trivia
 - Catering to citizens is done by answering sequences of political questions. 
 > As you do this, you start building a 'palette' of your political opinions, ultimately building an ideology. 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_game2.jpg'>
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_rating.jpg'>
-<hr>
+<hr><br>
 
 # Catering through Values by Propaganda
 As of yet the game features the following political values:
@@ -49,7 +49,7 @@ As of yet the game features the following political values:
 * Militarism
 * Pacifism
 
-<hr>
+<hr><br>
 
 
 > - These values will shuffle as you answer the questions in your propaganda window. By locking certain values (right mouse button on the value), you can specifically tailor your public score, and thus ensure the increase of the public opinion of your populus. ⬆️💯
@@ -63,7 +63,7 @@ As of yet the game features the following political values:
 
 
 <hr>
-<br><br>
+<br>
 
 
 ## Finding Middle Ground
@@ -76,17 +76,17 @@ As of yet the game features the following political values:
 > - By locking certain values you can still cater to some citizens' interests.
 
 <hr>
-<br><br>
+<br>
 
 # The IdeologyDex
 - IdeologyDex™ grants you information about each one of your world beliefs (based on the polcompball wiki, a very objective source of course) ℹ️📖
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_dex.jpg'>
-<hr>
+<hr><br>
 
 # Political Compass Map
 - The Compass Map © is where you can plan out your ideological journey, all for public appeal! 🗺🧭
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_compass.jpg'>
-<hr>
+<hr><br>
 
 
 
