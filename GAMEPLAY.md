@@ -5,10 +5,10 @@
 <hr>
 
 # 4 scales that govern all
-- Economic Axis (Equality vs Markets)
-- Statist Axis (Liberty vs Authority)
-- Cultural Axis (Tradition vs Progress)
-- Diplomatic Axis (Nation vs World)
+> - Economic Axis (Equality vs Markets)
+> - Statist Axis (Liberty vs Authority)
+> - Cultural Axis (Tradition vs Progress)
+> - Diplomatic Axis (Nation vs World)
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/scales.jpg'>
 
@@ -67,7 +67,7 @@ As of yet the game features the following political values:
 
 ## Finding Middle Ground
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_catering.jpg'>
-
+<br>
 
 > - Citizens will instantly like you (100% public opinion) if you have the exact same ideology as them.
 > - The rest is based on your ideological distance to their ideology.
