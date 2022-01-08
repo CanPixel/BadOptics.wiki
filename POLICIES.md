@@ -8,6 +8,9 @@
 ## Some of them you can impose on yourself, and some of them are used as interactions with other country balls
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_interaction.jpg' width='100%'>
 
+<hr>
+# LIST OF PERKS
+
 ## Surrender
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/surrender%20(3).png' width='200px'>
 
@@ -15,7 +18,6 @@ Give up the game.
 Ends the game. Centrists are too moderate to give up
 
 <hr>
-# LIST OF PERKS
 
 ### Populism
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/loudspeaker (1).png' width='200px'>
