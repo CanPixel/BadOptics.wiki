@@ -1,3 +1,5 @@
+[Your Populace](#your-populace) [Moral Trivia](#moral-trivia) [Finding Middle Ground](#finding-middle-ground) [The IdeologyDex](#the-ideologydex)
+
 ## == Features over 200 worldly Ideologies to unlock and discover! 💭💡 ==
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_game.jpg'>
@@ -15,7 +17,7 @@
 <hr>
 <br>
 
-# Your Populus
+# Your Populace
 - At the start of the game, your ideologyball has a population of 3 inconveniently random citizens, all with different ideologies and thus opinions. As a representative, it is your duty to cater to them, and keep them satisfied. Good luck pleasing all o’ them! 🤧🥇
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_populus.jpg'>
 <hr><br>
