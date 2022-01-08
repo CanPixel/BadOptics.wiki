@@ -5,7 +5,7 @@
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/surrender%20(3).png' width='200px'>
 
 Give up the game.
-Surrendering is still choosing a side - Not for fencesitters!
+Surrendering is still choosing a side - Not for fence sitters!
 
 <hr>
 
