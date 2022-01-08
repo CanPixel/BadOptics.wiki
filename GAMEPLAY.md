@@ -20,7 +20,8 @@
 <hr>
 
 # Moral Trivia
-- Catering to citizens is done by answering sequences of political questions. As you do this, you start building a 'palette' of your political opinions, ultimately building an ideology. 
+- Catering to citizens is done by answering sequences of political questions. 
+> As you do this, you start building a 'palette' of your political opinions, ultimately building an ideology. 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_game2.jpg'>
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_rating.jpg'>
 <hr>
