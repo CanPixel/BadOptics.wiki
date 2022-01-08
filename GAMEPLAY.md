@@ -4,7 +4,6 @@
 3. [Finding Middle Ground](#finding-middle-ground) 
 4. [The IdeologyDex](#the-ideologydex)
 5. [Political Compass Map](#political-compass-map)
-6. [Policies](#policies)
 
 ## == Features over 200 worldly Ideologies to unlock and discover! 💭💡 ==
 
@@ -94,17 +93,6 @@ As of yet the game features the following political values:
 # Political Compass Map
 - The Compass Map © is where you can plan out your ideological journey, all for public appeal! 🗺🧭
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_compass.jpg'>
-<hr><br>
-
-
-
-# Policies (PERKS & INTERACTIONS)
-[Go to Policies page](https://github.com/CanPixel/BadOptics/wiki/POLICIES)
-
-<img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_policy.jpg' width='100%'>
-
-<img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/timeline1.jpg' width='100%'>
-
 <hr><br>
 
 [Go to top](#)
