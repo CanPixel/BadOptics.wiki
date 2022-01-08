@@ -4,8 +4,8 @@
   * [Gameplay](https://github.com/CanPixel/BadOptics/wiki/GAMEPLAY)
   * [CITIZENS](https://github.com/CanPixel/BadOptics/wiki/CITIZENS)
   * [POLITICES](https://github.com/CanPixel/BadOptics/wiki/POLICIES)
-  * [HISTORICAL TIMELINE](https://github.com/CanPixel/BadOptics/wiki/)
-  * [IDEOLOGICAL ASSESSMENT](https://github.com/CanPixel/BadOptics/wiki)
+  * [HISTORICAL TIMELINE](https://github.com/CanPixel/BadOptics/wiki/HISTORICAL-TIMELINE)
+  * [IDEOLOGICAL ASSESSMENT](https://github.com/CanPixel/BadOptics/wiki/IDEOLOGICAL-ASSESSMENT)
 ***
 * External Links
   * [Polcompball wiki](https://polcompball.miraheze.org/wiki/Polcompball_Wiki)
