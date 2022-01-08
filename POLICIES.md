@@ -15,7 +15,7 @@ Give up the game.
 Ends the game. Centrists are too moderate to give up
 
 <hr>
-
+# LIST OF PERKS
 
 ### Populism
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/loudspeaker (1).png' width='200px'>
