@@ -3,7 +3,7 @@
 * [WIKI HOME](https://github.com/CanPixel/BadOptics/wiki)
   * [GAMEPLAY](https://github.com/CanPixel/BadOptics/wiki/GAMEPLAY)
   * [CITIZENS](https://github.com/CanPixel/BadOptics/wiki/CITIZENS)
-  * [POLITICES](https://github.com/CanPixel/BadOptics/wiki/POLICIES)
+  * [POLICIES](https://github.com/CanPixel/BadOptics/wiki/POLICIES)
   * [HISTORICAL TIMELINE](https://github.com/CanPixel/BadOptics/wiki/HISTORICAL-TIMELINE)
   * [IDEOLOGICAL ASSESSMENT](https://github.com/CanPixel/BadOptics/wiki/IDEOLOGICAL-ASSESSMENT)
 ***
