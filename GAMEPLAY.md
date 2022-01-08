@@ -99,4 +99,6 @@ As of yet the game features the following political values:
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/timeline1.jpg' width='100%'>
 
-<hr>
+<hr><br>
+
+[Go to top](#)
