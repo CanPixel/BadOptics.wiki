@@ -1,4 +1,4 @@
-All citizens have a certain value they value the most.
+All citizens have a specific value they hold close to them.
 
 Besides that, the public opinion is based on its ideological distance to the player's ideology.
 
