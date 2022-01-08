@@ -9,7 +9,7 @@
 
 </p>
 
-Choose something from the navigation ---> --> -> 
+> Choose something from the navigation ---> --> -> 
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/sscompass.jpg'>
 <hr>
