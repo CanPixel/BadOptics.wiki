@@ -1,5 +1,5 @@
 ## Policies are functionally a mix of perks and interactions you can use in the game. 
-<br><br>
+<br>
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/timeline.jpg'>
 <br><br>
 ## Some of them you can impose on yourself, and some of them are used as interactions with other country balls.
