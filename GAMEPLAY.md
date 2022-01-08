@@ -103,8 +103,6 @@ As of yet the game features the following political values:
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_policy.jpg' width='100%'>
 
-<img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_interaction.jpg' width='100%'>
-
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/timeline1.jpg' width='100%'>
 
 <hr><br>
