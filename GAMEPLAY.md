@@ -35,7 +35,7 @@ Catering to citizens is done by answering sequences of political questions.
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_rating.jpg'>
 <hr><br>
 
-# Catering through Values by Propaganda
+# Catering through Values (Propaganda)
 As of yet the game features the following political values:
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_idcard.jpg' align='right' width='25%'> 
