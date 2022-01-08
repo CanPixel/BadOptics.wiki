@@ -7,7 +7,7 @@ What is your **true** ideology? Stop fencesitting!
 
 The screen shows you:
 - Your averaged ideology 
-- A top 4 of policies you've used the most
+- Your top 10 of the policies you've used the most
 - Your war stats (Win/Lose)
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/assess.jpg' width='100%'>
