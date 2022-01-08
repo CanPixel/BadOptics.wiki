@@ -1,4 +1,4 @@
-# == Features over 200 worldly Ideologies to unlock and discover! 💭💡 ==
+== Features over 200 worldly Ideologies to unlock and discover! 💭💡 ==
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_game.jpg'>
 
