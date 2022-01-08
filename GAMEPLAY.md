@@ -5,7 +5,7 @@
 <hr>
 
 # 4 scales that govern all
-- Economic Axis (Equality vs Markets)
+- Economic Axis (#Equality vs #Markets)
 - Statist Axis (Liberty vs Authority)
 - Cultural Axis (Tradition vs Progress)
 - Diplomatic Axis (Nation vs World)
