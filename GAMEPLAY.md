@@ -62,7 +62,7 @@ As of yet the game features the following political values:
 
 
 <hr>
-
+<br><br>
 
 
 ## Finding Middle Ground
@@ -75,6 +75,7 @@ As of yet the game features the following political values:
 > - By locking certain values you can still cater to some citizens' interests.
 
 <hr>
+<br><br>
 
 # The IdeologyDex
 - IdeologyDex™ grants you information about each one of your world beliefs (based on the polcompball wiki, a very objective source of course) ℹ️📖
