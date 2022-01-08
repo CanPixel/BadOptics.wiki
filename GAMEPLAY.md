@@ -51,7 +51,7 @@ As of yet the game features the following political values:
 <hr>
 
 
-- These values will shuffle as you answer the questions in your propaganda window. By locking certain values (right mouse button on the value), you can specifically tailor your public score, and thus ensure the increase of the public opinion of your populus. ⬆️💯
+> - These values will shuffle as you answer the questions in your propaganda window. By locking certain values (right mouse button on the value), you can specifically tailor your public score, and thus ensure the increase of the public opinion of your populus. ⬆️💯
 
 
 
