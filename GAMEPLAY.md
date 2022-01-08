@@ -23,13 +23,13 @@
 <br>
 
 # Your Populace
-- Your ideologyball starts out with a population of 3 inconveniently random ideologies, all with different opinions about matters. 
+Your ideologyball starts out with a population of 3 inconveniently random ideologies, all with different opinions about matters. 
 As a representative, it is your duty to cater to them, and keep them satisfied. Good luck pleasing all o’ them! 🤧🥇
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_populus.jpg'>
 <hr><br>
 
 # Moral Trivia
-- Catering to citizens is done by answering sequences of political questions. 
+Catering to citizens is done by answering sequences of political questions. 
 > As you do this, you start building a 'palette' of your political opinions, ultimately building an ideology. 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_game2.jpg'>
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_rating.jpg'>
