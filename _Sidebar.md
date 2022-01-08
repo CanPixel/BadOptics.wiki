@@ -1,7 +1,7 @@
 [PLAY IN BROWSER](https://canpixel.github.io/BadOptics/)
 ***
 * [WIKI HOME](https://github.com/CanPixel/BadOptics/wiki)
-  * [Gameplay](https://github.com/CanPixel/BadOptics/wiki/GAMEPLAY)
+  * [GAMEPLAY](https://github.com/CanPixel/BadOptics/wiki/GAMEPLAY)
   * [CITIZENS](https://github.com/CanPixel/BadOptics/wiki/CITIZENS)
   * [POLITICES](https://github.com/CanPixel/BadOptics/wiki/POLICIES)
   * [HISTORICAL TIMELINE](https://github.com/CanPixel/BadOptics/wiki/HISTORICAL-TIMELINE)
