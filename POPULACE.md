@@ -1,6 +1,6 @@
 All citizens have a specific value they hold close to them.
 
-Besides that, the public opinion is based on its ideological distance to the player's ideology.
+The public opinion value is based on the ideological distance of the player's ideology to the citizen's.
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/overview.jpg' width='100%'>
 
