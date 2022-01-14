@@ -1,6 +1,6 @@
 # Quick links
 1. [Your Populace](#your-populace) 
-2. [Moral Trivia](#moral-trivia) 
+2. [Moral Questions](#moral-questions) 
 3. [Finding Middle Ground](#finding-middle-ground) 
 4. [The IdeologyDex](#the-ideologydex)
 5. [Political Compass Map](#political-compass-map)
@@ -22,13 +22,13 @@
 <hr>
 <br>
 
-# Your Populace
+# How to play: Your Populace
 Your ideologyball starts out with a population of 3 inconveniently random ideologies, all with different opinions about matters. 
 As a representative, it is your duty to cater to them, and keep them satisfied. Good luck pleasing all o’ them! 🤧🥇 <br> <br>
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_populus.jpg'>
 <hr><br>
 
-# Moral Trivia
+# Moral Questions
 Catering to citizens is done by answering sequences of political questions. 
 > As you do this, you start building a 'palette' of your political opinions, ultimately building an ideology. 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_game2.jpg'>
