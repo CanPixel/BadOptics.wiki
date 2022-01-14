@@ -26,6 +26,7 @@
 Your ideologyball starts out with a population of 3 inconveniently random ideologies, all with different opinions about matters. 
 As a representative, it is your duty to cater to them, and keep them satisfied. Good luck pleasing all o’ them! 🤧🥇 <br> <br>
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_populus.jpg'>
+Answering in favor of them, boosts your public opinion percentage.
 <hr><br>
 
 # Moral Questions
@@ -79,9 +80,10 @@ As of yet the game features the following political values:
 <br>
 
 > - Citizens will instantly like you (100% public opinion) if you have the exact same ideology as them.
-> - The rest is based on your ideological distance to their ideology.
+> - The rest is based on the ideological distance between your ideology and theirs.
 > - Citizen count is dynamic, you can increase/reduce your citizen count with certain policies. This, of course, has an effect on your total public opinion.
 > - By locking certain values you can still cater to some citizens' interests.
+> - Be wary of low public opinion values, for they will cause a revolt, which ultimately resets government.
 
 <hr>
 <br>
