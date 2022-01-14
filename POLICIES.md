@@ -103,7 +103,7 @@ General population sweep that radicalizes
 ### Great Pacific Garbage Match
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/trash (1).png' width='200px'>
 
-Recklessly start throwing random garbage towards a country for 4 War Turns
+Recklessly start throwing random garbage towards a country for 6 War Turns
 
 <hr>
 
@@ -134,7 +134,7 @@ Shift the overton window and completely reshuffe your populace
 
 ## - Economic Policies  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/wealth.png' width='90px'>
 
-### The Marketplace Of Ideas
+### Marketplace Of Ideas
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/market.png' width='200px'>
 
 International trade incentivizes a country to gradually become your ideology. Active for 10 turns
@@ -155,7 +155,7 @@ Offensive warfare designed to strike swiftly within 4 War Turns
 ### Imperial March
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/world-war (1).png' width='200px'>
 
-Global frenzy! Go on a giant rampage for 10 War Turns
+Global frenzy! Go on a giant rampage for 12 War Turns
 
 <hr>
 
@@ -176,7 +176,7 @@ Encourage another country to declare a war on a neighbour
 ### Roman Conquest
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/helmet.png' width='200px'>
 
-Glorious conquest by military force for 10 War Turns
+Glorious conquest by military force for 12 War Turns
 
 <hr>
 <hr>
@@ -209,7 +209,7 @@ Move your country without wars! Swaps territories with a selected country
 ### Cease for Peace
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/freedom.png' width='200px'>
 
-Halts an ongoing war
+Halts your ongoing war
 
 
 <hr>
@@ -222,7 +222,7 @@ Halts an ongoing war
 ### Tribalwar
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/spears.png' width='200px'>
 
-You gotta stick to your roots after engaging with sticks! 8 War Turns
+You gotta stick to your roots after engaging with sticks! 10 War Turns
 
 <hr>
 
@@ -236,7 +236,7 @@ Create a divine schism by sword for 8 War Turns
 ### Saintless Siege
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/swords.png' width='200px'>
 
-Violent skirmish without some prophet guy telling you to do so. 6 War Turns
+Violent skirmish without some prophet guy telling you to do so. 8 War Turns
 
 <hr>
 <hr>
@@ -248,7 +248,7 @@ Violent skirmish without some prophet guy telling you to do so. 6 War Turns
 ### Robot Takeover
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/robot.png' width='200px'>
 
-0s and 1s, execute me. TECHNOLOGICAL WAR! for 6 War Turns
+0s and 1s, execute me! Technological siege for 8 War Turns
 
 <hr>
 
