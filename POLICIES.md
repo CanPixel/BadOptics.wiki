@@ -9,7 +9,7 @@
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_interaction.jpg' width='100%'>
 
 <hr><br>
-LIST OF PERKS
+## LIST OF PERKS
 
 ## Surrender
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/surrender%20(3).png' width='200px'>
