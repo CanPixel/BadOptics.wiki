@@ -23,7 +23,7 @@ Despises everything. Its opinion is always stuck at 0%.
 ## Radical Centrism
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/radcent.jpg'>
 
-The most incoherent of the bunch. Has different values each turn.
+The most incoherent of the bunch. Struggles maintaining a consistent identity. Has different values each turn.
 
 ## [SECRET]
 Begone with your regular politics! 
