@@ -2,8 +2,9 @@
 1. [Your Populace](#your-populace) 
 2. [Moral Questions](#moral-questions) 
 3. [Finding Middle Ground](#finding-middle-ground) 
-4. [The IdeologyDex](#the-ideologydex)
-5. [Political Compass Map](#political-compass-map)
+4. [Policies](#policies)
+5. [The IdeologyDex](#the-ideologydex)
+6. [Political Compass Map](#political-compass-map)
 
 ## == Features over 200 worldly Ideologies to unlock and discover! 💭💡 ==
 
@@ -84,6 +85,21 @@ As of yet the game features the following political values:
 > - Citizen count is dynamic, you can increase/reduce your citizen count with certain policies. This, of course, has an effect on your total public opinion.
 > - By locking certain values you can still cater to some citizens' interests.
 > - Be wary of low public opinion values, for they will cause a revolt, which ultimately resets government.
+
+<hr>
+<br>
+
+
+## Policies
+<img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_policy.jpg' width='80%'>
+<br>
+[Go to Policies page](https://github.com/CanPixel/BadOptics/wiki/POLICIES)
+
+Policies are functionally a mix of perks and interactions you can use in the game
+Depending on your state ideology, you will receive a collection of policies you can choose to enact.
+
+Some of them you can impose on yourself, and some of them are used as interactions with other country balls.
+
 
 <hr>
 <br>
