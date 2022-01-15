@@ -2,6 +2,7 @@
 ***
 * [WIKI HOME](https://github.com/CanPixel/BadOptics/wiki)
   * [GAMEPLAY](https://github.com/CanPixel/BadOptics/wiki/GAMEPLAY)
+    * [DECLARING WARS](https://github.com/CanPixel/BadOptics/wiki/GAMEPLAY#declaring-wars)
   * [POPULACE](https://github.com/CanPixel/BadOptics/wiki/POPULACE)
   * [POLICIES](https://github.com/CanPixel/BadOptics/wiki/POLICIES)
   * [HISTORICAL TIMELINE](https://github.com/CanPixel/BadOptics/wiki/HISTORICAL-TIMELINE)
