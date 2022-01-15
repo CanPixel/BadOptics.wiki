@@ -10,6 +10,30 @@
 </p>
 
 > Choose something from the navigation ---> --> -> 
+[PLAY IN BROWSER](https://canpixel.github.io/BadOptics/)
+***
+* [WIKI HOME](https://github.com/CanPixel/BadOptics/wiki)
+  * [GAMEPLAY](https://github.com/CanPixel/BadOptics/wiki/GAMEPLAY)
+    * [YOUR POPULACE](https://github.com/CanPixel/BadOptics/wiki/GAMEPLAY#your-populace)
+    * [MORAL QUESTIONS](https://github.com/CanPixel/BadOptics/wiki/GAMEPLAY#moral-questions)
+    * [FINDING MIDDLE GROUND](https://github.com/CanPixel/BadOptics/wiki/GAMEPLAY#finding-middle-ground)
+    * [DECLARING A WAR](https://github.com/CanPixel/BadOptics/wiki/GAMEPLAY#declaring-a-war)
+  * [POPULACE](https://github.com/CanPixel/BadOptics/wiki/POPULACE)
+    * [SPECIFIC IDEOLOGIES AS CITIZENS](https://github.com/CanPixel/BadOptics/wiki/POPULACE#special-ideologies-as-citizens)
+  * [POLICIES](https://github.com/CanPixel/BadOptics/wiki/POLICIES)
+  * [THE IDEOLOGYDEX](https://github.com/CanPixel/BadOptics/wiki/THE-IDEOLOGYDEX)
+  * [THE COMPASS MAP](https://github.com/CanPixel/BadOptics/wiki/POLITICAL-COMPASS-MAP)
+  * [HISTORICAL TIMELINE](https://github.com/CanPixel/BadOptics/wiki/HISTORICAL-TIMELINE)
+  * [IDEOLOGICAL ASSESSMENT](https://github.com/CanPixel/BadOptics/wiki/IDEOLOGICAL-ASSESSMENT)
+***
+* External Links
+  * [Polcompball wiki](https://polcompball.miraheze.org/wiki/Polcompball_Wiki)
+  * [8values test](https://8values.github.io/)
+  * [9axes test](https://9axes.github.io/)
+  * [InfValues test](https://infvalues.github.io/)
+  * [JREG](https://www.youtube.com/channel/UCGSGPehp0RWfca-kENgBJ9Q)
+
+
 
 # 👀 👨🏻 🧠 💭 🎩 🏴‍☠️ 💸 
 
