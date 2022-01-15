@@ -94,7 +94,7 @@ As of yet the game features the following political values:
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_policy.jpg' width='80%'>
 <br>
 
-[POLICIES](https://github.com/CanPixel/BadOptics/wiki/POLICIES)
+[Go to POLICIES](https://github.com/CanPixel/BadOptics/wiki/POLICIES)
 
 Policies are functionally a mix of perks and interactions you can use in the game
 Depending on your state ideology, you will receive a collection of policies you can choose to enact.
