@@ -46,6 +46,8 @@ Answering in favor of them, boosts your public opinion percentage.
   <source src="https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/answering.mp4" type="video/mp4">
 </video>
 
+<iframe id="video" width="560" height="315" src="https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/answering.mp4" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen=""></iframe>
+
 Catering to citizens is done by answering sequences of political questions. 
 > As you do this, you start building a 'palette' of your political opinions, ultimately building an ideology. 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_game2.jpg'>
