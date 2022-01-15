@@ -4,6 +4,7 @@
   * [GAMEPLAY](https://github.com/CanPixel/BadOptics/wiki/GAMEPLAY)
     * [DECLARING WARS](https://github.com/CanPixel/BadOptics/wiki/GAMEPLAY#declaring-wars)
   * [POPULACE](https://github.com/CanPixel/BadOptics/wiki/POPULACE)
+    * [SPECIFIC IDEOLOGIES AS CITIZENS](https://github.com/CanPixel/BadOptics/wiki/POPULACE#specific-ideologies-as-citizens)
   * [POLICIES](https://github.com/CanPixel/BadOptics/wiki/POLICIES)
   * [HISTORICAL TIMELINE](https://github.com/CanPixel/BadOptics/wiki/HISTORICAL-TIMELINE)
   * [IDEOLOGICAL ASSESSMENT](https://github.com/CanPixel/BadOptics/wiki/IDEOLOGICAL-ASSESSMENT)
