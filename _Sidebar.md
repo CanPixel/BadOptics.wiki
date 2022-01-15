@@ -5,7 +5,7 @@
     * [YOUR POPULACE](https://github.com/CanPixel/BadOptics/wiki/GAMEPLAY#your-populace)
     * [MORAL QUESTIONS](https://github.com/CanPixel/BadOptics/wiki/GAMEPLAY#moral-questions)
     * [FINDING MIDDLE GROUND](https://github.com/CanPixel/BadOptics/wiki/GAMEPLAY#finding-middle-ground)
-    * [DECLARING WARS](https://github.com/CanPixel/BadOptics/wiki/GAMEPLAY#declaring-wars)
+    * [DECLARING A WAR](https://github.com/CanPixel/BadOptics/wiki/GAMEPLAY#declaring-a-war)
   * [POPULACE](https://github.com/CanPixel/BadOptics/wiki/POPULACE)
     * [SPECIFIC IDEOLOGIES AS CITIZENS](https://github.com/CanPixel/BadOptics/wiki/POPULACE#special-ideologies-as-citizens)
   * [POLICIES](https://github.com/CanPixel/BadOptics/wiki/POLICIES)
