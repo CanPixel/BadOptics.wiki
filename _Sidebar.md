@@ -2,6 +2,7 @@
 ***
 * [WIKI HOME](https://github.com/CanPixel/BadOptics/wiki)
   * [GAMEPLAY](https://github.com/CanPixel/BadOptics/wiki/GAMEPLAY)
+    * [YOUR POPULACE](https://github.com/CanPixel/BadOptics/wiki/GAMEPLAY#your-populace)
     * [MORAL QUESTIONS](https://github.com/CanPixel/BadOptics/wiki/GAMEPLAY#moral-questions)
     * [FINDING MIDDLE GROUND](https://github.com/CanPixel/BadOptics/wiki/GAMEPLAY#finding-middle-ground)
     * [DECLARING WARS](https://github.com/CanPixel/BadOptics/wiki/GAMEPLAY#declaring-wars)
