@@ -9,6 +9,8 @@
   * [POPULACE](https://github.com/CanPixel/BadOptics/wiki/POPULACE)
     * [SPECIFIC IDEOLOGIES AS CITIZENS](https://github.com/CanPixel/BadOptics/wiki/POPULACE#special-ideologies-as-citizens)
   * [POLICIES](https://github.com/CanPixel/BadOptics/wiki/POLICIES)
+  * [THE IDEOLOGYDEX](https://github.com/CanPixel/BadOptics/wiki/THE-IDEOLOGYDEX)
+  * [THE COMPASS MAP](https://github.com/CanPixel/BadOptics/wiki/POLITICAL-COMPASS-MAP)
   * [HISTORICAL TIMELINE](https://github.com/CanPixel/BadOptics/wiki/HISTORICAL-TIMELINE)
   * [IDEOLOGICAL ASSESSMENT](https://github.com/CanPixel/BadOptics/wiki/IDEOLOGICAL-ASSESSMENT)
 ***
