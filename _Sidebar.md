@@ -1,6 +1,6 @@
 # WIKI NAVIGATION <br>
 
-> [PLAY IN BROWSER](https://canpixel.github.io/BadOptics/)
+## [PLAY IN BROWSER](https://canpixel.github.io/BadOptics/)
 ***
 * [WIKI HOME](https://github.com/CanPixel/BadOptics/wiki)
   * [GAMEPLAY](https://github.com/CanPixel/BadOptics/wiki/GAMEPLAY)
