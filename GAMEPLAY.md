@@ -11,8 +11,6 @@ Secondary Mechanics (player resources, more info)
 
 <hr>
 
-![Alt Text](https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/BOgame.gif)
-
 ## == Features over 200 worldly Ideologies to unlock and discover! 💭💡 ==
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_game.jpg'>
@@ -43,6 +41,7 @@ Catering to citizens is done by answering sequences of political questions.
 <hr><br>
 
 # Catering through Values (Propaganda)
+![Catering via Propaganda](https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/BOgame.gif)
 As of yet the game features the following political values:
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_idcard.jpg' align='right' width='25%'> 
