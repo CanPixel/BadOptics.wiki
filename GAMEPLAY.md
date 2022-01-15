@@ -68,13 +68,11 @@ As of yet the game features the following political values:
 
 > - These values will shuffle as you answer the questions in your propaganda window. By locking certain values (right mouse button on the value), you can specifically tailor your public score, and thus ensure the increase of the public opinion of your populus. ⬆️💯
 
-![Catering via Propaganda](https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/BOgame.gif)
-
 
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_cater (3).jpg'>
 
-
+![Catering via Propaganda](https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/BOgame.gif)
 
 <hr>
 <br>
