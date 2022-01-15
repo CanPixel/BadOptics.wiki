@@ -44,7 +44,7 @@ _You can’t please everyone,
 ...but wanna try? 👀_
 
 
-[Go and take the test](https://canpixel.github.io/BadOptics/)
+# [Go and take the test](https://canpixel.github.io/BadOptics/)
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/sscompass.jpg'>
 <hr>
