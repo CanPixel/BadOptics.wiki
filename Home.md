@@ -23,7 +23,6 @@
       * [Radical Apolitical](https://github.com/CanPixel/BadOptics/wiki/POPULACE#radical-apolitical)
       * [Radical Centrist](https://github.com/CanPixel/BadOptics/wiki/POPULACE#radical-centrist)
   * [POLICIES](https://github.com/CanPixel/BadOptics/wiki/POLICIES)
-
   * [THE IDEOLOGYDEX](https://github.com/CanPixel/BadOptics/wiki/THE-IDEOLOGYDEX)
   * [THE COMPASS MAP](https://github.com/CanPixel/BadOptics/wiki/POLITICAL-COMPASS-MAP)
   * [HISTORICAL TIMELINE](https://github.com/CanPixel/BadOptics/wiki/HISTORICAL-TIMELINE)
