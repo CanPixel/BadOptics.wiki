@@ -31,6 +31,9 @@ Your ideologyball starts out with a population of 3 inconveniently random ideolo
 As a representative, it is your duty to cater to them, and keep them satisfied. Good luck pleasing all o’ them! 🤧🥇 <br> <br>
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_populus.jpg'>
 Answering in favor of them, boosts your public opinion percentage.
+
+![Catering via Answers](https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/like.gif)
+
 <hr><br>
 
 # Moral Questions
@@ -72,7 +75,7 @@ As of yet the game features the following political values:
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_cater (3).jpg'>
 
-![Catering via Propaganda](https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/BOgame.gif)
+![Catering via Propaganda](https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/catergameplay.gif)
 
 <hr>
 <br>
