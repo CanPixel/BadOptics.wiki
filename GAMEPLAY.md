@@ -3,8 +3,10 @@
 2. [Moral Questions](#moral-questions) 
 3. [Finding Middle Ground](#finding-middle-ground) 
 4. [Declaring a WAR](#declaring-a-war)
-5. [The IdeologyDex](https://github.com/CanPixel/BadOptics/wiki/THE-IDEOLOGYDEX)
-6. [Political Compass Map](https://github.com/CanPixel/BadOptics/wiki/POLITICAL-COMPASS-MAP)
+
+# Secondary Mechanics (Player resources, more info)
+1. [The IdeologyDex](https://github.com/CanPixel/BadOptics/wiki/THE-IDEOLOGYDEX)
+2. [Political Compass Map](https://github.com/CanPixel/BadOptics/wiki/POLITICAL-COMPASS-MAP)
 
 ## == Features over 200 worldly Ideologies to unlock and discover! 💭💡 ==
 
