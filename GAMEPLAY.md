@@ -106,7 +106,9 @@ Be tactical with your playstyle, create your own way of government!
 
 <hr>
 <br> 
+
 # Declaring Wars
+
 <br>
 
 One of the key types of Policies are **declaring Wars**.
