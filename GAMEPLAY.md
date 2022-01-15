@@ -1,10 +1,11 @@
 # Jump to
+Primary Mechanics
 1. [Your Populace](#your-populace) 
 2. [Moral Questions](#moral-questions) 
 3. [Finding Middle Ground](#finding-middle-ground) 
 4. [Declaring a WAR](#declaring-a-war)
 
-- Secondary Mechanics (Player resources, more info)
+Secondary Mechanics (Player resources, more info)
 1. [The IdeologyDex](https://github.com/CanPixel/BadOptics/wiki/THE-IDEOLOGYDEX)
 2. [Political Compass Map](https://github.com/CanPixel/BadOptics/wiki/POLITICAL-COMPASS-MAP)
 
