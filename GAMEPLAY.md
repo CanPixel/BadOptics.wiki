@@ -113,6 +113,8 @@ After declaring a war your public opinion will be tracked, per question you answ
 
 This essentially is a **1v1 battle** of who can hold the truest to their political position, and who has the most solid spine.<br>
 
+![Catering via Propaganda](https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/war.gif)
+
 The player with the higher public opinion than the other, wins the War Turn. <br>At the end the player with the most Turns won will become the victor.
 
 <hr>
