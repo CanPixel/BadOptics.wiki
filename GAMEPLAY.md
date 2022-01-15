@@ -43,7 +43,7 @@ Catering to citizens is done by answering sequences of political questions.
 # Catering through Values (Propaganda)
 
 ![Catering via Propaganda](https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/BOgame.gif)
-<img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_idcard.jpg' align='right' width='25%'> 
+<img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_idcard.jpg' align='right' width='30%'> 
 
 As of yet the game features the following political values:
 
