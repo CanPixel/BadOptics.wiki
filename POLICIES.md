@@ -7,6 +7,8 @@ Depending on your state ideology, you will receive a collection of policies you 
 ## Some of them you can impose on yourself, and some of them are used as interactions with other country balls
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_interaction.jpg' width='80%'>
 
+![Surveillance](https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/surveillance.gif)
+
 Be tactical with your playstyle, create your own way of government!
 
 <hr><br>
