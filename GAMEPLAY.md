@@ -104,10 +104,14 @@ All wars have 2 main elements to take note of:
 > - **War Duration**: All war policies have different durations. Some have only 4 War Turns, and some have 12, taking way longer.
 
 ## The Play of War
-<img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/war (1).jpg'>
+<img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/war (1).jpg' width='50%'>
+<img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/war (2).jpg' width='50%'>
 <br>
+
 After declaring a war your public opinion will be tracked, per question you answer, for the given amount of War Turns.<br>
+
 This essentially is a **1v1 battle** of who can hold the truest to their political position, and who has the most solid spine.<br>
+
 The player with the higher public opinion than the other, wins the War Turn. <br>At the end the player with the most Turns won will become the victor.
 
 <hr>
