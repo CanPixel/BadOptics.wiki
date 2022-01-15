@@ -93,7 +93,11 @@ As of yet the game features the following political values:
 # Declaring Wars
 
 <br>
-One of the key types of [Policies](https://github.com/CanPixel/BadOptics/wiki/POLICIES) are of course the ability to **declare a war**.
+
+One of the key types of 
+[Policies](https://github.com/CanPixel/BadOptics/wiki/POLICIES) 
+are of course the ability to **declare a war**.
+
 
 All wars have 2 main elements to take note of:
 - **War Range**: A war can only be declared on a country that is in a certain range near you.
