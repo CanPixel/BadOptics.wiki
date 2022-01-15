@@ -1,4 +1,4 @@
-# Quick links
+# Jump to
 1. [Your Populace](#your-populace) 
 2. [Moral Questions](#moral-questions) 
 3. [Finding Middle Ground](#finding-middle-ground) 
@@ -93,7 +93,8 @@ As of yet the game features the following political values:
 ## Policies
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_policy.jpg' width='80%'>
 <br>
-[POLICIES page](https://github.com/CanPixel/BadOptics/wiki/POLICIES)
+
+[POLICIES](https://github.com/CanPixel/BadOptics/wiki/POLICIES)
 
 Policies are functionally a mix of perks and interactions you can use in the game
 Depending on your state ideology, you will receive a collection of policies you can choose to enact.
