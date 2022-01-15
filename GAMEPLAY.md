@@ -91,7 +91,7 @@ As of yet the game features the following political values:
 
 
 # Declaring Wars
-
+<img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/warpolicy.jpg'>
 <br>
 
 One of the key types of 
