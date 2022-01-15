@@ -91,26 +91,10 @@ As of yet the game features the following political values:
 <br>
 
 
-## Policies
-<img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_policy.jpg' width='80%'>
-<br>
-
-[Go to POLICIES page](https://github.com/CanPixel/BadOptics/wiki/POLICIES)
-<br>
-
-Policies are functionally a mix of perks and interactions you can use in the game.<br>
-Depending on your state ideology, you will receive a collection of policies you can choose to enact.<br>
-
-Some of them you can impose on yourself, and some of them are used as interactions with other country balls.<br>
-Be tactical with your playstyle, create your own way of government!
-
-<hr>
-<br> 
-
 # Declaring Wars
 
 <br>
-One of the key types of Policies are of course the ability to **declare a war**.
+One of the key types of [Policies](https://github.com/CanPixel/BadOptics/wiki/POLICIES) are of course the ability to **declare a war**.
 
 All wars have 2 main elements to take note of:
 - **War Range**: A war can only be declared on a country that is in a certain range near you.
