@@ -8,6 +8,8 @@ The public opinion value is based on the ideological distance of the player's id
 
 # SPECIAL IDEOLOGIES AS CITIZENS
 
+![Special Ideologies as Citizens](https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/specials.gif)
+
 ## Apolitical
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/apolit.jpg'>
 
