@@ -98,7 +98,7 @@ As of yet the game features the following political values:
 <br>
 
 One of the key types of 
-[Policies](https://github.com/CanPixel/BadOptics/wiki/POLICIES) 
+[POLICIES](https://github.com/CanPixel/BadOptics/wiki/POLICIES) 
 are of course the ability to **declare a war**.
 
 
