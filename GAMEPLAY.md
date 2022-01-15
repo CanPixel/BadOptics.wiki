@@ -106,9 +106,9 @@ All wars have 2 main elements to take note of:
 ## The Play of War
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/war (1).jpg'>
 <br>
-After declaring a war your public opinion will be tracked, per question you answer, for the given amount of War Turns.
-This essentially is a **1v1 battle** of who can hold the truest to their political position, and who has the most solid spine.
-The player with the higher public opinion than the other, wins the War Turn. At the end the player with the most Turns won will become the victor.
+After declaring a war your public opinion will be tracked, per question you answer, for the given amount of War Turns.<br>
+This essentially is a **1v1 battle** of who can hold the truest to their political position, and who has the most solid spine.<br>
+The player with the higher public opinion than the other, wins the War Turn. <br>At the end the player with the most Turns won will become the victor.
 
 <hr>
 <br>
