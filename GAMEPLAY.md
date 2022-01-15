@@ -9,7 +9,8 @@ Secondary Mechanics (player resources, more info)
 1. [The IdeologyDex](https://github.com/CanPixel/BadOptics/wiki/THE-IDEOLOGYDEX)
 2. [Political Compass Map](https://github.com/CanPixel/BadOptics/wiki/POLITICAL-COMPASS-MAP)
 
-<hr><br>
+<hr>
+
 ## == Features over 200 worldly Ideologies to unlock and discover! 💭💡 ==
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_game.jpg'>
