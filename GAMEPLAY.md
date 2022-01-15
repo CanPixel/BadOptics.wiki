@@ -98,10 +98,10 @@ As of yet the game features the following political values:
 [Go to POLICIES page](https://github.com/CanPixel/BadOptics/wiki/POLICIES)
 <br>
 
-Policies are functionally a mix of perks and interactions you can use in the game
-Depending on your state ideology, you will receive a collection of policies you can choose to enact.
+Policies are functionally a mix of perks and interactions you can use in the game.<br>
+Depending on your state ideology, you will receive a collection of policies you can choose to enact.<br>
 
-Some of them you can impose on yourself, and some of them are used as interactions with other country balls.
+Some of them you can impose on yourself, and some of them are used as interactions with other country balls.<br>
 Be tactical with your playstyle, create your own way of government!
 
 <hr>
