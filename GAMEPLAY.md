@@ -126,11 +126,13 @@ The player with the higher public opinion than the other, wins the War Turn. At 
 
 
 # The IdeologyDex
+[Go to DEX page](https://github.com/CanPixel/BadOptics/wiki/THE-IDEOLOGYDEX)
 - IdeologyDex™ grants you information about each one of your world beliefs (based on the polcompball wiki, a very objective source of course) ℹ️📖
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_dex.jpg'>
 <hr><br>
 
 # Political Compass Map
+[Go to COMPASS page](https://github.com/CanPixel/BadOptics/wiki/POLITICAL-COMPASS-MAP)
 - The Compass Map © is where you can plan out your ideological journey, all for public appeal! 🗺🧭
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_compass.jpg'>
 <hr><br>
