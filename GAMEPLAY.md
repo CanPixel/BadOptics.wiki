@@ -2,10 +2,9 @@
 1. [Your Populace](#your-populace) 
 2. [Moral Questions](#moral-questions) 
 3. [Finding Middle Ground](#finding-middle-ground) 
-4. [Policies](#policies)
-5. [Declaring Wars](#declaring-wars)
-6. [The IdeologyDex](https://github.com/CanPixel/BadOptics/wiki/THE-IDEOLOGYDEX)
-7. [Political Compass Map](https://github.com/CanPixel/BadOptics/wiki/POLITICAL-COMPASS-MAP)
+4. [Declaring Wars](#declaring-wars)
+5. [The IdeologyDex](https://github.com/CanPixel/BadOptics/wiki/THE-IDEOLOGYDEX)
+6. [Political Compass Map](https://github.com/CanPixel/BadOptics/wiki/POLITICAL-COMPASS-MAP)
 
 ## == Features over 200 worldly Ideologies to unlock and discover! 💭💡 ==
 
