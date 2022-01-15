@@ -29,8 +29,7 @@
   * [IDEOLOGICAL ASSESSMENT](https://github.com/CanPixel/BadOptics/wiki/IDEOLOGICAL-ASSESSMENT)
 ***
 
-
-# 👀 👨🏻 🧠 💭 🎩 🏴‍☠️ 💸 
+👀 👨🏻 🧠 💭 🎩 🏴‍☠️ 💸 
 
 _“Your job is specifically to connect and relate as much as possible with your populus. That, or do whatever” 👔👨🏻_
 
