@@ -28,13 +28,6 @@
   * [HISTORICAL TIMELINE](https://github.com/CanPixel/BadOptics/wiki/HISTORICAL-TIMELINE)
   * [IDEOLOGICAL ASSESSMENT](https://github.com/CanPixel/BadOptics/wiki/IDEOLOGICAL-ASSESSMENT)
 ***
-* External Links
-  * [Polcompball wiki](https://polcompball.miraheze.org/wiki/Polcompball_Wiki)
-  * [8values test](https://8values.github.io/)
-  * [9axes test](https://9axes.github.io/)
-  * [InfValues test](https://infvalues.github.io/)
-  * [JREG](https://www.youtube.com/channel/UCGSGPehp0RWfca-kENgBJ9Q)
-
 
 
 # 👀 👨🏻 🧠 💭 🎩 🏴‍☠️ 💸 
