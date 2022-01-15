@@ -38,7 +38,13 @@ Answering in favor of them, boosts your public opinion percentage.
 # Moral Questions
 <br>
 
-![](https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/answering.mp4)
+![Alt](https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/answering.mp4)
+
+[Alt](https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/answering.mp4)
+
+<video width="320" height="240" controls>
+  <source src="https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/answering.mp4" type="video/mp4">
+</video>
 
 Catering to citizens is done by answering sequences of political questions. 
 > As you do this, you start building a 'palette' of your political opinions, ultimately building an ideology. 
