@@ -2,7 +2,7 @@
 1. [Your Populace](#your-populace) 
 2. [Moral Questions](#moral-questions) 
 3. [Finding Middle Ground](#finding-middle-ground) 
-4. [Declaring a WAR](#declaring-wars)
+4. [Declaring a WAR](#declaring-a-war)
 5. [The IdeologyDex](https://github.com/CanPixel/BadOptics/wiki/THE-IDEOLOGYDEX)
 6. [Political Compass Map](https://github.com/CanPixel/BadOptics/wiki/POLITICAL-COMPASS-MAP)
 
