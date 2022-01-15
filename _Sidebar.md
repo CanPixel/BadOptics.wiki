@@ -1,4 +1,4 @@
-WIKI NAVIGATION
+WIKI NAVIGATION <br>
 🧠 💭 🎩 🏴‍☠️ 💸 
 > [PLAY IN BROWSER](https://canpixel.github.io/BadOptics/)
 ***
