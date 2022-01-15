@@ -3,8 +3,9 @@
 2. [Moral Questions](#moral-questions) 
 3. [Finding Middle Ground](#finding-middle-ground) 
 4. [Policies](#policies)
-5. [The IdeologyDex](#the-ideologydex)
-6. [Political Compass Map](#political-compass-map)
+5. [Declaring Wars](#declaring-wars)
+6. [The IdeologyDex](#the-ideologydex)
+7. [Political Compass Map](#political-compass-map)
 
 ## == Features over 200 worldly Ideologies to unlock and discover! 💭💡 ==
 
@@ -94,16 +95,34 @@ As of yet the game features the following political values:
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_policy.jpg' width='80%'>
 <br>
 
-[Go to POLICIES](https://github.com/CanPixel/BadOptics/wiki/POLICIES)
+[Go to POLICIES page](https://github.com/CanPixel/BadOptics/wiki/POLICIES)
+<br>
 
 Policies are functionally a mix of perks and interactions you can use in the game
 Depending on your state ideology, you will receive a collection of policies you can choose to enact.
 
 Some of them you can impose on yourself, and some of them are used as interactions with other country balls.
+Be tactical with your playstyle, create your own way of government!
 
+<hr>
+<br> 
+# Declaring Wars
+<br>
+
+One of the key types of Policies are **declaring Wars**.
+
+All wars have 2 main elements to take note of:
+- **War Range**: A war can only be declared on a country that is in a certain range near you.
+- **War Duration**: All war policies have different durations. Some have only 4 War Turns, and some have 12, taking way longer.
+
+## The Play of War
+After declaring a war your public opinion will be tracked, per question you answer, for the given amount of War Turns.
+This essentially is a **1v1 battle** of who can hold the truest to their political position, and who has the most solid spine.
+The player with the higher public opinion than the other, wins the War Turn. At the end the player with the most Turns won will become the victor.
 
 <hr>
 <br>
+
 
 # The IdeologyDex
 - IdeologyDex™ grants you information about each one of your world beliefs (based on the polcompball wiki, a very objective source of course) ℹ️📖
