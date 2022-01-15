@@ -1,6 +1,6 @@
 <p align='center'>
 
-# Welcome to the the **Gamified Political Compass wiki!**
+# Welcome to the the **Gamified Political Compass Wiki!**
 
 </p>
 
@@ -10,6 +10,23 @@
 </p>
 
 > Choose something from the navigation ---> --> -> 
+
+# 👀 👨🏻 🧠 💭 🎩 🏴‍☠️ 💸 
+
+_“Your job is specifically to connect and relate as much as possible with your populus. That, or do whatever” 👔👨🏻_
+
+
+Using a range of political SapplyValues tests, presented to you:
+# THE GAMIFIED POLITICAL COMPASS [play in browser here!](https://canpixel.github.io/BadOptics/)
+
+Take your ideology to the ULTIMATE TEST as this collect-a-thon makes you hoard all your political beliefs together into one incoherent word salad.  
+The faith of the political climate is now within your hands!
+
+_You can’t please everyone,
+...but wanna try? 👀_
+
+
+[Go and take the test](https://canpixel.github.io/BadOptics/)
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/sscompass.jpg'>
 <hr>
