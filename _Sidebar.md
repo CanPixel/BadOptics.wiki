@@ -16,6 +16,7 @@
   * [POLICIES](https://github.com/CanPixel/BadOptics/wiki/POLICIES)
 
 <hr>
+
 > Secondary Mechanics
   * [THE IDEOLOGYDEX](https://github.com/CanPixel/BadOptics/wiki/THE-IDEOLOGYDEX)
   * [THE COMPASS MAP](https://github.com/CanPixel/BadOptics/wiki/POLITICAL-COMPASS-MAP)
