@@ -15,8 +15,6 @@ Secondary Mechanics (player resources, more info)
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_game.jpg'>
 
-<hr>
-
 # 4 scales that govern all
 - Economic Axis 
 - Statist Axis
