@@ -11,7 +11,9 @@
 
 🧠 💭 🎩 🏴‍☠️ 💸 
 
-> [PLAY IN BROWSER](https://canpixel.github.io/BadOptics/)
+# WIKI NAVIGATION <br>
+
+## [PLAY IN BROWSER](https://canpixel.github.io/BadOptics/)
 ***
 * [WIKI HOME](https://github.com/CanPixel/BadOptics/wiki)
   * [GAMEPLAY](https://github.com/CanPixel/BadOptics/wiki/GAMEPLAY)
@@ -25,6 +27,10 @@
       * [Radical Apolitical](https://github.com/CanPixel/BadOptics/wiki/POPULACE#radical-apolitical)
       * [Radical Centrist](https://github.com/CanPixel/BadOptics/wiki/POPULACE#radical-centrist)
   * [POLICIES](https://github.com/CanPixel/BadOptics/wiki/POLICIES)
+
+<hr>
+
+> Secondary Mechanics
   * [THE IDEOLOGYDEX](https://github.com/CanPixel/BadOptics/wiki/THE-IDEOLOGYDEX)
   * [THE COMPASS MAP](https://github.com/CanPixel/BadOptics/wiki/POLITICAL-COMPASS-MAP)
   * [HISTORICAL TIMELINE](https://github.com/CanPixel/BadOptics/wiki/HISTORICAL-TIMELINE)
