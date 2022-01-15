@@ -2,8 +2,12 @@
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_policy.jpg' width='80%'>
 <br><br>
 
+Depending on your state ideology, you will receive a collection of policies you can choose to enact.
+
 ## Some of them you can impose on yourself, and some of them are used as interactions with other country balls
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_interaction.jpg' width='80%'>
+
+Be tactical with your playstyle, create your own way of government!
 
 <hr><br>
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/timeline.jpg'>
