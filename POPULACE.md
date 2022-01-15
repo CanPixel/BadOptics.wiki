@@ -8,19 +8,19 @@ The public opinion value is based on the ideological distance of the player's id
 
 # SPECIAL IDEOLOGIES AS CITIZENS
 
-## Apoliticism
+## Apolitical
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/apolit.jpg'>
 
 Always stays at 50% public opinion.
 
 
-## Radical Apoliticism
+## Radical Apolitical
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/radape.jpg'>
 
 Despises everything. Its opinion is always stuck at 0%.
 
 
-## Radical Centrism
+## Radical Centrist
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/radcent.jpg'>
 
 The most incoherent of the bunch. Struggles with maintaining a consistent identity. Has different values each turn.
