@@ -13,13 +13,13 @@
       * [Radical Centrist](https://github.com/CanPixel/BadOptics/wiki/POPULACE#radical-centrist)
   * [POLICIES](https://github.com/CanPixel/BadOptics/wiki/POLICIES)
 
-* Secondary Mechanics
+> Secondary Mechanics
   * [THE IDEOLOGYDEX](https://github.com/CanPixel/BadOptics/wiki/THE-IDEOLOGYDEX)
   * [THE COMPASS MAP](https://github.com/CanPixel/BadOptics/wiki/POLITICAL-COMPASS-MAP)
   * [HISTORICAL TIMELINE](https://github.com/CanPixel/BadOptics/wiki/HISTORICAL-TIMELINE)
   * [IDEOLOGICAL ASSESSMENT](https://github.com/CanPixel/BadOptics/wiki/IDEOLOGICAL-ASSESSMENT)
 ***
-* External Links
+> External Links
   * [Polcompball wiki](https://polcompball.miraheze.org/wiki/Polcompball_Wiki)
   * [8values test](https://8values.github.io/)
   * [9axes test](https://9axes.github.io/)
