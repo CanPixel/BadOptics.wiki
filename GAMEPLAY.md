@@ -15,11 +15,12 @@ Secondary Mechanics (player resources, more info)
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_game.jpg'>
 
-# 4 scales that govern all
-- Economic Axis 
-- Statist Axis
-- Cultural Axis 
-- Diplomatic Axis
+# There are four primary scales that govern your political orientation. These scales will slide up and down as you answer question. Most ideologies occupy a position on each axis that they want you to reach. 
+
+- The Economic Axis (Equality vs Markets)
+- The Statist Axis (Authority vs Liberty)
+- The Cultural Axis (Progress vs Tradition)
+- The Diplomatic Axis (Nation vs World)
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/scales.jpg'>
 
@@ -27,18 +28,17 @@ Secondary Mechanics (player resources, more info)
 <br>
 
 # Your Populace
-Your ideologyball starts out with a population of 3 inconveniently random ideologies, all with different opinions about matters. 
-As a representative, it is your duty to cater to them, and keep them satisfied. Good luck pleasing all o’ them! 🤧🥇 <br> <br>
+You begin with a population of 3 random ideologies, each with a unique set of values. It is your duty to cater to them, somehow keep them all satisfied, wage wars and make peace. Good luck pleasing all o’ them! 🤧🥇 <br> <br>
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_populus.jpg'>
-Answering in favor of them, boosts your public opinion percentage.
 
 ![Catering via Answers](https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/like.gif)
 
 <hr><br>
 
 # Moral Questions
-Catering to citizens is done by answering sequences of political questions. 
-> As you do this, you start building a 'palette' of your political opinions, ultimately building an ideology. 
+> — Answer political questions with "Agree," "Disagree," or "Meh." 
+
+> — As you do this, you start building your ideology. 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_game2.jpg'>
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_rating.jpg'>
 <hr><br>
@@ -47,29 +47,7 @@ Catering to citizens is done by answering sequences of political questions.
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_idcard.jpg' align='right' width='30%'> 
 
-As of yet the game features the following political values:
-
-* Liberty
-* Authority
-* Ecological
-* Industrial
-* Wealth
-* Equality
-* Collective
-* Individual
-* Futurist
-* Historic
-* Progress
-* Tradition
-* Universal
-* Nation
-* Militarism
-* Pacifism
-
-<hr><br>
-
-
-> - These values will shuffle as you answer the questions in your propaganda window. By locking certain values (right mouse button on the value), you can specifically tailor your public score, and thus ensure the increase of the public opinion of your populus. ⬆️💯
+> - Under the Propaganda tab, you are able to lock in (right-click) or dismiss (flick away) certain values. Lock in the values of your citizens to specifically tailor to them, thus increasing their approval rating. ⬆️💯
 
 
 ![Catering via Propaganda](https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/catergameplay.gif)
@@ -84,11 +62,11 @@ As of yet the game features the following political values:
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_catering.jpg'>
 <br>
 
-> - Citizens will instantly like you (100% public opinion) if you have the exact same ideology as them.
-> - The rest is based on the ideological distance between your ideology and theirs.
-> - Citizen count is dynamic, you can increase/reduce your citizen count with certain policies. This, of course, has an effect on your total public opinion.
-> - By locking certain values you can still cater to some citizens' interests.
-> - Be wary of low public opinion values, for they will cause a revolt, which ultimately resets government.
+> - The approval rating of your citizens is based on their distance between their ideology and theirs.
+> - If you happen to be the same ideology as your citizen, they will instantly have 100% approval rating. 
+> - Citizens can be added, removed or changed through certain policies! This will all affect your public opinion.
+> - Locking traits in the "Propaganda " tab will help you appeal to members of your country that are unhappy with your ideology. As an authoritarian, appease the libertarians by locking in Liberty as propaganda! 
+> — Low public opinion value will cause a REVOLT, which will reset the ideologies in your country. Too many revolts and you lose!
 
 <hr>
 <br>
@@ -98,9 +76,9 @@ As of yet the game features the following political values:
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/warpolicy.jpg'>
 <br>
 
-One of the key types of 
+You may use certain
 [POLICIES](https://github.com/CanPixel/BadOptics/wiki/POLICIES) 
-are of course the ability to **declare a war**.
+to **declare a war**. War can also be declared on your unsuspecting country by an angry neighbouring one (mouse over a country to see how it feels about you).
 
 
 All wars have 2 main elements to take note of:
@@ -111,13 +89,11 @@ All wars have 2 main elements to take note of:
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/war (2).jpg'>
 <br>
 
-After declaring a war your public opinion will be tracked, per question you answer, for the given amount of War Turns.<br>
-
-This essentially is a **1v1 battle** of who can hold the truest to their political position, and who has the most solid spine.<br>
+After declaring a war your public opinion will be tracked, per question you answer, for the given amount of War Turns. Now is the time to boost your public opinion as high as you can! <br>
 
 ![Catering via Propaganda](https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/war.gif)
 
-The player with the higher public opinion than the other, wins the War Turn. <br>At the end the player with the most Turns won will become the victor.
+At the end of each War Turn, the combatant with the higher public opinion wins. <br> At the end the player with the most Turns won will become the victor.
 
 <hr>
 <br>
