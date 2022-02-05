@@ -62,11 +62,11 @@ You begin with a population of 3 random ideologies, each with a unique set of va
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_catering.jpg'>
 <br>
 
-> - The approval rating of your citizens is based on their distance between their ideology and theirs.
-> - If you happen to be the same ideology as your citizen, they will instantly have 100% approval rating. 
+> - The approval rating of your citizens is based on their distance between their ideology and yours.
+> - If you happen to be the same ideology as your citizen, they will instantly have a 100% approval rating. 
 > - Citizens can be added, removed or changed through certain policies! This will all affect your public opinion.
-> - Locking traits in the "Propaganda " tab will help you appeal to members of your country that are unhappy with your ideology. As an authoritarian, appease the libertarians by locking in Liberty as propaganda! 
-> — Low public opinion value will cause a REVOLT, which will reset the ideologies in your country. Too many revolts and you lose!
+> - Locking traits in the "Propaganda" tab will help you appeal to members of your country that are unhappy with your ideology. As an authoritarian, appease the libertarians by locking in 'Liberty' as propaganda! 
+> — Low public opinion value will cause a REVOLT, which will reset the state ideology of your country. Too many revolts and you're out!
 
 <hr>
 <br>
