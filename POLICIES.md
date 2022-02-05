@@ -263,7 +263,12 @@ Violent skirmish without some prophet guy telling you to do so. 8 War Turns
 
 See public opinion estimates before answering for 5 turns
 
+<hr>
 
+### Copycat
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/theater-masks.png' width='200px'>
+
+Steal the identity of an entire country
 
 <hr>
 
