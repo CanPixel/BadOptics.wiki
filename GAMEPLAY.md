@@ -15,7 +15,7 @@ Secondary Mechanics (player resources, more info)
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_game.jpg'>
 
-# Four primary scales that govern your political orientation. 
+# Four primary scales that govern your political orientation
 These scales will slide up and down as you answer question. Most ideologies occupy a position on each axis that they want you to reach. 
 
 - The Economic Axis (Equality vs Markets)
