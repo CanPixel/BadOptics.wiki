@@ -35,8 +35,36 @@
   * [IDEOLOGICAL ASSESSMENT](https://github.com/CanPixel/BadOptics/wiki/IDEOLOGICAL-ASSESSMENT)
 ***
 
-_“Rally your populace and conquer the world! That, or do whatever.” 👔👨🏻_
+# Quick Keys
+<table>
+  <tr>
+    <th>Game Action</th>
+    <th>Quick Key</th>
+  </tr>
+  <tr>
+    <td>Answer Agree</td>
+    <td> A </td>
+  </tr>
+  <tr>
+    <td>Answer Meh</td>
+    <td> S / Space </td>
+  </tr>
+  <tr>
+    <td>Answer Disagree</td>
+    <td> D </td>
+  </tr>
+  <tr>
+    <td>Close any open window</td>
+    <td> X </td>
+  </tr>
+  <tr>
+    <td>View Toggle / Change View</td>
+    <td> V </td>
+  </tr>
+</table>
+<pre></pre>
 
+_“Rally your populace and conquer the world! That, or do whatever.” 👔👨🏻_
 
 USING A RANGE OF ONLINE POLITICAL TESTS, WE PRESENT TO YOU—
 # THE GAMIFIED POLITICAL COMPASS [play in browser here!](https://canpixel.github.io/BadOptics/)
