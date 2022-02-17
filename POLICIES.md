@@ -15,10 +15,11 @@ Be tactical with your playstyle, create your own way of government!
 
 # POLICY EFFECTS
 
-## PERKS ON POPULUS
+## PERKS ON POPULACE
 - Get rid of right wing population	[(Gulag)](#redirective-institutional-facility-not-gulag)
 - Get rid of left wing population	[(Death Flights)](#death-flights)
 - Population Count +1 / -1	[(Supply & Depend)](#supply-&-depend), [(Kamikaze)](#kamikaze)
+- Freeze your public opinion   [The People's Worthless Voucher](#the-people's-worthless-voucher)
 
 - Deradicalize / Radicalize entire population	[(Surveillance)](#surveillance), [(The Purge)](#the-purge)
 - Completely reshuffle / reset ideologies	[(Overton Shift)](#overton-shift), [(Censoring)](#censoring)
@@ -26,6 +27,7 @@ Be tactical with your playstyle, create your own way of government!
 ## PERKS ON OTHER COUNTRYBALLS
 - Tinker with other countries’ ideologies / influence / trade [(The Marketplace Of Ideas)](#the-marketplace-of-ideas)
 - Resetting the ideology of an attacked country [(Scorched Ideology)](#scorched-ideology)
+- Immediately convert another country to your ideology [Prophet's Sales Pitch](#prophet's-sales-pitch)
 
 - Starting wars [(Imperial March)](#imperial-march), [(Blitzkrieg)](#blitzkrieg), [(Tribalwar)](#tribalwar), [(Saintless Siege)](#saintless-siege), [(Kamikaze)](#kamikaze), [(Robot Takeover)](#robot-takeover), [(Roman Conquest)](#roman-conquest), [(Great Pacific Garbage Match)](#great-pacific-garbage-match)
 - Halting wars	[(Cease for Peace)](#cease-for-peace)
@@ -52,8 +54,7 @@ Be tactical with your playstyle, create your own way of government!
 ## Surrender
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/surrender%20(3).png' width='200px'>
 
-Give up the game.
-Ends the game. Centrists are too moderate to give up
+Ends the game. Centrists are too moderate to even give up
 
 <hr>
 
@@ -90,7 +91,7 @@ Bomb the ideology out of a country, reverting it to centrism
 ### Censoring
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/approved (1).png' width='200px'>
 
-Reshuffle the populace & bleep out ideas. Newspapers become useless
+Reshuffle the populace & bleep out some ideas
 
 <hr>
 
@@ -104,7 +105,7 @@ Limit the expression of your people and force deradicalization
 ### Death Flights
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/army (1).png' width='200px'>
 
-Throw all economically Left-Wing ideologies out of a helicopter
+Throw all economically left-wing ideologies out of a helicopter
 
 Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/authority.png' width='40px'> + <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/wealth.png' width='40px'>
 
@@ -113,7 +114,7 @@ Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icon
 ### Redirective Institutional Facility (Not Gulag)
 <img id='gulag' src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/military-base.png' width='200px'>
 
-"Educate" all economically Right-Wing ideologies
+"Educate" all economically right-wing ideologies
 
 Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/authority.png' width='40px'> + <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/equality.png' width='40px'>
 
@@ -177,8 +178,21 @@ Shift the overton window and completely reshuffe your populace
 ### Marketplace Of Ideas
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/market.png' width='200px'>
 
-International trade incentivizes a country to gradually become your ideology. Active for 10 turns
+Let a country gradually become your ideology through trade influence. Active for 10 turns
 
+<hr>
+
+### Prophet's Sales Pitch
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/ascension.png' width='200px'>
+
+Immediately convert another country to your ideology
+
+<hr>
+
+### The People's Worthless Voucher
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/discount-voucher.png' width='200px'>
+
+Freeze your public opinion for 6 turns
 
 <hr>
 
@@ -195,7 +209,7 @@ Offensive warfare designed to strike swiftly within 4 War Turns
 ### Imperial March
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/world-war (1).png' width='200px'>
 
-Global frenzy! Go on a giant rampage for 12 War Turns
+Global frenzy! Go on a giant rampage for 10 War Turns
 
 <hr>
 
@@ -216,7 +230,7 @@ Encourage another country to declare a war on a neighbour
 ### Roman Conquest
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/helmet.png' width='200px'>
 
-Glorious conquest by military force for 12 War Turns
+Glorious conquest by military force for 10 War Turns
 
 <hr>
 <hr>
@@ -228,14 +242,14 @@ Glorious conquest by military force for 12 War Turns
 ### Geo-Alliance
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/people.png' width='200px'>
 
-Strong diplomatic ties with a country for 10 turns. Stunlocks the ability to declare wars
+Strong diplomatic ties with a country for 12 turns. Locks the ability to declare wars
 
 <hr>
 
 ### Diplomatic Agreement
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/agreement.png' width='200px'>
 
-Temporarily increases a country's opinion about you
+Temporarily buffs a country's opinion of you
 
 <hr>
 
@@ -259,7 +273,7 @@ Halts your ongoing war
 
 ## - Traditionalistic Policies  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/tradition.png' width='90px'>
 
-### Tribalwar
+### Tribal War
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/spears.png' width='200px'>
 
 You gotta stick to your roots after engaging with sticks! 10 War Turns
