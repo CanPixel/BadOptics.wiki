@@ -101,6 +101,12 @@ You begin with a population of 3 random ideologies, each with a unique set of va
 <hr>
 <br>
 
+# Other Countries
+<img src=''>
+<br>
+
+- EMOTE SYSTEM: Other countryballs will judge you based on your ideology compared to theirs. (Ideological Distance) <br>
+By having a shitty relationship with countries, the chance for a war against you will be higher. Better keep an eye on your neighbours.
 
 # Declaring a War
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/warpolicy.jpg'>
