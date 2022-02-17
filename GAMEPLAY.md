@@ -1,3 +1,32 @@
+# Quick Keys
+<table>
+  <tr>
+    <th>Game Action</th>
+    <th>Quick Key</th>
+  </tr>
+  <tr>
+    <td>Answer Agree</td>
+    <td> A </td>
+  </tr>
+  <tr>
+    <td>Answer Meh</td>
+    <td> S / Space </td>
+  </tr>
+  <tr>
+    <td>Answer Disagree</td>
+    <td> D </td>
+  </tr>
+  <tr>
+    <td>Close any open window</td>
+    <td> X </td>
+  </tr>
+  <tr>
+    <td>View Toggle / Change View</td>
+    <td> V </td>
+  </tr>
+</table>
+<pre></pre>
+
 # Jump to
 Core Mechanics
 1. [Your Populace](#your-populace) 
