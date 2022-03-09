@@ -70,17 +70,6 @@
 
 _“Rally your populace and conquer the world! That, or do whatever.” 👔👨🏻_
 
-USING A RANGE OF ONLINE POLITICAL TESTS, WE PRESENT TO YOU—
-# THE GAMIFIED POLITICAL COMPASS [play in browser here!](https://canpixel.github.io/BadOptics/)
-
-The fate of the political climate is now within your hands!
-
-_You can’t please everyone,
-...but you can try. 👀_
-
-
-# [Go and take the test](https://canpixel.github.io/BadOptics/)
-
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/sscompass.jpg'>
 <hr>
 
