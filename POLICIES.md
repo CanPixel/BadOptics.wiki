@@ -4,7 +4,7 @@
 
 Depending on your state ideology, you will receive a collection of policies you can choose to enact.
 
-## Policies can be used on yourself, or used as interactions with other countryballs
+## Policies can be used on yourself or as interactions with other countryballs
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_interaction.jpg' width='80%'>
 
 ![Surveillance](https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/surveillance.gif)
