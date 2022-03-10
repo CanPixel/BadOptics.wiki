@@ -1,4 +1,4 @@
-## Policies are functionally a mix of perks and interactions you can use in the game
+## Policies are functionally a mix of perks / interactions you can use in the game
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_policy.jpg' width='80%'>
 <br><br>
 
