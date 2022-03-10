@@ -102,6 +102,8 @@ You begin with a population of 3 random ideologies, each with a unique set of va
 > - Locking traits in the "Propaganda" tab will help you appeal to members of your country that are unhappy with your ideology. As an authoritarian, appease the libertarians by locking in 'Liberty' as propaganda! 
 > — Low public opinion value will cause a REVOLT, which will reset the state ideology of your country. Too many revolts and you're out!
 
+<img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_revolt.jpg'><br>
+
 <hr>
 <br>
 
