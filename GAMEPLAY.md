@@ -58,6 +58,8 @@ These scales will slide up and down as you answer question. Most ideologies occu
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/scales.jpg'>
 
+There are four different things that can affect how someone feels about political issues: whether they think things should be equal or based on how well people do, how much authority or freedom people should have, whether tradition or progress is more important, and whether the nation or the world is more important.
+
 <hr>
 <br>
 
