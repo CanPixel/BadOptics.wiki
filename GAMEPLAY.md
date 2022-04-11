@@ -52,10 +52,15 @@ Secondary Mechanics (player resources, more info)
 People have different ideas about politics, and there is no one right answer. Some people think that the government should be in charge of everything, while others think that people should be free to do whatever they please. Some people think that things should always be changing and moving forward, while others think that some things should stay the same. And finally, some people think that the focus should be on our nation, while others think the focus should be on the whole world.
 
 These scales will slide up and down as you answer questions:
+
 `- Economic Axis (Equality vs Markets)`
+
 `- Statist Axis (Authority vs Liberty)`
+
 `- Cultural Axis (Progress vs Tradition)`
+
 `- Diplomatic Axis (Nation vs World)`
+
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/scales.jpg'>
 
