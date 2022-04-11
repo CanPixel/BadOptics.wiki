@@ -49,20 +49,15 @@ Secondary Mechanics (player resources, more info)
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_game.jpg'>
 
 # Four primary scales that govern your political orientation
-These scales will slide up and down as you answer question. 
-Most ideologies occupy a position on each axis that they want you to reach. 
+`People have different ideas about politics, and there is no one right answer. Some people think that the government should be in charge of everything, while others think that people should be free to do whatever they please. Some people think that things should always be changing and moving forward, while others think that some things should stay the same. And finally, some people think that the focus should be on our nation, while others think the focus should be on the whole world.`
 
-- The Economic Axis (Equality vs Markets)
-- The Statist Axis (Authority vs Liberty)
-- The Cultural Axis (Progress vs Tradition)
-- The Diplomatic Axis (Nation vs World)
+These scales will slide up and down as you answer questions:
+- Economic Axis (Equality vs Markets)
+- Statist Axis (Authority vs Liberty)
+- Cultural Axis (Progress vs Tradition)
+- Diplomatic Axis (Nation vs World)
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/scales.jpg'>
-
-
-`There are four different things that can affect how someone feels about political issues: whether they think things should be equal or based on how well people do, how much authority or freedom people should have, whether tradition or progress is more important, and whether the nation or the world is more important.`
-
-`There are four main ideas that people use to think about politics. They are equality, liberty, progress, and tradition. Some people think that the government should be in charge of everything and that everyone should be treated the same. Other people think that people should be free to do what they want and that the government shouldn't be involved in everything. Some people think that things should always be changing and moving forward, while others think that some things should stay the same. And finally, some people think that the focus should be on our nation and others think that the focus should be on the whole world.`
 
 <hr>
 <br>
