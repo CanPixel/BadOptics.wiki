@@ -105,13 +105,9 @@ For example, if you have citizens that appeal to environmentalism, you could cho
 <br>
 
 `- The approval rating of your citizens is based on the ideological distance between you.`
-
 `- If you are the same ideology as a citizen, it will give a 100% approval rating. `
-
-`- Citizens can be added, removed or changed through certain policies! This will affect your public opinion.`
-
+`- You can add, remove or change your citizens through various policies!`
 `- If you want to keep people from revolting against your government, it's a good idea to make sure your propaganda appeals to them. As an authoritarian, appease the libertarians by locking in 'Liberty' as propaganda! `
-
 `— If you want to keep people who don't like your ideology satisfied, you can lock in some propaganda that will appeal to them. This will help keep them from revolting, which will reset your country's ideology. Too many revolts and you're out!`
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_revolt.jpg'><br>
