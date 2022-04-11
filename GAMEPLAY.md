@@ -49,7 +49,8 @@ Secondary Mechanics (player resources, more info)
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_game.jpg'>
 
 # Four primary scales that govern your political orientation
-These scales will slide up and down as you answer question. Most ideologies occupy a position on each axis that they want you to reach. 
+These scales will slide up and down as you answer question. 
+Most ideologies occupy a position on each axis that they want you to reach. 
 
 - The Economic Axis (Equality vs Markets)
 - The Statist Axis (Authority vs Liberty)
@@ -57,6 +58,7 @@ These scales will slide up and down as you answer question. Most ideologies occu
 - The Diplomatic Axis (Nation vs World)
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/scales.jpg'>
+
 
 There are four different things that can affect how someone feels about political issues: whether they think things should be equal or based on how well people do, how much authority or freedom people should have, whether tradition or progress is more important, and whether the nation or the world is more important.
 
