@@ -126,24 +126,33 @@ For example, if you want your citizens to be more environmentally friendly, you 
 - EMOTE SYSTEM: Other countryballs will judge you based on your ideology compared to theirs. (Ideological Distance) <br>
 By having a shitty relationship with countries, the chance for a war against you will be higher. Better keep an eye on your neighbours.
 
+`If you have a lot of disagreements with other countries, they may not like you very much and could even start a war with you. It's important to try to get along with your neighbors.`
+
 # Declaring a War
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/warpolicy.jpg'>
 <br>
 
 You may use certain
 [POLICIES](https://github.com/CanPixel/BadOptics/wiki/POLICIES) 
-to **declare a war**. War can also be declared on your unsuspecting country by an angry neighbouring one (mouse over a country to see how it feels about you).
+to **declare a war**. However, if a country is mad at you, it can also declare a war on you. 
+You can see how a country feels about you by hovering your mouse over it.
+
+
 
 
 All wars have 2 main elements to take note of:
 > - **War Range**: A war can only be declared on a country that is in a certain range near you.
-> - **War Duration**: All war policies have different durations. Some have only 4 War Turns, and some have 12, taking way longer.
+> - **War Duration**: How long the war lasts (in turns). All war policies have different durations. 
 
 ## The Play of War
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/war (2).jpg'>
 <br>
 
 After declaring a war your public opinion will be tracked, per question you answer, for the given amount of War Turns. Now is the time to boost your public opinion as high as you can! <br>
+
+`If you declare a war, people will start to track how much they like you based on the answers you give during the war. So it's a good idea to try to be as liked as possible during a war.`
+
+`The public's opinion of the player will be tracked after declaring war, based on the questions the player answers, for a number of turns equal to the number of War Turns. Now is the time for the player to try to get the public's opinion as high as possible.`
 
 ![Catering via Propaganda](https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/war.gif)
 
