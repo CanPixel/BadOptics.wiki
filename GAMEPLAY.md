@@ -83,16 +83,14 @@ You begin with a population of 3 random ideologies, each with a unique set of va
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_rating.jpg'>
 <hr><br>
 
-# Catering through Values (Propaganda)
+# Catering through Propaganda Values
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_idcard.jpg' align='right' width='30%'> 
 
 > - Under the Propaganda tab, you are able to lock in (right-click) or dismiss (flick away) certain values. Lock in the values of your citizens to specifically tailor to them, thus increasing their approval rating. ⬆️💯
 
-`Catering through values means that you can make your citizens happy by giving them what they want. You can do this by selecting the propaganda tab and then selecting the values that your citizens have. This will make them more likely to approve of you and give you a better rating.
-For example, if you want your citizens to be more environmentally friendly, you could choose to lock in the value of "environment."`
-
-`The Propaganda tab allows you to specifically cater to your citizens by locking in or dismissing certain values. This will increase their approval rating.`
+`The Propaganda tab allows you to specifically cater to your citizens by locking or dismissing certain values. You can do this by selecting the values that your citizens have. This will make them more likely to approve of you and give you a better rating.
+For example, if you have citizens that appeal to environmentalism, you could choose to lock in the "ecological" value.`
 
 ![Catering via Propaganda](https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/catergameplay.gif)
 
@@ -106,13 +104,11 @@ For example, if you want your citizens to be more environmentally friendly, you 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_catering.jpg'>
 <br>
 
-> - The approval rating of your citizens is based on their distance between their ideology and yours.
-> - If you happen to be the same ideology as your citizen, they will instantly have a 100% approval rating. 
-> - Citizens can be added, removed or changed through certain policies! This will all affect your public opinion.
-> - Locking traits in the "Propaganda" tab will help you appeal to members of your country that are unhappy with your ideology. As an authoritarian, appease the libertarians by locking in 'Liberty' as propaganda! 
-`If you want to keep people from revolting against your government, it's a good idea to make sure your propaganda appeals to them.`
-> — Low public opinion value will cause a REVOLT, which will reset the state ideology of your country. Too many revolts and you're out!
-`If you want to keep people who don't like your ideology satisfied, you can lock in some propaganda that will appeal to them. This will help keep them from revolting, which will reset your country's ideology.`
+> - The approval rating of your citizens is based on the ideological distance between you.
+> - If you are the same ideology as a citizen, it will give a 100% approval rating. 
+> - Citizens can be added, removed or changed through certain policies! This will affect your public opinion.
+> - If you want to keep people from revolting against your government, it's a good idea to make sure your propaganda appeals to them. As an authoritarian, appease the libertarians by locking in 'Liberty' as propaganda! 
+> — If you want to keep people who don't like your ideology satisfied, you can lock in some propaganda that will appeal to them. This will help keep them from revolting, which will reset your country's ideology. Too many revolts and you're out!
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_revolt.jpg'><br>
 
@@ -123,10 +119,8 @@ For example, if you want your citizens to be more environmentally friendly, you 
 <img src=''>
 <br>
 
-- EMOTE SYSTEM: Other countryballs will judge you based on your ideology compared to theirs. (Ideological Distance) <br>
-By having a shitty relationship with countries, the chance for a war against you will be higher. Better keep an eye on your neighbours.
-
-`If you have a lot of disagreements with other countries, they may not like you very much and could even start a war with you. It's important to try to get along with your neighbors.`
+- If you have a lot of disagreements with other countries, they may not like you very much and could even start a war with you. 
+It's important to try to get along with your neighbors.
 
 # Declaring a War
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/warpolicy.jpg'>
