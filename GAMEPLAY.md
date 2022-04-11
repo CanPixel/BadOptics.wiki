@@ -50,10 +50,8 @@ Secondary Mechanics (player resources, more info)
 
 # Four primary scales that govern your political orientation
 People have different ideas about politics, and there is no one right answer. 
-
 Some people think that the government should be in charge of everything, 
 while others think that people should be free to do whatever they please. 
-
 Some people think that things should always be changing and moving forward, 
 while others think that some things should stay the same. 
 
