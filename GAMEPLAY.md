@@ -111,6 +111,7 @@ For example, if you have citizens that appeal to environmentalism, you could cho
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_catering.jpg'>
 <br>
 
+
 `- The approval rating of your citizens is based on the ideological distance between you.`
 
 `- If you are the same ideology as a citizen, it will give a 100% approval rating. `
