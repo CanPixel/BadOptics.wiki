@@ -158,6 +158,8 @@ After declaring a war your public opinion will be tracked, per question you answ
 
 At the end of each War Turn, the combatant with the higher public opinion wins. <br> At the end the player with the most Turns won will become the victor.
 
+`If you want to win a war, you have to have more people on your side than the other person. To do this, you have to have a higher public opinion.`
+
 <hr>
 <br>
 
