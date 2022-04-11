@@ -89,6 +89,10 @@ You begin with a population of 3 random ideologies, each with a unique set of va
 
 > - Under the Propaganda tab, you are able to lock in (right-click) or dismiss (flick away) certain values. Lock in the values of your citizens to specifically tailor to them, thus increasing their approval rating. ⬆️💯
 
+`Catering through values means that you can make your citizens happy by giving them what they want. You can do this by selecting the propaganda tab and then selecting the values that your citizens have. This will make them more likely to approve of you and give you a better rating.
+For example, if you want your citizens to be more environmentally friendly, you could choose to lock in the value of "environment."`
+
+`The Propaganda tab allows you to specifically cater to your citizens by locking in or dismissing certain values. This will increase their approval rating.`
 
 ![Catering via Propaganda](https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/catergameplay.gif)
 
