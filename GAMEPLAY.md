@@ -60,13 +60,10 @@ while others think the focus should be on the whole world.
 
 These scales will slide up and down as you answer questions:
 
-`- Economic Axis (Equality vs Markets)`
-
-`- Statist Axis (Authority vs Liberty)`
-
-`- Cultural Axis (Progress vs Tradition)`
-
-`- Diplomatic Axis (Nation vs World)`
+`- Economic Axis (Equality vs Markets)
+- Statist Axis (Authority vs Liberty)
+- Cultural Axis (Progress vs Tradition)
+- Diplomatic Axis (Nation vs World)`
 
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/scales.jpg'>
