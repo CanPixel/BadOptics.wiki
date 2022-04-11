@@ -110,7 +110,9 @@ For example, if you want your citizens to be more environmentally friendly, you 
 > - If you happen to be the same ideology as your citizen, they will instantly have a 100% approval rating. 
 > - Citizens can be added, removed or changed through certain policies! This will all affect your public opinion.
 > - Locking traits in the "Propaganda" tab will help you appeal to members of your country that are unhappy with your ideology. As an authoritarian, appease the libertarians by locking in 'Liberty' as propaganda! 
+`If you want to keep people from revolting against your government, it's a good idea to make sure your propaganda appeals to them.`
 > — Low public opinion value will cause a REVOLT, which will reset the state ideology of your country. Too many revolts and you're out!
+`If you want to keep people who don't like your ideology satisfied, you can lock in some propaganda that will appeal to them. This will help keep them from revolting, which will reset your country's ideology.`
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_revolt.jpg'><br>
 
