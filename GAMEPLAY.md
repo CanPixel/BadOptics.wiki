@@ -87,7 +87,7 @@ You begin with a population of 3 random ideologies, each with a unique set of va
 
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_idcard.jpg' align='right' width='30%'> 
 
-> - Under the Propaganda tab, you are able to lock in (right-click) or dismiss (flick away) certain values. Lock in the values of your citizens to specifically tailor to them, thus increasing their approval rating. ⬆️💯
+> - Under the Propaganda tab, you are able to lock (right-click) or dismiss (flick away) certain values. Lock the values of your citizens to specifically tailor to them, thus increasing their approval rating. ⬆️💯
 
 `The Propaganda tab allows you to specifically cater to your citizens by locking or dismissing certain values. You can do this by selecting the values that your citizens have. This will make them more likely to approve of you and give you a better rating.
 For example, if you have citizens that appeal to environmentalism, you could choose to lock in the "ecological" value.`
