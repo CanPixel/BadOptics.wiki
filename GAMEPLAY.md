@@ -83,6 +83,7 @@ You begin with a population of 3 random ideologies, each with a unique set of va
 — Answer political questions with "Agree," "Disagree," or "Meh." 
 
 — As you do this, you start building your ideology. 
+
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_game2.jpg'>
 <img src='https://github.com/CanPixel/BadOptics/blob/Wiki-Icons/wiki_rating.jpg'>
 <hr><br>
