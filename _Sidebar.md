@@ -1,5 +1,5 @@
 # WIKI NAVIGATION 
-![Bad Optics logo](https://raw.githubusercontent.com/CanPixel/BadOptics/main/BOBanner.ico)\n\n%s
+![Bad Optics logo](https://raw.githubusercontent.com/CanPixel/BadOptics/main/favicon.png)
 
 ## [PLAY IN BROWSER](https://canpixel.github.io/BadOptics/)
 ***
