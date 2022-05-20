@@ -9,7 +9,7 @@ Year of release: Anno 2021
 www.canpixel.com
 
 Made by [Can Ur (CanPixel)](www.canpixel.com)
-Co-Designed with [JREG Guevara](https://www.youtube.com/channel/UCGSGPehp0RWfca-kENgBJ9Q)
+Co-Tailored with [JREG Guevara](https://www.youtube.com/channel/UCGSGPehp0RWfca-kENgBJ9Q)
 
 
 
