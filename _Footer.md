@@ -1,6 +1,10 @@
 Combining 8values, SapplyValues, 9axes, Jreg's 100 dimensional political compass, and the polcompball wiki into one ideologically exciting, anti-centrist game experience!
 
-Year of release: Somewhere between 2020/2021
+Year of release: Anno 2021
+
+[PLAY NOW @ BadOptics.canpixel.com](www.Badoptics.CanPixel.com)
+
+[DONATE](http://paypal.me/canneke)
 
 www.canpixel.com
 
