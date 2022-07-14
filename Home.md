@@ -59,7 +59,7 @@
   </tr>
   <tr>
     <td>View Toggle / Change View</td>
-    <td> V </td>
+    <td> V / Z </td>
   </tr>
   <tr>
     <td>Open IdeologyDex</td>
