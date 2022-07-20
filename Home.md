@@ -5,7 +5,7 @@
 </p>
 
 <p align='center'>
-<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/BOBanner_1280.png' width='50%'>
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/BOBanner_1280.png' width='70%'>
 
 </p>
 
