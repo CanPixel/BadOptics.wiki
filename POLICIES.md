@@ -30,7 +30,7 @@ Be tactical with your playstyle, create your own way of government!
 - Immediately convert another country to your ideology [Prophet's Sales Pitch](#prophet's-sales-pitch)
 - Do absolutely nothing                         [(The Neoliberal)(#the-neoliberal)
 
-- Starting wars [(Imperial March)](#imperial-march), [(Blitzkrieg)](#blitzkrieg), [(Tribalwar)](#tribalwar), [(Saintless Siege)](#saintless-siege), [(Kamikaze)](#kamikaze), [(Robot Takeover)](#robot-takeover), [(Roman Conquest)](#roman-conquest), [(Great Pacific Garbage Match)](#great-pacific-garbage-match), [("Special Military Operation")](#special-military-operation)
+- Starting wars [(Imperial March)](#imperial-march), [(Blitzkrieg)](#blitzkrieg), [(Tribalwar)](#tribalwar), [(Saintless Siege)](#saintless-siege), [(Kamikaze)](#kamikaze), [(Robot Takeover)](#robot-takeover), [(Roman Conquest)](#roman-conquest), [(Great Pacific Garbage Match)](#great-pacific-garbage-match), [(Special Military Operation)](#special-military-operation)
 - Halting wars	[(Cease for Peace)](#cease-for-peace)
 - Nukes [(Nuke)](#nuke), [(McNuke)](#mcnuke)
 
