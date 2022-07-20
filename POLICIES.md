@@ -28,8 +28,9 @@ Be tactical with your playstyle, create your own way of government!
 - Tinker with other countries’ ideologies / influence / trade [(The Marketplace Of Ideas)](#the-marketplace-of-ideas)
 - Resetting the ideology of an attacked country [(Scorched Ideology)](#scorched-ideology)
 - Immediately convert another country to your ideology [Prophet's Sales Pitch](#prophet's-sales-pitch)
+- Do absolutely nothing                         [(The Neoliberal)(#the-neoliberal)
 
-- Starting wars [(Imperial March)](#imperial-march), [(Blitzkrieg)](#blitzkrieg), [(Tribalwar)](#tribalwar), [(Saintless Siege)](#saintless-siege), [(Kamikaze)](#kamikaze), [(Robot Takeover)](#robot-takeover), [(Roman Conquest)](#roman-conquest), [(Great Pacific Garbage Match)](#great-pacific-garbage-match)
+- Starting wars [(Imperial March)](#imperial-march), [(Blitzkrieg)](#blitzkrieg), [(Tribalwar)](#tribalwar), [(Saintless Siege)](#saintless-siege), [(Kamikaze)](#kamikaze), [(Robot Takeover)](#robot-takeover), [(Roman Conquest)](#roman-conquest), [(Great Pacific Garbage Match)](#great-pacific-garbage-match), [("Special Military Operation")](#special-military-operation)
 - Halting wars	[(Cease for Peace)](#cease-for-peace)
 - Nukes [(Nuke)](#nuke), [(McNuke)](#mcnuke)
 
@@ -162,6 +163,13 @@ Import a new citizen into your populace
 
 <hr>
 
+### The Neoliberal
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/lazy (1).png' width='200px'>
+
+Literally do nothing
+
+<hr>
+
 ### Overton Shift
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/bell-tower.png' width='200px'>
 
@@ -217,6 +225,12 @@ Global frenzy! Go on a giant rampage for 10 War Turns
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/plane (5).png' width='200px'>
 
 Automatically conquer a country by sacrifice
+
+<hr>
+### "Special Military Operation"
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/helmet3.png' width='200px'>
+
+Declare a country's independence or something, causing a war lasting for 8 War Turns somehow.
 
 <hr>
 
