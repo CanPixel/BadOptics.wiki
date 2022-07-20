@@ -11,7 +11,7 @@
 
 🧠 💭 🎩 🏴‍☠️ 💸 
 
-## [PLAY IN BROWSER](https://canpixel.github.io/BadOptics/)
+## [PLAY IN BROWSER](https://badoptics.canpixel.com)
 ***
 * [WIKI HOME](https://github.com/CanPixel/BadOptics/wiki)
   * [GAMEPLAY](https://github.com/CanPixel/BadOptics/wiki/GAMEPLAY)
