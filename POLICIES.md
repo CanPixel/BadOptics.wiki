@@ -227,7 +227,7 @@ Global frenzy! Go on a giant rampage for 10 War Turns
 Automatically conquer a country by sacrifice
 
 <hr>
-### "Special Military Operation"
+### 'Special Military Operation'
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/helmet3.png' width='200px'>
 
 Declare a country's independence or something, causing a war lasting for 8 War Turns somehow.
