@@ -18,9 +18,10 @@ Be tactical with your playstyle, create your own way of government!
 ## PERKS ON POPULACE
 - Get rid of right wing population	[(Gulag)](#redirective-institutional-facility-not-gulag)
 - Get rid of left wing population	[(Death Flights)](#death-flights)
+- Make citizens more liberterian        [(Liberation Rally)](#liberation-rally)
+- Make citizens more authoritarian      [(Personality Cult)](#personality-cult)
 - Population Count +1 / -1	[(Supply & Depend)](#supply-&-depend), [(Kamikaze)](#kamikaze)
 - Freeze your public opinion   [The People's Worthless Voucher](#the-people's-worthless-voucher)
-
 - Deradicalize / Radicalize entire population	[(Surveillance)](#surveillance), [(The Purge)](#the-purge)
 - Completely reshuffle / reset ideologies	[(Overton Shift)](#overton-shift), [(Censoring)](#censoring)
 
@@ -28,7 +29,7 @@ Be tactical with your playstyle, create your own way of government!
 - Tinker with other countries’ ideologies / influence / trade [(The Marketplace Of Ideas)](#the-marketplace-of-ideas)
 - Resetting the ideology of an attacked country [(Scorched Ideology)](#scorched-ideology)
 - Immediately convert another country to your ideology [Prophet's Sales Pitch](#prophet's-sales-pitch)
-- Do absolutely nothing                         [(The Neoliberal)(#the-neoliberal)
+- Do absolutely nothing                         [(Neoliberal)(#neoliberal)
 
 - Starting wars [(Imperial March)](#imperial-march), [(Blitzkrieg)](#blitzkrieg), [(Tribalwar)](#tribalwar), [(Saintless Siege)](#saintless-siege), [(Kamikaze)](#kamikaze), [(Robot Takeover)](#robot-takeover), [(Roman Conquest)](#roman-conquest), [(Great Pacific Garbage Match)](#great-pacific-garbage-match), [(Special Military Operation)](#special-military-operation)
 - Halting wars	[(Cease for Peace)](#cease-for-peace)
@@ -72,6 +73,13 @@ Massively increase the impact of your answers for 8 turns
 
 
 ## - Authoritarian Policies  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/authority.png' width='90px'>
+
+### Personality Cult
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/actor.png' width='200px'>
+
+Impress citizens of your personal grandeur, turning them into authoritarians
+
+<hr>
 
 ### Nuke
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/nuclear-weapon.png' width='200px'>
@@ -126,6 +134,13 @@ Through <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icon
 
 ## - Libertarian Policies  <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/liberty.png' width='90px'>
 
+### Liberation Rally
+<img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/movement.png' width='200px'>
+
+Loud-mouthed crowd rally advocating for libertarianism
+
+<hr>
+
 ### McNuke
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/nuclear-bomb.png' width='200px'>
 
@@ -163,7 +178,7 @@ Import a new citizen into your populace
 
 <hr>
 
-### The Neoliberal
+### Neoliberal
 <img src='https://raw.githubusercontent.com/CanPixel/BadOptics/Wiki-Icons/lazy (1).png' width='200px'>
 
 Literally do nothing
